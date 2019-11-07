@@ -1,4 +1,4 @@
-# **AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Data Acquisition Platforms**
+# **High Performance Data Acquisition Platforms**
 
 # Introduction
 AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acquisition platforms that meet power, footprint, and reliability requirements of measurement instruments in industrial, medical, and scientific applications. They are ideal tools to develop products that enhance the efficiency of field testing and require accurate and reliable operation over long periods of time. The non-volatile low-cost Intel® MAX® 10 FPGA offers 8K Logic Elements (LEs) and a flexible environment to customize designs for a variety of use cases.
