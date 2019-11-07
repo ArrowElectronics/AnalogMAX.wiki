@@ -15,8 +15,11 @@ See [product brief TBD](..) for a summary of product features and benefits.
 
 ### Featured Products
 TBD
+These are just examples of how this should look:
+[Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
+[Analog Devices ADXL356](https://www.arrow.com/en/products/search?cat=&q=ADXL356&r=true): 3-axis accelerometer serves as a vibration sensor
 
 
-# Evaluation Kits
-Find information about the AnalogMAX-DAQ1 Evaluation Kit [here](iCOMOX-Evaluation-Kit).
-Find information about the AnalogMAX-DAQ2 Evaluation Kit [here](iCOMOX-Evaluation-Kit).
+# Evaluation Kit
+Find information about the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits [here](AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits).
+Find information about the  Evaluation Kit [here](iCOMOX-Evaluation-Kit).
