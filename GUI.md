@@ -1,0 +1,1 @@
+This page explains how to install the PC GUI software for the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits. The boards use a serial protocol which means that there are various ways that a user could connect to the boards to control them and receive data from them. This page describes a demo which uses a Jupyter Notebook 
