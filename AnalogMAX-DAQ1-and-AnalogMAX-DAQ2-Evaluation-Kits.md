@@ -6,7 +6,7 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar (part num
 * GUI PC Software
 
 # Prerequisites
-* PC with at least two available USB ports, running Windows
+* PC with at least two available USB ports, running Windows, with a web browser.
 
 # Architecture
 * The module contains a high speed, high resolution, low power Analog to Digital Converter (ADC)
@@ -20,14 +20,15 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar (part num
 * The iCOMOX Monitor PC software provides a Graphical User Interface (GUI) for a PC to communicate with the iCOMOX. 
 
 ## Block Diagram
-![](<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">)
+<img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
 # Next Steps
 * [Quick Start](Quick-Start)
+* [Installing GUI PC Software](GUI)
 * [Updating Firmware](Updating-Firmware)
-* [Installing GUI PC Software](iCOMOX-Firmware-Source-Code)
 
 # Reference documentation  
 * [BOM](../blob/master/board_design/TBD.xlsx)
 * [Schematics](../blob/master/board_design/TBD.pdf)
-* [iCOMOX Product Brief](http://static6.arrow.com/TBD)
+* [AnalogMAX-DAQ1 Product Brief TBD](http://static6.arrow.com/TBD)
+* [AnalogMAX-DAQ2 Product Brief TBD](http://static6.arrow.com/TBD)
