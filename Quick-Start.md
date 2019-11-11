@@ -15,9 +15,11 @@ Jupyter Notebook is an open-source web application that supports an open source 
 Instructions for downloading and installing the demo are here: [Installing GUI PC Software](Installing-GUI-PC-Software). 
 
 ## Running the demo
-The demo software sends commands to the module to setup the gain setting and initiate sampling. The software collects the samples and displays two types of graphical data: a record of analog samples in the time domain, a Fourier transformation in the frequency domain.
+The demo software sends commands to the module to configure the gain setting and initiate sampling. The software collects the samples and displays two types of graphical data:
+* A record of analog samples in the time domain
+* A Fourier transformation in the frequency domain.
 
-This demo is only an example of how to use the communication interface to evaluate the ADC device with very little effort. The user could further extend the demo software, write a new application using the existing protocol, or also write custom application software and embedded firmware if desired.
+This demo merely provides an example of how a user can evaluate the ADC device with very little effort by using a simple communication interface. It will help illustrate how the user could later further extend the demo software, write a new application using the existing protocol, or even write custom application software and embedded firmware if desired.
 
  
    <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
