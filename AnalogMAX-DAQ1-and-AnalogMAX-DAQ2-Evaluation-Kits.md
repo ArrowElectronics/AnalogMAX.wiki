@@ -26,9 +26,9 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar (part num
 * [Quick Start](Quick-Start)
 * [Installing GUI PC Software](GUI)
 * [Updating Firmware](Updating-Firmware)
-* [Communication Interface and Command Reference](Command-Reference)
 
-# Reference documentation  
+# Reference documentation
+* [Communication Interface and Command Reference](Command-Reference)
 * [BOM](../blob/master/board_design/TBD.xlsx)
 * [Schematics](../blob/master/board_design/TBD.pdf)
 * [AnalogMAX-DAQ1 Product Brief TBD](http://static6.arrow.com/TBD)
