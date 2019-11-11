@@ -5,15 +5,12 @@ The modules are shipped from the factory pre-loaded with Firmware. If this is no
 
 ## Installing GUI PC Demo Software
 The demo requires PC software which can be downloaded and installed here: [Installing GUI PC Software](Installing-GUI-PC-Software). The GUI PC Demo Software consists of:
-* Jupyter Notebook running a Python application
+* Jupyter Notebook environment
 * Anaconda distribution of Python
-* Pyserial (python serial port support library)
+* Pyserial (Python serial port support library)
+* Demo application software written in Python
 
-Jupyter Notebook is an open-source web application that supports an open source distribution of Python called Anaconda. The application is written in Python and executes within a web browser. The Pyserial library allows the application software to access the serial/USB driver used to communicate with the FTDI chip on the AnalogMAX-DAQ1 or AnalogMAX-DAQ2 module.
-
-Note that this driver is standard in modern Windows installations and does not require an explicit installation.
-
-allows you to create and share documents that contain live code, equations, visualizations and narrative text. 
+Jupyter Notebook is an open-source web application that supports an open source distribution of Python called Anaconda. The application is written in Python and executes within a web browser. The Pyserial library allows the application software to access the serial/USB driver used to communicate with the FTDI chip on the AnalogMAX-DAQ1 or AnalogMAX-DAQ2 module. (The serial/USB driver is standard in modern Windows installations and does not require an explicit installation.)
 
 ## Running the demo
 The demo software sends commands to the module to setup the gain setting and initiate sampling. The software collects the samples and displays two types of graphical data: a record of analog samples in the time domain, a Fourier transformation in the frequency domain.
