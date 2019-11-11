@@ -4,7 +4,7 @@
 The modules are shipped from the factory pre-loaded with Firmware. If this is not the case or a firmware update is required, please follow these instructions: [Updating Firmware](Updating-Firmware).
 
 ## Installing GUI PC Software
-The demo requires PC software which can be downloaded and installed here: [Installing GUI PC Software](GUI).
+The demo requires PC software which can be downloaded and installed here: [Installing GUI PC Software](Installing-GUI-Software).
 
 ## Running the demo
 The demo software sends commands to the module to setup the gain setting and initiate sampling. The software collects the samples and displays two types of graphical data: a record of analog samples in the time domain, a Fourier transformation in the frequency domain.
