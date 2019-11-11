@@ -14,8 +14,6 @@ the firmware, a *.pof file as part of the compressed demo folder
 Quartus prime and Arrow-USB-Blaster need to be installed prior to updating the firmware.
 In addition, the compressed folder needs to be extracted.
 
-Anion Verify: [Arrow USB Programmer](Arrow-USB-Programmer)
-
 In the windows start menu search for Intel FPGA 18.1. ... Lite Edition and open programmer.
 
 In its window press "Hardware Setup..." which leads to an other new window.
