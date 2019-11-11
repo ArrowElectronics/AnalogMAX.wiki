@@ -1,1 +1,28 @@
-This page explains how to install the PC GUI software for the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits. The boards use a serial protocol which means that there are various ways that a user could connect to the boards to control them and receive data from them. This page describes a demo which uses a Jupyter Notebook 
+This page explains how to install the components necessary to run the PC GUI software for the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits.
+
+## Installation of Jupyter Environment and Anaconda Python Distribution
+The simplest way to install Jupyter is accomplished though the installation of Anaconda. This may install more than is needed but is a simple way to install nearly all requirements in one step. Download and install Anaconda [here](https://docs.anaconda.com/anaconda/install/windows/).
+
+If the installer offers you the installation of optional applications, just skip those, they are
+not needed to run the demos or edit their code.
+
+## Installation of Pyserial
+At least with Anaconda installation on Windows, pyserial (python serial port support library) is not
+included and has to be installed. This can be done from the Anaconda command prompt. To open the
+Anaconda command prompt, just press the windows key, type Anaconda prompt and open it. Enter
+
+conda install -c anaconda pyserial
+
+into the command prompt an press enter. This starts the search for software dependencies of pyserial,
+you are asked to confirm the installation, to proceed press Y.
+The console shows a message when pyserial is installed and thereafter the console is no longer needed
+and can be closed.
+
+## Making the demos accessible for Jupyter
+The demo is available through a link in the parent page. The download is a folder, containing all the necessary
+files and documents. The download folder is compressed into a zip archive and need to be extracted, to be accessible for
+Jupyter.
+Jupyter has access to the user folder, so a convenient way is to copy the extracted demo folder
+(TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...) into your users folder, for example:
+
+C:\Users\Username\AnalogMAX_downloads
