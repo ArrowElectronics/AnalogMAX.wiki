@@ -4,9 +4,9 @@
 AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acquisition platforms that meet power, footprint, and reliability requirements of measurement instruments in industrial, medical, and scientific applications. They are ideal tools to develop products that enhance the efficiency of field testing and require accurate and reliable operation over long periods of time. The non-volatile low-cost Intel® MAX® 10 FPGA offers 8K Logic Elements (LEs) and a flexible environment to customize designs for a variety of use cases.
 
 ### Product Photo
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="55%">
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="350">
 
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="45%">  
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="340">  
 <b>Figure: AnalogMAX DAQ1</b> <b>Figure: AnalogMAX DAQ2</b>
 
 ### Block Diagram
