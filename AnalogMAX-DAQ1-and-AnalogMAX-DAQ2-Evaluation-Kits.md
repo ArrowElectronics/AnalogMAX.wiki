@@ -31,5 +31,5 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar (part num
 * [Communication Interface and Command Reference](Command-Reference)
 * [BOM](../blob/master/board_design/TBD.xlsx)
 * [Schematics](../blob/master/board_design/TBD.pdf)
-* [AnalogMAX-DAQ1 Product Brief TBD](http://static6.arrow.com/TBD)
+* [AnalogMAX-DAQ1 Product Brief TBD](../blob/master/board_design/AnalogMax%20DAQ1_PB.pdf)
 * [AnalogMAX-DAQ2 Product Brief TBD](http://static6.arrow.com/TBD)
