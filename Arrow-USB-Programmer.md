@@ -10,7 +10,7 @@ One time installation of Quartus support libraries is needed. There are no custo
 * Installing Instruction of the newest version
    * Windows
    * Linux
-* Revision change history  
+  
 
 ## Download Setup Files
 * [Arrow USB Programmer Setup Libraries](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer)  
