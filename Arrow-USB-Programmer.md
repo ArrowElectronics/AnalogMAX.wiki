@@ -48,8 +48,7 @@ Change on Windows:
 <u>Note:</u>  
 * In case Windows does not automatically find the appropriate drivers go to <http://www.ftdichip.com/Drivers/D2XX.htm> to download the setup executable to install the required drivers.  
 
-Known issues:
-
+<u>Known issues:</u>
 * In case Arrow USB Blaster is selectable on Quartus, but no device can be detected, reinstall FTDI drivers from <http://www.ftdichip.com/Drivers/D2XX.htm>.
 * HW server service of quartus request only one time programmer from Arrow DLLs. In case of dynamically connect/disconnect FTDI programmer or other FTDI based boards it's sometimes needed to restart HW server service of Quartus to link again to the correct FTDI.  
 
