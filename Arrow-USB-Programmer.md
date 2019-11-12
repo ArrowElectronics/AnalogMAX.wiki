@@ -55,6 +55,7 @@ Change on Windows:
 
 >For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on [Arrow_USB_Programmer Setup Libraries Download Area](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer).  
 
+  
 
 ### Linux
 Be sure you have the right permissions for doing as follows.
@@ -82,6 +83,6 @@ The programmer shared library for Linux has been developed and tested under Ubun
 
 
 
-Known issues:
+<u>Known issues:</u>
 
-During the enumeration process, the FTDI USB controller performs a reset. Depending on the hardware used, this might remove the power from the FPGA and therefore might erase the contents of the FPGA.
+* During the enumeration process, the FTDI USB controller performs a reset. Depending on the hardware used, this might remove the power from the FPGA and therefore might erase the contents of the FPGA.
