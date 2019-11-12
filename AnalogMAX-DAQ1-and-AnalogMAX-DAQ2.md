@@ -4,12 +4,21 @@
 AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acquisition platforms that meet power, footprint, and reliability requirements of measurement instruments in industrial, medical, and scientific applications. They are ideal tools to develop products that enhance the efficiency of field testing and require accurate and reliable operation over long periods of time. The non-volatile low-cost Intel® MAX® 10 FPGA offers 8K Logic Elements (LEs) and a flexible environment to customize designs for a variety of use cases.
 
 ### Product Photo
+<span align="center">
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Advertisement_Mode.png" width="300"/>
+   <br/>
+   <b>Figure: SensiTHING 1.0 in advertisement mode</b>
+</span>  
+<span align="center">
+   <img src="https://github.com/ArrowElectronics/SensiTHING/blob/master/images/SensiTHING_In_Advertisement_Mode.png" width="300"/>
+   <br/>
+   <b>Figure: SensiTHING 1.0 in advertisement mode</b>
+</span>  
+
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="300">
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="280">  
 
-| Row 1 Cell 1 | Row 1 Cell 2 |
-| Row 2 Cell 1 | Row 2 Cell 2 |
 
 ### Block Diagram
 
