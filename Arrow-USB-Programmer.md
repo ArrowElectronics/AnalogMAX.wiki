@@ -24,6 +24,7 @@ USB Controller | Maximum Frequency | Other valid frequencies
 FT2232D	       | 6 MHz	           | 3 MHz, 2 MHz, 1.5 MHz, 1.2 MHz … 92 Hz
 FT2232H	       | 20 MHz	           | 15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz
   
+\
 
 Change on Linux:  
 * Change via [Quartus Tools](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html) or ".arrow_usb_blaster.conf" file, see install instructions  
