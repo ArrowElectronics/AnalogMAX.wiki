@@ -12,7 +12,7 @@ These commands apply since module revision 02.
 <tr>
 <td>"**2**" &nbsp;&nbsp;</td><td> Sets the pre-amplification of the ADC's input to 2</td>
 </tr>
-
+</table>
 
 "**1**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 1</td>
 
