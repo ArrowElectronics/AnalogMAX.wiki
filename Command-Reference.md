@@ -10,11 +10,11 @@ These commands apply since module revision 02.
 
 "**1**" &nbsp; Sets the pre-amplification of the ADC's input to 1
 
-"2"   Sets the pre-amplification of the ADC's input to 2
+"**2**" &nbsp; Sets the pre-amplification of the ADC's input to 2
 
-"4"   Sets the pre-amplification of the ADC's input to 4
+"**4**" &nbsp; Sets the pre-amplification of the ADC's input to 4
 
-"8"   Sets the pre-amplification of the ADC's input to 8
+"**8**" &nbsp; Sets the pre-amplification of the ADC's input to 8
 
 
 
