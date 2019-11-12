@@ -23,28 +23,30 @@ USB Controller | Maximum Frequency | Other valid frequencies
 :------------- | :---------------- | :--------------------- 
 FT2232D	       | 6 MHz	           | 3 MHz, 2 MHz, 1.5 MHz, 1.2 MHz … 92 Hz
 FT2232H	       | 20 MHz	           | 15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz
+  
 
+Change on Linux:  
+* Change via [Quartus Tools](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html) or ".arrow_usb_blaster.conf" file, see install instructions  
 
- Change on Linux:
+Change on Windows:  
+* Change via Quartus Tools or change registry:
+   * Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\
+   * Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster
+   * Change value from TckFrequency
+* See also PDF included in "C:\Program Files\Arrow\Arrow USB Blaster" installation  
+  
 
-Change via Quartus Tools or ".arrow_usb_blaster.conf" file, see install instructions
-Change on Windows
-
-Change via Quartus Tools or change registry:
-Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\
-Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster
-Change value from TckFrequency
-See also PDF included in "C:\Program Files\Arrow\Arrow USB Blaster" installation
-Installing Instruction of the newest version
-Windows
-Install Quartus Software
-Download the appropriate version of Arrow USB Programmer2
-Run Install to install the Arrow USB Programmer.The setup executable installs the programmer DLL and adds some keys to the registry of the PC.
-After connecting  Arrow USB Programmer2 to the PC, two unknown devices might appear in the “Other devices” section of device manager of the PC.
-
-Windows usually automatically finds the appropriate drivers for these devices. After some time, the “Other devices” section should be empty. Instead, two USB Serial Converters should be listed in the section “USB Serial Bus controllers”. Furthermore, a USB Serial Port should be listed in the “Ports (COM & LPT)” section.
+## Installing Instruction of the newest version
+### Windows
+1. Install Quartus Software
+1. Download the appropriate version of Arrow USB Programmer2
+1. Run Install to install the Arrow USB Programmer.The setup executable installs the programmer DLL and adds some keys to the registry of the PC.
+1. After connecting  Arrow USB Programmer2 to the PC, two unknown devices might appear in the “Other devices” section of device manager of the PC.
+1. Windows usually automatically finds the appropriate drivers for these devices. After some time, the “Other devices” section should be empty. Instead, two USB Serial Converters should be listed in the section “USB Serial Bus controllers”. Furthermore, a USB Serial Port should be listed in the “Ports (COM & LPT)” section.
 
 Note:
+***
+
 
 In case Windows does not automatically find the appropriate drivers go to http://www.ftdichip.com/Drivers/D2XX.htm to download the setup executable to install the required drivers.
 Known issues:
