@@ -6,6 +6,8 @@ AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acqui
 ### Product Photo
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
+![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png) | ![](https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png)
+
 ### Block Diagram
 
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
