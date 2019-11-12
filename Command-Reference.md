@@ -2,7 +2,9 @@ Anion: try putting these into a two column table. See this page for the original
 https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Communication+Interface+and+Commands
 
 
-The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing commands. The serial interface speed is based on the USB driver. The serial baud rate setting continues to exist for historical reasons but does not influence the USB transfer rate. The commands consists of a single character in UTF-8 encoding. Each command must be transmitted individually. These commands apply since module revision 02.
+The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing commands. The serial interface speed is based on the USB driver. The serial baud rate setting continues to exist for historical reasons but does not influence the USB transfer rate. The commands consists of a single character in UTF-8 encoding. Each command must be transmitted individually.  
+<br/>  
+These commands apply since module revision 02.
 
 
 "1"   Sets the pre-amplification of the ADC's input to 1
