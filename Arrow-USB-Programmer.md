@@ -30,7 +30,7 @@ Change on Linux:
 * Change via [Quartus Tools](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html) or ".arrow_usb_blaster.conf" file, see install instructions  
 
 Change on Windows:  
-* Change via Quartus Tools or change registry:
+* Change via [Quartus Tools](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html) or change registry:
    * Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\
    * Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster
    * Change value from TckFrequency
