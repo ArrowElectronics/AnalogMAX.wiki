@@ -11,7 +11,7 @@ AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acqui
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
 ### Further Details
-See [product brief](board_design/AnalogMAX portfolio PB.pdf) for a summary of product features and benefits.
+See [product brief](/blob/master/board_design/AnalogMAX%20portfolio%20PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
 TBD  
