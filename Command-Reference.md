@@ -5,29 +5,6 @@ https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Communication+Interface+an
 The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing commands. The serial interface speed is based on the USB driver. The serial baud rate setting continues to exist for historical reasons but does not influence the USB transfer rate. The commands consists of a single character in UTF-8 encoding. Each command must be transmitted individually.  
 
 These commands apply since module revision 02.
-<table border="0">
-  <tr border="0">
-    <th border="0">Month</th>
-    <th border="0">Savings</th>
-  </tr>
-  <tr>
-    <td>January</td>
-    <td>$100</td>
-  </tr>
-  <tr>
-    <td>February</td>
-    <td>$80</td>
-  </tr>
-</table>
-
-<table border="0">
-<tr border="0">
-<td border="0">"**1**" &nbsp;&nbsp;</td><td border="0"> Sets the pre-amplification of the ADC's input to 1</td>
-</tr>
-<tr border="0">
-<td border="0">"**2**" &nbsp;&nbsp;</td><td border="0"> Sets the pre-amplification of the ADC's input to 2</td>
-</tr>
-</table>
 
 "**1**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 1</td>
 
@@ -43,8 +20,7 @@ These commands apply since module revision 02.
 
 "**x**" &nbsp;&nbsp; Instead of ADC values, the value "12345" is stored 1M times into its SD-RAM, values are transmitted via ".", "+" and "*"
 
-"**y**" &nbsp;&nbsp; Instead of ADC value, hexadecimal values, in ascending order, are generated and stored into the SD-RAM,
-        the values are transmitted in via "." ,  "+" and "*"
+"**y**" &nbsp;&nbsp; Instead of ADC value, hexadecimal values, in ascending order, are generated and stored into the SD-RAM,the values are &nbsp;&nbsp;&nbsp;&nbsp; transmitted in via "." ,  "+" and "*"
 
 <br/>
 
