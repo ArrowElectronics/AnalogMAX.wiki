@@ -6,12 +6,7 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing 
 
 These commands apply since module revision 02.
 
-<table>
-<tr>
-    <td>"**1**"</td>
-    <td>Sets the pre-amplification of the ADC's input to 1</td>
-</tr>
-</table>
+"**1**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 1</td>
 
 "**2**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 2
 
@@ -19,7 +14,7 @@ These commands apply since module revision 02.
 
 "**8**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 8
 
-
+<br/>
 
 "**t**" &nbsp;&nbsp; The ADC measures 1 mega samples and saves the values into its SD-RAM
 
@@ -29,19 +24,19 @@ These commands apply since module revision 02.
         the values are transmitted in via "." ,  "+" and "*"
 
 
-"z"   The value "12345" is generated and direct transmitted 256 times
+"z" &nbsp;&nbsp; The value "12345" is generated and direct transmitted 256 times
 
-"r"    The ADC measure once and transmits this value
-
-
-"."     A single value of stored ADC or generated measurement is transmitted
-
-"+"   128 values of stored ADC or generated measurements are transmitted
-
-"*"    16 kbit values of stored ADC or generated measurements are transmitted
+"r" &nbsp;&nbsp; The ADC measure once and transmits this value
 
 
-"?"   The module returns its ID:
+"." &nbsp;&nbsp; A single value of stored ADC or generated measurement is transmitted
+
+"+" &nbsp;&nbsp; 128 values of stored ADC or generated measurements are transmitted
+
+"*" &nbsp;&nbsp; 16 kbit values of stored ADC or generated measurements are transmitted
+
+
+"?" &nbsp;&nbsp; The module returns its ID:
                TEI0015 with ADC AD4003 / 2 MSps returns "1"
                TEI0016 with ADC ADAQ7988 / 0.5 MSps returns "2"
                TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"
