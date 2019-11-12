@@ -19,8 +19,10 @@ One time installation of Quartus support libraries is needed. There are no custo
 ## JTAG Frequency
 Default JTAG Speed with driver Version 2.2 is 20 MHz.
 
-FT2232D	6 MHz	3 MHz, 2 MHz, 1.5 MHz, 1.2 MHz … 92 Hz
-FT2232H	20 MHz	15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz
+USB Controller | Maximum Frequency | Other valid frequencies  
+:------------- | :---------------- | :--------------------- 
+FT2232D	       | 6 MHz	           | 3 MHz, 2 MHz, 1.5 MHz, 1.2 MHz … 92 Hz
+FT2232H	       | 20 MHz	           | 15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz
 
 
  Change on Linux:
