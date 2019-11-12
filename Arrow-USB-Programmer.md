@@ -53,7 +53,7 @@ Known issues:
 * In case Arrow USB Blaster is selectable on Quartus, but no device can be detected, reinstall FTDI drivers from <http://www.ftdichip.com/Drivers/D2XX.htm>.
 * HW server service of quartus request only one time programmer from Arrow DLLs. In case of dynamically connect/disconnect FTDI programmer or other FTDI based boards it's sometimes needed to restart HW server service of Quartus to link again to the correct FTDI.  
 
-`For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on Arrow_USB_Programmer Setup Libraries Download Area.`
+`For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on [Arrow_USB_Programmer Setup Libraries Download Area](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer).`
 
 Linux
 Be sure you have the right permissions for doing as follows.
