@@ -11,18 +11,6 @@ AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acqui
 
 <style>.my-red-bordered-table table { border: none;  }</style>
 
-<div class="ox-hugo-table my-red-bordered-table">
-<div></div>
-<div class="table-caption">
-  <span class="table-number">Table 4</span>:
-  Table with caption, class and CSS attributes specified
-</div>
-
-| h1  | h2  | h3  |
-|-----|-----|-----|
-| abc | def | ghi |
-
-</div>
 
 ### Block Diagram
 
