@@ -5,12 +5,14 @@ https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Communication+Interface+an
 The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing commands. The serial interface speed is based on the USB driver. The serial baud rate setting continues to exist for historical reasons but does not influence the USB transfer rate. The commands consists of a single character in UTF-8 encoding. Each command must be transmitted individually.  
 
 These commands apply since module revision 02.
-# cat example.md
-aa|bb|cc
---|--|--
-ee|ff|gg 
+<table border="0">
+<tr>
+<td>"**1**" &nbsp;&nbsp;</td><td> Sets the pre-amplification of the ADC's input to 1</td>
+</tr>
+<tr>
+<td>"**2**" &nbsp;&nbsp;</td><td> Sets the pre-amplification of the ADC's input to 2</td>
+</tr>
 
-# markdown-pdf example.md
 
 "**1**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 1</td>
 
@@ -29,11 +31,13 @@ ee|ff|gg
 "**y**" &nbsp;&nbsp; Instead of ADC value, hexadecimal values, in ascending order, are generated and stored into the SD-RAM,
         the values are transmitted in via "." ,  "+" and "*"
 
+<br/>
 
 "z" &nbsp;&nbsp; The value "12345" is generated and direct transmitted 256 times
 
 "r" &nbsp;&nbsp; The ADC measure once and transmits this value
 
+<br/>
 
 "." &nbsp;&nbsp; A single value of stored ADC or generated measurement is transmitted
 
@@ -41,6 +45,7 @@ ee|ff|gg
 
 "*" &nbsp;&nbsp; 16 kbit values of stored ADC or generated measurements are transmitted
 
+<br/>
 
 "?" &nbsp;&nbsp; The module returns its ID:
                TEI0015 with ADC AD4003 / 2 MSps returns "1"
