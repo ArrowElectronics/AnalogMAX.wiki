@@ -8,8 +8,8 @@ One time installation of Quartus support libraries is needed. There are no custo
 * [Download Setup Files](#download-setup-files)
 * [JTAG Frequency](#jtag-frequency)
 * Installing Instruction of the newest version
-* Windows
-* Linux
+   * Windows
+   * Linux
 * Revision change history  
 
 ## Download Setup Files
