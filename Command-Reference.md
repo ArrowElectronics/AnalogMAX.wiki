@@ -24,21 +24,21 @@ These commands apply since module revision 02.
 
 <br/>
 
-"z" &nbsp;&nbsp; The value "12345" is generated and direct transmitted 256 times
+"**z**" &nbsp;&nbsp; The value "12345" is generated and direct transmitted 256 times
 
-"r" &nbsp;&nbsp; The ADC measure once and transmits this value
-
-<br/>
-
-"." &nbsp;&nbsp; A single value of stored ADC or generated measurement is transmitted
-
-"+" &nbsp;&nbsp; 128 values of stored ADC or generated measurements are transmitted
-
-"*" &nbsp;&nbsp; 16 kbit values of stored ADC or generated measurements are transmitted
+"**r**" &nbsp;&nbsp; The ADC measure once and transmits this value
 
 <br/>
 
-"?" &nbsp;&nbsp; The module returns its ID:
+"**.**" &nbsp;&nbsp; A single value of stored ADC or generated measurement is transmitted
+
+"**+**" &nbsp;&nbsp; 128 values of stored ADC or generated measurements are transmitted
+
+"**\***" &nbsp;&nbsp; 16 kbit values of stored ADC or generated measurements are transmitted
+
+<br/>
+
+"**?**" &nbsp;&nbsp; The module returns its ID:
                TEI0015 with ADC AD4003 / 2 MSps returns "1"
                TEI0016 with ADC ADAQ7988 / 0.5 MSps returns "2"
                TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"
