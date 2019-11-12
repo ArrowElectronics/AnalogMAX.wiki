@@ -8,21 +8,21 @@ These commands apply since module revision 02.
 
 
 
-"**1**"  &nbsp;  Sets the pre-amplification of the ADC's input to 1
+"**1**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 1
 
-"**2**" &nbsp; Sets the pre-amplification of the ADC's input to 2
+"**2**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 2
 
-"**4**" &nbsp; Sets the pre-amplification of the ADC's input to 4
+"**4**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 4
 
-"**8**" &nbsp; Sets the pre-amplification of the ADC's input to 8
+"**8**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 8
 
 
 
-"t"    The ADC measures 1 mega samples and saves the values into its SD-RAM
+"**t**" &nbsp;&nbsp; The ADC measures 1 mega samples and saves the values into its SD-RAM
 
-"x"    Instead of ADC values, the value "12345" is stored 1M times into its SD-RAM, values are transmitted via ".", "+" and "*"
+"**x**" &nbsp;&nbsp; Instead of ADC values, the value "12345" is stored 1M times into its SD-RAM, values are transmitted via ".", "+" and "*"
 
-"y"    Instead of ADC value, hexadecimal values, in ascending order, are generated and stored into the SD-RAM,
+"**y**" &nbsp;&nbsp; Instead of ADC value, hexadecimal values, in ascending order, are generated and stored into the SD-RAM,
         the values are transmitted in via "." ,  "+" and "*"
 
 
