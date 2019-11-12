@@ -34,7 +34,7 @@ These commands apply since module revision 02.
 
 "**+**" &nbsp;&nbsp; 128 values of stored ADC or generated measurements are transmitted
 
-"**\***" &nbsp;&nbsp; 16 kbit values of stored ADC or generated measurements are transmitted
+"*****" &nbsp;&nbsp; 16 kbit values of stored ADC or generated measurements are transmitted
 
 <br/>
 
@@ -44,11 +44,11 @@ These commands apply since module revision 02.
                TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"
 
 
-"F"   The module activates a square wave signal,
+"**F**"   The module activates a square wave signal,
         frequency = 10 kHz and  amplitude is +3,3 V / ground
         the signal is accessible on the pads
                - D5 in normal mode and
                - D6 in time inverted mode
 
-"f"   Deactivation of the square wave signal
+"**f**"   Deactivation of the square wave signal
 
