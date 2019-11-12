@@ -6,7 +6,9 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing 
 
 These commands apply since module revision 02.
 
-
+&nbsp; | &nbsp;
+------ | -----
+Stuff  | More things
 
 "**1**" &nbsp;&nbsp; Sets the pre-amplification of the ADC's input to 1
 
