@@ -6,17 +6,17 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing 
 
 These commands apply since module revision 02.
 <table border="0">
-  <tr style="border:none!important;">
-    <th style="border:none!important;">Month</th>
-    <th style="border:none!important;">Savings</th>
+  <tr border="0">
+    <th border="0">Month</th>
+    <th border="0">Savings</th>
   </tr>
-  <tr style="border:none!important;">
-    <td style="border:none!important;">January</td>
-    <td style="border:none!important;">$100</td>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
   </tr>
-  <tr style="border:none!important;">
-    <td style="border:none!important;">February</td>
-    <td style="border:none!important;">$80</td>
+  <tr>
+    <td>February</td>
+    <td>$80</td>
   </tr>
 </table>
 
