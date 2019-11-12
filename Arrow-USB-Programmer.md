@@ -51,17 +51,17 @@ Change on Windows:
 <u>Known issues:</u>
 * In case Arrow USB Blaster is selectable on Quartus, but no device can be detected, reinstall FTDI drivers from <http://www.ftdichip.com/Drivers/D2XX.htm>.
 * HW server service of quartus request only one time programmer from Arrow DLLs. In case of dynamically connect/disconnect FTDI programmer or other FTDI based boards it's sometimes needed to restart HW server service of Quartus to link again to the correct FTDI.  
+  
 
 >For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on [Arrow_USB_Programmer Setup Libraries Download Area](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer).  
 
-|For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on [Arrow_USB_Programmer Setup Libraries Download Area](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer).| 
 
-Linux
+### Linux
 Be sure you have the right permissions for doing as follows.
 
-Copy the file libjtag_hw_arrow.so to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .
-Make sure the Arrow USB Programmer is not linked to a virtual COM port.
-Please check readme of the download for more detailed instructions
+1. Copy the file libjtag_hw_arrow.so to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .
+1. Make sure the Arrow USB Programmer is not linked to a virtual COM port.
+   *Please check readme of the download for more detailed instructions
 
 The frequency of the JTAG clock TCK can be configured using an additional configuration file. The programmer hardware library searches the configuration data using different file names at two different locations.
 
