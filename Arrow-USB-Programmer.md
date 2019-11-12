@@ -54,7 +54,7 @@ Change on Windows:
 
 >For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on [Arrow_USB_Programmer Setup Libraries Download Area](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer).  
 
-<div bgcolor="#f2f2f2">For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on [Arrow_USB_Programmer Setup Libraries Download Area](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer).</div>  
+|For problems on Windows, please check Troubleshooting Guide and use Diagnostic program, available on [Arrow_USB_Programmer Setup Libraries Download Area](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer).| 
 
 Linux
 Be sure you have the right permissions for doing as follows.
