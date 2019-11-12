@@ -4,15 +4,16 @@ https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer
 
 One time installation of Quartus support libraries is needed. There are no custom USB drivers needed, WHQL certified Drivers from FTDIChip are used.
 
-Table of content
-Table of content
-Download Setup Files
-JTAG Frequency
-Installing Instruction of the newest version
-Windows
-Linux
-Revision change history
-Download Setup Files
+## Table of content  
+* Table of content
+* Download Setup Files
+* JTAG Frequency
+* Installing Instruction of the newest version
+* Windows
+* Linux
+* Revision change history  
+
+## Download Setup Files
 Arrow USB Programmer Setup Libraries
 JTAG Frequency
 Default JTAG Speed with driver Version 2.2 is 20 MHz.
