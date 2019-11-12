@@ -7,8 +7,8 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing 
 These commands apply since module revision 02.
 
 
-|:--- |:--- |
-|"1"  | Sets the pre-amplification of the ADC's input to 1|
+
+"**1**" &nbsp; Sets the pre-amplification of the ADC's input to 1
 
 "2"   Sets the pre-amplification of the ADC's input to 2
 
