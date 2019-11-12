@@ -8,7 +8,7 @@ These commands apply since module revision 02.
 
 
 
-"**1**" &nbsp; Sets the pre-amplification of the ADC's input to 1
+"**1**"  &nbsp;  Sets the pre-amplification of the ADC's input to 1
 
 "**2**" &nbsp; Sets the pre-amplification of the ADC's input to 2
 
