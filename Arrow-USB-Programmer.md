@@ -61,7 +61,7 @@ Be sure you have the right permissions for doing as follows.
 
 1. Copy the file libjtag_hw_arrow.so to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .
 1. Make sure the Arrow USB Programmer is not linked to a virtual COM port.
-   1.Please check readme of the download for more detailed instructions
+1. 1. Please check readme of the download for more detailed instructions
 
 The frequency of the JTAG clock TCK can be configured using an additional configuration file. The programmer hardware library searches the configuration data using different file names at two different locations.
 
