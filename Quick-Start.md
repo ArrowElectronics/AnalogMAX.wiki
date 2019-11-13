@@ -53,9 +53,7 @@ The path to this demo or notebook is:
 
 In the picture below these steps are shown.
 
-
-
-##Alter the comport to yours  
+## Alter the comport to yours  
 Every demo communicates with the module by a serial communication port. This port has been assigned
 a number during the driver installation. In our case it is **COM5**.  
 
