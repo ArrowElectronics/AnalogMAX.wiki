@@ -24,4 +24,4 @@ Jupyter.
 Jupyter has access to the user folder, so a convenient way is to copy the extracted demo folder
 (TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...) into your users folder, for example:
 
-C:\Users\Username\\**download folder**
+C:\Users\Username\ **download folder**
