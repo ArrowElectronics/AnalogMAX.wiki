@@ -78,7 +78,9 @@ automatically and can be selected trough the GUI.
 As an option, a default comport can be set at the beginning of the notebook.
 
 A notebook consists of cells, in which its content resides. Demos so far only contain one cell, to run the demo,
-the PC's focus must be upon the cell, left clicking into the cells source code focuses this cell.
+the PC's focus must be upon the cell, left clicking into the cells source code focuses this cell.  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/run_demo.png)  
 
 
 Now the demo can be run through pressing the run button,  
