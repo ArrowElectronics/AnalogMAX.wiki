@@ -83,10 +83,10 @@ the PC's focus must be upon the cell, left clicking into the cells source code f
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/run_demo.png)  
 
 
-Now the demo can be run through pressing the run button,  
-stopped by the button with the black rectangular,  
-reloaded through the circular arrow and lastly  
-reloaded and rerun by the two arrowed button.
+Now the demo can be run through pressing the **run** button,  
+**stopped** by the button with the black rectangular,  
+**reloaded** through the circular arrow and lastly  
+**reloaded and rerun** by the two arrowed button.
 
 The notebook can be closed either by closing the tab or via File → "Close and Halt".
 
