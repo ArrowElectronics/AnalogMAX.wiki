@@ -55,20 +55,20 @@ In the picture below these steps are shown.
 
 
 
-Alter the comport to yours
+##Alter the comport to yours  
 Every demo communicates with the module by a serial communication port. This port has been assigned
-a number during the driver installation. In our case it is COM5.
+a number during the driver installation. In our case it is **COM5**.  
 
 In dependency to the code of a demo, there are two variants.
 
-Variant 1:
+**Variant 1:**  
 At the beginning of the Notebook is a line:
 
 ser = serial.Serial('COM5', 115200)
                   or
 comport = 'COM5'
 
-Replace the comport number in red with yours and save this change by pressing "s" whilst holding the
+Replace the comport number in **red** with yours and **save** this change by pressing "**s**" whilst holding the
 control key (Ctrl + s).
 
 Variant 2:
