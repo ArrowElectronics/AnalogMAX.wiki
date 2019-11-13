@@ -21,7 +21,7 @@ and can be closed.
 ## Making the demos accessible for Jupyter
 The demo is available through a link in the parent page. The download is a folder, containing all the necessary
 files and documents. The download folder is compressed into a zip archive and need to be extracted, to be accessible for
-Jupyter.
+Jupyter.  
 Jupyter has access to the user folder, so a convenient way is to copy the extracted demo folder
 (TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...) into your users folder, for example:
 
