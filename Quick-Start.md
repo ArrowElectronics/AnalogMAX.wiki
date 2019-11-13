@@ -78,9 +78,9 @@ A notebook consists of cells, in which its content resides. Demos so far only co
 the PC's focus must be upon the cell, left clicking into the cells source code focuses this cell.
 
 
-Now the demo can be run through pressing the run button,
-stopped by the button with the black rectangular,
-reloaded through the circular arrow and lastly
+Now the demo can be run through pressing the run button,  
+stopped by the button with the black rectangular,  
+reloaded through the circular arrow and lastly  
 reloaded and rerun by the two arrowed button.
 
 The notebook can be closed either by closing the tab or via File → "Close and Halt".
@@ -92,7 +92,7 @@ All output of a notebooks cell is displayed below the cell.
 
 Anion: copy images from: https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Demo+ADC+data+acquisition+and+Fourier+transformation
 
-Using the demo
+## Using the demo  
 This demo is designed with the focus of capturing signals. Therefore the module works like a storage
 oscilloscope. After a trigger event, the module saves 1 million samples of ADC measurement in its SDRAM.
 
