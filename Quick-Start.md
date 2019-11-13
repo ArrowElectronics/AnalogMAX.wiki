@@ -66,12 +66,12 @@ ser = serial.Serial('COM5', 115200)
                   or
 comport = 'COM5'
 
-Replace the comport number in **red** with yours and **save** this change by pressing "**s**" whilst holding the
-control key (Ctrl + s).
+Replace the comport number in **red** with yours and **save** this change by pressing "**s**" **whilst holding** the
+**control key** (**Ctrl + s**).  
 
-Variant 2:
+**Variant 2:**  
 Some demos contain a graphical user interface. The available comport will be presented
-automatically and can be selected trough the GUI.
+automatically and can be selected trough the GUI.  
 As an option, a default comport can be set at the beginning of the notebook.
 
 A notebook consists of cells, in which its content resides. Demos so far only contain one cell, to run the demo,
