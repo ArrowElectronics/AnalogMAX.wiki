@@ -8,13 +8,14 @@ This guide is for restoring the firmware to factory condition, in case it has be
 
 For restoring the firmware of the module, one needs:
 
-Intel - Quartus prime Lite Edition - Version 18.1
-Arrow-USB-Blaster-Setup-2.2.exe (Install drivers if not done)
-the firmware, a *.pof file as part of the compressed demo folder
-Quartus prime and Arrow-USB-Blaster need to be installed prior to updating the firmware.
-In addition, the compressed folder needs to be extracted.
+* Intel - Quartus prime Lite Edition - Version 18.1
+* Arrow-USB-Blaster-Setup-2.2.exe (Install drivers if not done)
+* the firmware, a *.pof file as part of the compressed demo folder  
 
-In the windows start menu search for Intel FPGA 18.1. ... Lite Edition and open programmer.
+Quartus prime and Arrow-USB-Blaster need to be installed prior to updating the firmware.
+In addition, the compressed folder needs to be extracted.  
+
+In the **windows start menu** search for **Intel FPGA 18.1. ... Lite Edition** and open **programmer**.
 
 In its window press "Hardware Setup..." which leads to an other new window.
 
