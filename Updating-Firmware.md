@@ -19,13 +19,13 @@ In the **windows start menu** search for **Intel FPGA 18.1. ... Lite Edition** a
 
 In its window press "Hardware Setup..." which leads to an other new window.
 
-![](../blob/master/images/Quartus%20prime%20lite%20V18.1.png)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Quartus%20prime%20lite%20V18.1.png)
 
 
 In it press right next to "Currently selected hardware" and select "Arrow-USB-Blaster [USBX]",
 whereby the "X" in [USBX] is a placeholder.
 
-
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Quartus%20prime%20lite%20V18.1%20hardware%20setup.png)
 
 Then, press "Close" and return to the previous window.
 
@@ -33,7 +33,7 @@ Now the hardware is selected and through pressing "Add File" the downloaded *.po
 
 The window layout changes slightly.
 
-
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Quartus%20prime%20lite%20V18.1%20marker%20and%20start.png)
 
 
 Mark the "Program/Configure" box for the selected file. The programming of the FPGA is executed, when you press the button "Start".
