@@ -14,7 +14,7 @@ Anaconda command prompt, just press the windows key, type Anaconda prompt and op
 **conda install -c anaconda pyserial**
 
 into the command prompt an press enter. This starts the search for software dependencies of pyserial,
-you are asked to confirm the installation, to proceed press Y.
+you are asked to confirm the installation, to proceed press Y.  
 The console shows a message when pyserial is installed and thereafter the console is no longer needed
 and can be closed.
 
