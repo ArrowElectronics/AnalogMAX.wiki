@@ -11,7 +11,7 @@ At least with Anaconda installation on Windows, pyserial (python serial port sup
 included and has to be installed. This can be done from the Anaconda command prompt. To open the
 Anaconda command prompt, just press the windows key, type Anaconda prompt and open it. Enter
 
-conda install -c anaconda pyserial
+**conda install -c anaconda pyserial**
 
 into the command prompt an press enter. This starts the search for software dependencies of pyserial,
 you are asked to confirm the installation, to proceed press Y.
