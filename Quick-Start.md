@@ -29,7 +29,9 @@ Jupyter is based on the server client structure, the server is executed in the b
 inside your default browser.
 
 So opening it starts the server, which opens a console displaying status messages of the server.
-The console must be open all the time, you want Jupyter to run. You can minimize it.
+The console must be open all the time, you want Jupyter to run. You can minimize it.  
+<p color="#ff0000">Is need image here? Refer: [link](https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Installation+guide+for+Jupyter)  
+
 ## Opening a demo
 Generally, the Jupyter tab inside your browser is in itself a file browser. Jupyter has access only to
 your user or home folder which it displays after the program start. To start a notebook, one has to
