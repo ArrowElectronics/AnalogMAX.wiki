@@ -19,7 +19,7 @@ In the **windows start menu** search for **Intel FPGA 18.1. ... Lite Edition** a
 
 In its window press "Hardware Setup..." which leads to an other new window.
 
-![](../blob/master/images/Quartus%20prime%20lite%20V18.1.png)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Quartus%20prime%20lite%20V18.1.png)
 
 
 In it press right next to "Currently selected hardware" and select "Arrow-USB-Blaster [USBX]",
