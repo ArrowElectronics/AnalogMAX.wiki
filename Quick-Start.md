@@ -43,12 +43,11 @@ Left clicking on a folder opens it. Going back or a level up is accomplished by 
 of your browser.
 
 The path to this demo or notebook is:
-
-*Jupyter tab - Home folder  
+* Jupyter tab - Home folder  
    →   Download folder - TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...
-*Download folder - TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...  
+* Download folder - TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...  
    →   Demo folder - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y
-*Demo folder - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y  
+* Demo folder - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y  
    →   Demo or notebook - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y .ipynb  
 
 
