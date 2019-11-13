@@ -31,7 +31,8 @@ inside your default browser.
 So opening it starts the server, which opens a console displaying status messages of the server.
 The console must be open all the time, you want Jupyter to run. You can minimize it.  
 
-<p color="red">Is need image here? Refer: [link](https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Installation+guide+for+Jupyter)</p>  
+<span color="red">Is need image here?</span> Refer: [link](https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Installation+guide+for+Jupyter)  
+
 
 ## Opening a demo
 Generally, the Jupyter tab inside your browser is in itself a file browser. Jupyter has access only to
