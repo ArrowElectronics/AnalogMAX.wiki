@@ -31,7 +31,7 @@ inside your default browser.
 So opening it starts the server, which opens a console displaying status messages of the server.
 The console must be open all the time, you want Jupyter to run. You can minimize it.  
 
->Is need image here? Refer: [link](https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Installation+guide+for+Jupyter)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Jupyter_Notebook_cmd.png)  
 
 
 ## Opening a demo
@@ -51,7 +51,10 @@ The path to this demo or notebook is:
    →   Demo or notebook - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y .ipynb  
 
 
-In the picture below these steps are shown.
+In the picture below these steps are shown.  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Opening_Demo.png)  
+
 
 ## Alter the comport to yours  
 Every demo communicates with the module by a serial communication port. This port has been assigned
