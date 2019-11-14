@@ -19,7 +19,7 @@ AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acqui
 
 
 ### Further Details
-See [product brief](../blob/master/board_design/AnalogMAX%20portfolio%20PB.pdf) for a summary of product features and benefits.
+See [AnalogMAx Portifolio product brief](../blob/master/board_design/AnalogMAX%20portfolio%20PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
 TBD  
