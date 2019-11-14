@@ -24,13 +24,11 @@ For summary of product features and benefits, see
 [AnalogMAX-DAQ1 product brief](../blob/master/board_design/AnalogMax%20DAQ1_PB.pdf)  
 [AnalogMAX-DAQ2 product brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)  
 
-See [AnalogMAx Portifolio product brief](../blob/master/board_design/AnalogMAX%20portfolio%20PB.pdf) for a summary of product features and benefits.
 
 ### Featured Products
-TBD  
-These are just examples of how this should look:  
-[Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
-[Analog Devices ADXL356](https://www.arrow.com/en/products/search?cat=&q=ADXL356&r=true): 3-axis accelerometer serves as a vibration sensor
+Need clarification  
+[ANALOGMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh): -------  
+[ANALOGMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh): -------
 
 
 # Evaluation Kit
