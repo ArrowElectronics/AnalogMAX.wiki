@@ -4,7 +4,7 @@
 These boards feature high-performance sensing and analog signal chain technologies from Analog Devices and the non-volatile low-cost Intel MAX 10 FPGA. Rapid development and testing enabled by an out-of-the-box experience that includes Jupyter notebook demos with Python code.  
 
 |AnalogMAX     |Capabilities  |
-|:-------------|:-------------|
+|:---------------|:----|
 |AnalogMAX-01  |Sensor fusion board including optical smoke and aerosol detection capabilities using the ADPD188BI|
 |AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR ADC for instrumentation applications|
 |AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule® for ideal for small-form factor applications|  
