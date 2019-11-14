@@ -17,9 +17,7 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar (part num
   * Connecting SMA cables from any user-generated signal
   * Looping back an internal square wave which is generated on the module itself
 * The ADC is controlled by an Intel® MAX® 10 FPGA, which manages a serial command protocol across a USB interface. Serial commands are sent to the module to cause it to generate a sample record and then respond with the sample values.
-* The iCOMOX Monitor PC software provides a Graphical User Interface (GUI) for a PC to communicate with the iCOMOX. 
 
-## Block Diagram
 <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
 
 # Next Steps
