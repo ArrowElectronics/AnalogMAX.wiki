@@ -10,7 +10,7 @@ These boards feature high-performance sensing and analog signal chain technologi
 |AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule® for ideal for small-form factor applications|  
 
 |![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png)|![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png)|![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png)|
-|:------:|:------:|:-------:|
+|:-------:|:-------:|:-------:|
 |[AnalogMAX-01](https://www.arrow.com/en/products/analogmax-01/trenz-electronic-gmbh)|[AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh)|[AnalogMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh)|  
 
 The AnalogMAX portfolio includes:  
