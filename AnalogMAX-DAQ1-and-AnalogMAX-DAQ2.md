@@ -25,10 +25,16 @@ For summary of product features and benefits, see
 [AnalogMAX-DAQ2 product brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)  
 
 
-### Featured Products
-Need clarification  
-[ANALOGMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh): -------  
-[ANALOGMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh): -------
+### Featured Products  
+#### AnalogMAX-DAQ1:  
+[Intel® MAX® 10 FPGA (part #:10M08SAU169C8G)]: Non-volatile low-cost FPGAs
+[AD4000/ AD4001/ AD4003/ AD4020]: 16-/18-/20-Bit Easy Drive, Differential SAR ADCs
+[AD8251]: 10 MHz, G = 1, 2, 4, 8 iCMOS® Programmable Gain Instrumentation Amplifier
+[AD8475]: Precision, Selectable Gain, Fully Differential Funnel Amplifier
+[LT8607]: 42 V, 750 mA Synchronous Step-Down Regulator with 2.5 μA Quiescent Current
+[ADR4540]: Ultra-Low-Noise, High-Accuracy 4.096 V Voltage Reference
+[LT3471]: Dual 1.3 A, 1.2 MHz Boost/Inverter in 3 mm × 3 mm DFN
+[ADP160]: Ultra-Low Quiescent Current 150 mA, CMOS Linear Regulator
 
 
 # Evaluation Kit
