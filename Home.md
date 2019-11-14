@@ -15,7 +15,7 @@ These boards feature high-performance sensing and analog signal chain technologi
 |:------------------------------------------------------------:|:----:|:----:|
 |[AnalogMAX-01](https://www.arrow.com/en/products/analogmax-01/trenz-electronic-gmbh)   |[AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh)|[AnalogMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh)|  
 
-
+<br/>
 The Arrow AnalogMax family of products is described in the following Wiki pages:
 * AnalogMAX-01 (TBD)
 * [AnalogMAX-DAQ1 and AnalogMAX-DAQ2](AnalogMAX-DAQ1-and-AnalogMAX-DAQ2)
