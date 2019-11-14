@@ -1,6 +1,6 @@
 ### Where to buy  
 
-Please see [Arrow](www.arrow.com/analogmax) website to purchase
+Please see [Arrow](http://www.arrow.com/analogmax) website to purchase
 
 | Board Name | Part # |
 | :--------- | :----- |
