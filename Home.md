@@ -1,3 +1,8 @@
+# AnalogMAX Series  
+## Rapid Prototyping and Product Development Platforms  
+
+These boards feature high-performance sensing and analog signal chain technologies from Analog Devices and the non-volatile low-cost Intel MAX 10 FPGA. Rapid development and testing enabled by an out-of-the-box experience that includes Jupyter notebook demos with Python code.  
+
 The AnalogMAX portfolio includes:  
 
 **AnalogMAX-01:** Sensor fusion board including optical smoke and aerosol detection capabilities using the ADPD188BI.  
