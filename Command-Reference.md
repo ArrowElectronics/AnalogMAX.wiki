@@ -38,17 +38,17 @@ These commands apply since module revision 02.
 
 <br/>
 
-"**?**" &nbsp;&nbsp; The module returns its ID:
+"**?**" &nbsp;&nbsp; The module returns its ID:  
                TEI0015 with ADC AD4003 / 2 MSps returns "1"
                TEI0016 with ADC ADAQ7988 / 0.5 MSps returns "2"
                TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"
 
 
-"**F**"   The module activates a square wave signal,
+"**F**" &nbsp;&nbsp; The module activates a square wave signal,
         frequency = 10 kHz and  amplitude is +3,3 V / ground
         the signal is accessible on the pads
                - D5 in normal mode and
                - D6 in time inverted mode
 
-"**f**"   Deactivation of the square wave signal
+"**f**" &nbsp;&nbsp; Deactivation of the square wave signal
 
