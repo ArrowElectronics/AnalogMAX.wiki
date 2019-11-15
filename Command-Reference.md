@@ -40,15 +40,15 @@ These commands apply since module revision 02.
 
 "**?**" &nbsp;&nbsp; The module returns its ID:  
   &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0015 with ADC AD4003 / 2 MSps returns "1"  
-  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016 with ADC ADAQ7988 / 0.5 MSps returns "2"  
-  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"  
+  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016 with ADC ADAQ7988 / 0.5 MSps returns "2"  
+  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"  
 
 
 "**F**" &nbsp;&nbsp; The module activates a square wave signal,  
- &nbsp;&nbsp; &nbsp;&nbsp; frequency = 10 kHz and  amplitude is +3,3 V / ground  
- &nbsp;&nbsp; &nbsp;&nbsp; the signal is accessible on the pads  
- &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; - D5 in normal mode and  
- &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; - D6 in time inverted mode  
+ &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; frequency = 10 kHz and  amplitude is +3,3 V / ground  
+ &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; the signal is accessible on the pads  
+ &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; - D5 in normal mode and  
+ &nbsp;&nbsp; &nbsp;&nbsp;  &nbsp;&nbsp; &nbsp;&nbsp; - D6 in time inverted mode  
 
 "**f**" &nbsp;&nbsp; Deactivation of the square wave signal
 
