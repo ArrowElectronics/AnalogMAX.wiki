@@ -3,7 +3,7 @@
 * [AnalogMAX DAQ1 and AnalogMAX DAQ2][DAQs]
 * [AnalogMAX DAQ1 and DAQ2 Evaluation Kits][Eval]  
   * [Quick Start][quick]  
-  * [Installing GUI PC Software (Jupyter Notebook)][jupyter]
+  * [Installing GUI PC Software][jupyter]
   * [Updating Firmware][Firmware]
   * [Arrow USB Programmer][USB]  
   * [Command Reference][cmd] 
