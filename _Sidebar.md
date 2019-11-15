@@ -2,10 +2,10 @@
 * [AnalogMAX][home]  
 * [AnalogMAX DAQ1 and AnalogMAX DAQ2][DAQs]
 * [AnalogMAX DAQ1 and DAQ2 Evaluation Kits][Eval]  
-  * [Arrow USB Programmer][USB]
-  * [Installing GUI PC Software (Jupyter Notebook)][jupyter]
   * [Quick Start][quick]  
-  * [Updating Firmware][Firmware]  
+  * [Installing GUI PC Software (Jupyter Notebook)][jupyter]
+  * [Updating Firmware][Firmware]
+  * [Arrow USB Programmer][USB]  
   * [Command Reference][cmd] 
 
 [home]: https://github.com/ArrowElectronics/AnalogMAX/wiki
