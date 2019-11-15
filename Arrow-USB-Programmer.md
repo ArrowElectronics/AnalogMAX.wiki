@@ -26,10 +26,10 @@ FT2232H	       | 20 MHz	           | 15 MHz, 10 MHz, 7.5 MHz, 6 MHz … 460 Hz
   
 <br/>  
 
-Change on Linux:  
+Changes for Linux:  
 * Change via [Quartus Tools](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html) or ".arrow_usb_blaster.conf" file, see install instructions  
 
-Change on Windows:  
+Changes for Windows:  
 * Change via [Quartus Tools](https://www.intel.com/content/www/us/en/programmable/support/support-resources/knowledge-base/solutions/rd06242013_922.html) or change registry:
    * Open Registry Editor on section: HKEY_LOCAL_MACHINE\SOFTWARE\
    * Browse to Altera Corporation\JTAGServer\Hardware_Arrow_USB_Blaster
@@ -60,7 +60,7 @@ Change on Windows:
 ### Linux
 Be sure you have the right permissions for doing as follows.
 
-1. Copy the file [libjtag_hw_arrow.so](http://libjtag_hw_arrow.so/) to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .
+1. Copy the file libjtag_hw_arrow.so to the directory linux64 of thw Quartus installation directory e.g. /usr/local/intelFPGA_lite/19.1/quartus/linux64 .
 1. Make sure the Arrow USB Programmer is not linked to a virtual COM port.
     * Please check readme of the download for more detailed instructions
 
