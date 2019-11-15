@@ -32,9 +32,9 @@ These commands apply since module revision 02.
 
 "**.**" &nbsp;&nbsp; A single value of stored ADC or generated measurement is transmitted
 
-"**+**" &nbsp;&nbsp; 128 values of stored ADC or generated measurements are transmitted
+"**+**" &nbsp;&nbsp;128 values of stored ADC or generated measurements are transmitted
 
-"**\***" &nbsp;&nbsp; 16 kbit values of stored ADC or generated measurements are transmitted
+"**\***" &nbsp;&nbsp;16 kbit values of stored ADC or generated measurements are transmitted
 
 <br/>
 
