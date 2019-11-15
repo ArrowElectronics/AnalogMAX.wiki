@@ -39,7 +39,7 @@ These commands apply since module revision 02.
 <br/>
 
 "**?**" &nbsp;&nbsp; The module returns its ID:  
-               TEI0015 with ADC AD4003 / 2 MSps returns "1"
+  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;TEI0015 with ADC AD4003 / 2 MSps returns "1"
                TEI0016 with ADC ADAQ7988 / 0.5 MSps returns "2"
                TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"
 
