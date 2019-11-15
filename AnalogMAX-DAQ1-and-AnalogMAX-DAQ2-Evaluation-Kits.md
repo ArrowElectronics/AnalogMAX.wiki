@@ -10,8 +10,8 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar (part num
 
 # Architecture
 * The module contains a high speed, high resolution, low power Analog to Digital Converter (ADC)
-  * AnalogMAX-DAQ1 contains a AD4003 TBD--------------- description
-  * AnalogMAX-DAQ2 contains a ADAQ7980 16-Bit, 1 MSPS
+  * AnalogMAX-DAQ1: Based on Analog Devices' AD4000 Series 16-/18-/20-Bit Easy Drive, Differential SAR ADCs  
+  * AnalogMAX-DAQ2: Based on Analog Devices' ADAQ7980/ADAQ7988 16-Bit, 1 MSPS/500 kSPS, μModule® Data Acquisition System  
 * The analog signal source may be generated a number of ways:
   * Connecting SMA cables from an Analog Devices Symphona sine wave generator board
   * Connecting SMA cables from any user-generated signal
