@@ -56,7 +56,7 @@ In the picture below these steps are shown.
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Opening_Demo.png)  
 
 
-## Alter the comport to yours  
+## Alter the COM port to yours  
 Every demo communicates with the module by a serial communication port. This port has been assigned
 a number during the driver installation. In our case it is **COM5**.  
 
