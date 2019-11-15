@@ -22,7 +22,7 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar (part num
 
 # Next Steps
 * [Quick Start](Quick-Start)
-* [Installing GUI PC Software](Installing-GUI-PC-Software)
+* [Installing GUI PC Software (Jupyter Notebook)](Installing-GUI-PC-Software)
 * [Updating Firmware](Updating-Firmware)
 
 # Reference documentation
