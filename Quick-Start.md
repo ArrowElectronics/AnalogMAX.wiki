@@ -118,5 +118,3 @@ One can set up a pre amplification gain of the input signal and the amount of sa
 By pressing the button Capture FFT data, the input signal will be plotted and shown.
   
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/signal_spectrum.jpg)  
-
-   <img src="https://github.com/ArrowElectronics/iCOMOX/blob/master/images/TBD.png" width="200">
