@@ -20,7 +20,7 @@ These commands apply since module revision 02.
 
 "**x**" &nbsp;&nbsp; Instead of ADC values, the value "12345" is stored 1M times into its SD-RAM, values are transmitted via ".", "+" and "*"
 
-"**y**" &nbsp;&nbsp; Instead of ADC value, hexadecimal values, in ascending order, are generated and stored into the SD-RAM,the values are &nbsp;&nbsp;&nbsp;&nbsp; transmitted in via "." ,  "+" and "*"
+"**y**" &nbsp;&nbsp; Instead of ADC value, hexadecimal values, in ascending order, are generated and stored into the SD-RAM,the values are transmitted in via "." ,  "+" and "*"
 
 <br/>
 
