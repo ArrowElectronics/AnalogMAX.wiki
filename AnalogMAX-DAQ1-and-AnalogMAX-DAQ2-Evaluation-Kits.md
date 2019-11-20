@@ -32,5 +32,6 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar. They bot
   - [DAQ2](https://github.com/ArrowElectronics/AnalogMAX/blob/master/Bill%20of%20Materials/BOM_DAQ2-TEI0016.csv)
 * Schematics  
   - [DAQ1](https://github.com/ArrowElectronics/AnalogMAX/blob/master/Schematics/DAQ1_schematic.PDF)
+  - [DAQ2](https://github.com/ArrowElectronics/AnalogMAX/blob/master/Schematics/DAQ2_schematic.PDF)
 * [AnalogMAX-DAQ1 Product Brief](../blob/master/board_design/AnalogMax%20DAQ1_PB.pdf)
 * [AnalogMAX-DAQ2 Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)
