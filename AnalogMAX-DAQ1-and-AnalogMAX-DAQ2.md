@@ -35,7 +35,7 @@ For summary of product features and benefits, see
 ### Featured Products
 |Component                        |Description | AnalogMAX-DAQ1 | AnalogMAX-DAQ2 |
 |:--------------------------------|:------------|:-----:|:-----:|
-|[Intel® MAX® 10 FPGA (part#:10M08SAU169C8G)](https://www.arrow.com/products/10m08sau169c8g/intel) |Non-volatile low-cost FPGAs| &#10003; | &#10003; |
+|[Intel® MAX® 10 FPGA (part #:10M08SAU169C8G)](https://www.arrow.com/products/10m08sau169c8g/intel) |Non-volatile low-cost FPGAs| &#10003; | &#10003; |
 |[AD4000](https://www.arrow.com/products/search?q=AD4000&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;)/ [AD4001](https://www.arrow.com/products/search?cat=&q=AD4001&r=true)/ [AD4003](https://www.arrow.com/products/search?q=AD4003&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;)/ [AD4020](https://www.arrow.com/products/search?q=AD4020&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;) |16-/18-/20-Bit Easy Drive, Differential SAR ADCs| &#10003; | &#215; |
 | [ADAQ7980](https://www.arrow.com/products/search?cat=&q=ADAQ7980&r=true)/ [ADAQ7988](https://www.arrow.com/products/search?cat=&q=ADAQ7988&r=true) |16-bit, 1MSPS/500kSPS, μModule® Data Acquisition System| &#215; | &#10003; |
 |[AD8251](https://www.arrow.com/products/search?cat=&q=AD8251&r=true) |10 MHz, G = 1, 2, 4, 8 iCMOS® Programmable Gain Instrumentation Amplifier| &#10003; | &#10003; |
