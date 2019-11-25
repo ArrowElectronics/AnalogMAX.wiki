@@ -94,9 +94,6 @@ Often demos gather data from the module and display them in graph plots.
 All output of a notebooks cell is displayed below the cell.
 
 
-
-Anion: copy images from: https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Demo+ADC+data+acquisition+and+Fourier+transformation
-
 ## Using the demo  
 This demo is designed with the focus of capturing signals. Therefore the module works like a storage
 oscilloscope. After a trigger event, the module saves 1 million samples of ADC measurement in its SDRAM.
@@ -105,13 +102,13 @@ The demo scans for existing comports in its initialisation phase. So the module 
 to the computer prior to running the demo.
 
 When this demo runs, it displays a graphical user interface, setup the comport, the demo automatically selects
-the module.After this, the demo and the module can communicate.
+the module. After this, the demo and the module can communicate.
   
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/using_demo.jpg)  
 
 Now supply a signal to the inputs (via SMA jack or connector J8).
 An other option is to use the modules square wave signal output. Connect the digital outputs D5 and D6 to
-the input pins (Anion fix pin names). Activate the signal through the checkbox.
+the input pins. Activate the signal through the checkbox.
 Be careful, do not short the outputs D5 or D6 to ground.
 
 One can set up a pre amplification gain of the input signal and the amount of samples to be processed.
