@@ -19,7 +19,7 @@ The console shows a message when pyserial is installed and thereafter the consol
 and can be closed.
 
 ## Making the demos accessible for Jupyter
-Depending on the type of board you have, download one of the following demos:
+Depending on the type of board you have, download one of the following demos. The AnalogMAX-DAQ2 may have two file options C8A and C8B which depend on the type of ADC installed on the board. The ADAQ7980 part is installed by default and corresponds to the file with C8B in the file name. In this case you should download that file:
 * [AnalogMAX-DAQ1](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/2.5x8.65/TEI0015/Reference_Design/Jupyter)
 * [AnalogMAX-DAQ2](https://shop.trenz-electronic.de/de/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/2.5x8.65/TEI0016/Reference_Design/Jupyter)
 
