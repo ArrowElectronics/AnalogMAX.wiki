@@ -19,7 +19,12 @@ The console shows a message when pyserial is installed and thereafter the consol
 and can be closed.
 
 ## Making the demos accessible for Jupyter
-The demo is available [here](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/2.5x8.65/TEI0015/Reference_Design/Jupyter). The download is a folder, containing all the necessary files and documents. The **download folder** is compressed into a zip archive and need to be extracted, to be accessible for
+Depending on the type of board you have, download one of the following demos:
+* [AnalogMAX-DAQ1](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/2.5x8.65/TEI0015/Reference_Design/Jupyter)
+* [AnalogMAX-DAQ2](https://shop.trenz-electronic.de/de/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/2.5x8.65/TEI0016/Reference_Design/Jupyter)
+
+
+The download is a folder, containing all the necessary files and documents. The **download folder** is compressed into a zip archive and need to be extracted, to be accessible for
 Jupyter.  
 Jupyter has access to the user folder, so a convenient way is to copy the extracted demo folder
 (TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...) into your users folder, for example:
