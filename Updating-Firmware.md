@@ -1,8 +1,5 @@
 Before updating firmware, it is necessary to install the Arrow USB Programmer and associated drivers as described [here](Arrow-USB-Programmer).
 
-Anion: please copy graphics from here and use them:
-https://wiki.trenz-electronic.de/display/PD/TEI0015+-+Jupyter+Firmware+Update
-
 The module is shipped with the Firmware suitable for all Reference designs.
 This guide is for restoring the firmware to factory condition, in case it has been altered.
 
