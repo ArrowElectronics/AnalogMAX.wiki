@@ -58,3 +58,13 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
 1. 1x6 pin header, J4 (Not assembled)  
 1. 1x4 Header, J3 (Not assembled)  
 1. 1x14 pin header, J1 (Not assembled)  
+
+### Initial Delivery State  
+
+ Storage device name | Content | Notes 
+:--------------------|:--------|:------
+ Quad SPI Flash      | Not Programmed	|  
+ EEPROM | Programmed | FTDI configuration |
+ SDRAM	| Not Programmed |  
+
+  
