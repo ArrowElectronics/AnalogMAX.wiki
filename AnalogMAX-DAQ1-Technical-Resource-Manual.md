@@ -394,7 +394,7 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
          <td> ADBUS0 </td>
          <td> TCK </td>
          <td> FPGA bank 1B, pin G2 </td>
-         <td colspan="4"> JTAG interface </td>
+         <td rowspan="4"> JTAG interface </td>
      </tr>
      <tr>
          <td> ADBUS1 </td>
