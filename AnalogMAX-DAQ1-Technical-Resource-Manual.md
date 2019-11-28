@@ -4,7 +4,7 @@ The Trenz Electronic TEI0015 is a commercial-grade, low cost and small size modu
 
 Refer to <http://trenz.org/tei0015-info> for the current online version of this manual and other available documentation.  
 
-## Key Features  
+### Key Features  
 * Intel® MAX 10 Commercial [10M08SAU169C8G]  
     * Package: UBGA-169  
     * Speed Grade: C8 (Slowest)
@@ -27,15 +27,13 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
     * Differential Amplifier  
     * Operational Amplifier  
 
-## Block Daigram  
+### Block Daigram  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_BD.png)  
 
-## Main Components  
+### Main Components  
   
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_main_components.png)  
-
-  
 
 **TEI0015 main components**  
 
