@@ -61,10 +61,387 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
 
 ### Initial Delivery State  
 
- Storage device name | Content | Notes 
-:--------------------|:--------|:------
- Quad SPI Flash      | Not Programmed	|  
- EEPROM | Programmed | FTDI configuration |
- SDRAM	| Not Programmed |  
+| Storage device name | Content | Notes |
+|:--------------------|:--------|:------|
+| Quad SPI Flash      | Not Programmed	|  |
+| EEPROM | Programmed | FTDI configuration |
+| SDRAM	| Not Programmed |  |  
+  
+**Table:** Initial delivery state of programmable devices on the module  
+
+
+### Configuration Signals  
+
+The FPGA configuration for Intel MAX 10 FPGAs can be stored through JTAG interface either in external configuration device (QSPI flash memory U5) or on the FPGA itself since the Intel MAX 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the non-volatile memory when the board is powered up.  
+
+To configure the FPGA directly, the JTAG interface can be used to configure the FPGA volatile, means the configuration is lost after power off. 
+
+Reset process must be done by pressing push button S1.  
+
+| Signal | Push Button | Pin Header | Note |
+|--------|-------------|------------|------|
+| RESET  | S1          | J2         | Connected to nCONFIG |  
+
+**Table:** Reset process  
+
+
+
+# Signals, Interfaces and Pins  
+
+### I/Os on Pin Headers and Connectors  
+
+<table>
+     <tr>
+         <th> FPGA Bank </th>
+         <th> Connector Designator </th>
+         <th> I/O Signal Count </th>
+         <th> Voltage Level </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Bank 1A </td>
+         <td> J1 </td>
+         <td> 7 </td>
+         <td> 3.3V </td>
+         <td> AIN0...6 </td>
+     </tr>
+     <tr>
+         <td> Bank 1B </td>
+         <td> J4 </td>
+         <td> 5 </td>
+         <td> 3.3V </td>
+         <td> JTAG interface </td>
+     </tr>
+     <tr>
+         <td> Bank 2 </td>
+         <td> J1 </td>
+         <td> 4 </td>
+         <td> 3.3V </td>
+         <td> DIO2...5 </td>
+     </tr>
+     <tr>
+        <td rowspan="2"> Bank 5 </td>
+        <td> J2 </td>
+        <td> 9 </td>
+        <td> 3.3V </td>
+        <td> DIO6...14 </td>
+    </tr>
+    <tr>
+        <td> J1	</td>
+        <td> 2 </td>
+        <td> 3.3V </td>
+        <td> DIO0...1 </td>
+    </tr>
+    <tr>
+       <td> Bank 8 </td>
+       <td> J2 </td>
+       <td> 1 </td>
+       <td> 3.3V </td>
+       <td> RESET </td>
+    </tr>
+</table>
+
+**Table:** General I/Os to Pin Headers and connectors information  
+
+
+### FPGA I/O Banks  
+
+<table>
+     <tr>
+         <th> FPGA Bank </th>
+         <th> I/O Signal Count </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td rowspan="2"> Bank 1A </td>
+         <td> 7 </td>
+         <td> 1x14 Pin header, J1 </td>
+         <td> AIN0...6 </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> Jumper, J3 </td>
+         <td> AIN7 </td>
+     </tr>
+     <tr>
+         <td> Bank 1B </td>
+         <td> 5 </td>
+         <td> 1x6 Pin header, J4 </td>
+         <td> JTAG_EN, TDI, TDO, TMS, TCK </td>
+     </tr>
+     <tr>
+        <td rowspan="4"> Bank 2 </td>
+        <td> 4 </td>
+        <td> 1x14 Pin header, J1 </td>
+        <td> D2...5 </td>
+    </tr>
+    <tr>
+        <td> 5 </td>
+        <td> A2D, U15 </td>
+        <td> ADC_EN, ADC_SDI, ADC_SDO, ADC_SCK, ADC_CNV </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> 12MHz Oscillator, U7 </td>
+        <td> CLK12M </td>
+    </tr>
+    <tr>
+        <td> 2 </td>
+        <td> Amplifier, U12 </td>
+        <td> nIAMP_A0, nIAMP_A1 </td>
+    </tr>
+    <tr>
+       <td> Bank 3 </td>
+       <td> 22 </td>
+       <td> SDRAM, U2 </td>
+       <td> RAM_ADDR_CMD </td>
+    </tr>
+    <tr>
+       <td rowspan="3"> Bank 5 </td>
+       <td> 9 </td>
+       <td> 1x14 Pin header, J2 </td>
+       <td> DIO6...14 </td>
+    </tr>
+    <tr>
+        <td> 2 </td>
+        <td> 1x14 Pin header, J1 </td>
+        <td> DIO0...1 </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> D12_R </td>
+        <td> DIO12 </td>
+    </tr>
+    <tr>
+       <td rowspan="3"> Bank 6 </td>
+       <td> 16 </td>
+       <td> SDRAM, U2 </td>
+       <td> DQ0...15 </td>
+    </tr>
+    <tr>
+        <td> 2 </td>
+        <td> SDRAM, U2 </td>
+        <td> DQM0...1 </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> D11_R </td>
+        <td> DIO11 </td>
+    </tr>
+    <tr>
+       <td rowspan="5"> Bank 8 </td>
+       <td> 8 </td>
+       <td> User Red LEDs, D2...9 </td>
+       <td> LED0...7 </td>
+    </tr>
+    <tr>
+        <td> 6 </td>
+        <td> SPI Flash, U5 </td>
+        <td> F_CS, F_CKL, F_DI, F_DO, nSTATUS, DEVCLRn </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> Red LED, D10 </td>
+        <td> CONF_DONE </td>
+    </tr>
+    <tr>
+        <td> 6 </td>
+        <td> FTDI JTAG/UART Adapter, U3 </td>
+        <td> BDBUS0...5 </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> Push Button, S2 </td>
+        <td> USER_BTN </td>
+    </tr>
+</table>
+
+**Table:** FPGA I/O Banks  
+
+
+### Micro-USB2 Connector  
+
+The Micro-USB2 connector J9 provides an interface to access the UART and JTAG functions via FTDI FT2232 chip. The use of this feature requires that USB driver is installed on your host PC.  
+
+| Pins | Connected to |	Note |
+|------|--------------|------|
+| VBUS | USB_VBUS |  |
+| D+   | FTDI FT2232H U3, DP pin |  |
+| D-   | FTDI FT2232H U3, DM pin |  |  
+
+**Table:** Micro USB-2 connector pins  
+
+
+### JTAG Interface  
+
+JTAG access to the TEI0015 SoM through pin header connector J4.  
+
+| JTAG Signal | Pin Header Connector | Note |
+|-------------|----------------------|------|
+| TMS	      | J4-6 |  |
+| TDI         | J4-5 |  |
+| TDO         | J4-4 |  |
+| TCK	      | J4-3 |  |
+| JTAG_EN     | J4-2 | Pulled-up to 3.3V |  
+
+**Table:** JTAG pins connection  
+
+
+# On-board Peripherals  
+
+| Chip/Interface | Designator | Notes |
+|----------------|------------|-------|
+| SDRAM	| U2 |  |
+| FTDI FT2232H | U3 | JTAG/UART Adapter |
+| SPI Flash | U5 |  |
+| EEPROM | U9 |  |
+| Oscillator | U7 | 12 MHz clock source |
+| ADC |	U12, U14 | Analog to Digital Converter |
+| Push Buttons | S1...2	|  |
+| 8x User LEDs | D2...9 | Red LEDs |  
+
+**Table:** On board peripherals  
+
+
+### SDRAM  
+
+TEI0015 is equipped with a Winbond 64 MBit (8 MByte) SDRAM chip in standard configuration, variants with 256 Mbit (32 MByte) memory density are also available. The SDRAM chip is connected to the FPGA bank 3 and 6 via 16-bit memory interface with 166MHz clock frequency and CL3 CAS latency.  
+
+
+<table>
+     <tr>
+         <th> SDRAM I/O Signals </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Address inputs </td>
+         <td> A0 ... A13 </td>
+         <td> bank 3 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Bank address inputs </td>
+         <td> BA0 / BA1 </td>
+         <td> bank 3 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Data input/output </td>
+         <td> DQ0 ... DQ15 </td>
+         <td> bank 6 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Data mask </td>
+         <td> DQM0 ... DQM1 </td>
+         <td> bank 6 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Clock </td>
+         <td> CLK </td>
+         <td> bank 3 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td rowspan="5"> Control Signals </td>
+         <td> CS </td>
+         <td> bank 3 </td>
+         <td> Chip select </td>
+     </tr>
+     <tr>
+         <td> CKE </td>
+         <td> bank 3 </td>
+         <td> Clock enable </td>
+     </tr>
+     <tr>
+         <td> RAS </td>
+         <td> bank 3 </td>
+         <td> Row Address Strobe </td>
+     </tr>
+     <tr>
+         <td> CAS </td>
+         <td> bank 3 </td>
+         <td> Column Address Strobe </td>
+     </tr>
+     <tr>
+         <td> WE </td>
+         <td> bank 3 </td>
+         <td> Write Enable </td>
+     </tr>
+</table>
+
+**Table:** SDRAM interface IOs and pins  
+
+
+### FTDI FT2232H  
+
+The FTDI chip U3 converts signals from USB2 to a variety of standard serial and parallel interfaces. Refer to the FTDI data sheet to get information about the capacity of the FT2232H chip. FTDI FT2232H chip is used in MPPSE mode for JTAG, 6 I/O's of Channel B are routed to FPGA bank 8 of the FPGA SoC and are usable for example as GPIOs, UART or other standard interfaces.  
+
+The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.  
+
+<table>
+     <tr>
+         <th> FTDI Chip U3 Pin </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> ADBUS0 </td>
+         <td> TCK </td>
+         <td> FPGA bank 1B, pin G2 </td>
+         <td colspan="4"> JTAG interface </td>
+     </tr>
+     <tr>
+         <td> ADBUS1 </td>
+         <td> TDI </td>
+         <td> FPGA bank 1B, pin F5 </td>
+     </tr>
+     <tr>
+         <td> ADBUS2 </td>
+         <td> TDO </td>
+         <td> FPGA bank 1B, pin F6 </td>
+     </tr>
+     <tr>
+         <td> ADBUS3 </td>
+         <td> TMS </td>
+         <td> FPGA bank 1B, pin G1 </td>
+     </tr>
+     <tr>
+         <td> BDBUS0 </td>
+         <td> BDBUS0 </td>
+         <td> FPGA bank 8, pin A4 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS1 </td>
+         <td> BDBUS1 </td>
+         <td> FPGA bank 8, pin B4 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS3 </td>
+         <td> BDBUS3 </td>
+         <td> FPGA bank 8, pin A6 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS4 </td>
+         <td> BDBUS4 </td>
+         <td> FPGA bank 8, pin B6 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS5 </td>
+         <td> BDBUS5 </td>
+         <td> FPGA bank 8, pin A7 </td>
+         <td> User configurable </td>
+     </tr>
+</table>
+    
 
   
