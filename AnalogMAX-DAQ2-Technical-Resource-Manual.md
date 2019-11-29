@@ -70,7 +70,7 @@ Refer to <http://trenz.org/tei0016-info> for the current online version of this 
 | EEPROM | Programmed | FTDI configuration |
 | SDRAM	| Not Programmed |  |  
   
-**Table:** Initial delivery state of programmable devices on the module  
+**Table: Initial delivery state of programmable devices on the module**  
 
 ### Configuration Signals  
 
@@ -84,7 +84,7 @@ Reset process must be done by pressing push button S1.
 |--------|-------------|------------|------|
 | RESET  | S1          | J2         | Connected to nCONFIG |  
 
-**Table:** Reset process  
+**Table: Reset process**  
 
 
 # Signals, Interfaces and Pins  
@@ -142,7 +142,7 @@ Reset process must be done by pressing push button S1.
     </tr>
 </table>
 
-**Table:** General I/Os to Pin Headers and connectors information  
+**Table: General I/Os to Pin Headers and connectors information**  
 
 
 ### FPGA I/O Banks  
@@ -258,7 +258,7 @@ Reset process must be done by pressing push button S1.
     </tr>
 </table>
 
-**Table:** FPGA I/O Banks  
+**Table: FPGA I/O Banks**  
 
 
 ### Micro-USB2 Connector  
@@ -271,7 +271,7 @@ The Micro-USB2 connector J9 provides an interface to access the UART and JTAG fu
 | D+ | FTDI U3, DP pin | |
 | D- | FTDI U3, DM pin | |  
 
-**Table:** Micro USB-2 connector pins  
+**Table: Micro USB-2 connector pins**  
 
 
 ### JTAG Interface  
@@ -286,7 +286,7 @@ JTAG access to the TEI0016 SoM through pin header connector J4.
 | TCK	      | J4-3 |  |
 | JTAG_EN     | J4-2 | Pulled-up to 3.3V |  
 
-**Table:** JTAG pins connection  
+**Table: JTAG pins connection**  
 
 
 # On-board Peripherals  
@@ -302,7 +302,7 @@ JTAG access to the TEI0016 SoM through pin header connector J4.
 | 8x User LEDs | D2...9 | Red LEDs |
 | Push Buttons | S1...2	|  |  
 
-**Table:** On board peripherals  
+**Table: On board peripherals**  
 
 ### SDRAM  
 
@@ -373,7 +373,7 @@ TEI0016 is equipped with a Winbond 64 MBit (8 MByte) SDRAM chip in standard conf
      </tr>
 </table>
 
-**Table:** SDRAM interface IOs and pins  
+**Table: SDRAM interface IOs and pins**  
 
 
 ### FTDI FT2232H  
@@ -442,7 +442,7 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
      </tr>
 </table>
 
-**Table:** FTDI chip interfaces and pins  
+**Table: FTDI chip interfaces and pins**  
 
 
 ### SPI Flash  
@@ -458,7 +458,7 @@ On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8
 | DEVCLRN | FPGA bank 8, pin B9	| Data in / out, configuration dual-purpose pin of FPGA |
 | F_DO | FPGA bank 8, pin B2 | Data in / out |  
 
-**Table:** Quad SPI Flash memory interface  
+**Table: Quad SPI Flash memory interface**  
 
 
 ### EEPROM  
@@ -471,7 +471,7 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
 | EECLK | FTDI U3, Pin EECLK |
 | EEDATA | FTDI U3, Pin EEDATA |  
 
-**Table:** I2C EEPROM interface MIOs and pins  
+**Table: I2C EEPROM interface MIOs and pins**  
 
 ### ADC  
 
@@ -480,4 +480,20 @@ The boards with article nuber - TEI0016-03-08-C8A - are equipped with the Analog
 The ADC can be distinguished via its part code:  
 
    * TEI0016-03-08-C8A: ADAQ7988BCCZ - 16-bit 500kSPS - starts with Y6H  
-   * TEI0016-03-08-C8B: ADAQ7980BCCZ - 16-bit 1.0MSPS - starts with Y6F
+   * TEI0016-03-08-C8B: ADAQ7980BCCZ - 16-bit 1.0MSPS - starts with Y6F  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016_part_code_variants.png)  
+
+**Figure: TEI0016 part code variants**  
+
+| Pins | Connected to | Notes |
+|------|--------------|-------|
+| IN+  | U8, VOUT | VREF_ADC |
+| IN- |	U12, VOUT | |
+| SDI |	Bank 2, ADC_SDI	| |
+| SDO |	Bank 2, ADC_SDO	| |
+| SCK |	Bank 2, ADC_SCK	| |
+| CNV | Bank 2, ADC_CNV | |
+
+**Table: ADC converter interface and pins**  
+
