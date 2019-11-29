@@ -542,4 +542,65 @@ To power-up the module, power supply with minimum current capability of 1A is re
 
 ### Power Distribution Dependencies  
 
-![]()
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016_TRM_Power_distribution.png)  
+
+**Figure: Power Distribution**  
+
+
+### Power-On Sequence  
+
+There is no specific or special power-on sequence, just one single power source is needed. After power on the green LED (D1) will be on.  
+
+
+### Power Rails  
+
+| Power Rail Name | Connector J2 Pin | Connector J9 Pin | Direction | Notes |
+|-----------------|------------------|------------------|-----------|-------|
+| VIN |	J2-13 |	- | Input | 5 V - Pin Header |
+| 3.3V | J2-12 | - | Output | |
+| 5V | J2-14 | - | Output | |
+| USB_VBUS | - | J9-1 |	Input |	5 V - USB Connector |  
+
+**Table: Module power rails**  
+
+
+### Bank Voltages  
+
+| Bank | Schematic Name	| Voltage | Notes |
+|------|----------------|---------|-------|
+| Bank 1A | VCCIO1A | 3.3V | |
+| Bank 1B | VCCIO1B | 3.3V | |
+| Bank 2  | VCCIO2 | 3.3V | |
+| Bank 3  | VCCIO3 | 3.3V | |
+| Bank 5  | VCCIO5 | 3.3V | |
+| Bank 6  | VCCIO6 | 3.3V | |
+| Bank 8  | VCCIO8 | 3.3V | |  
+
+**Table: Intel MAX 10 SoC bank voltages**  
+
+# Technical Specifications  
+
+### Absolute Maximum Ratings  
+
+| Symbols | Description | Min |	Max | Unit | Reference Document |
+|---------|-------------|-----|-----|------|--------------------|
+| VIN | Supply voltage | 4.75 |	5.25 | V | |
+| CH1-, CH1+ | Analog input voltage on amplifier U12 pin 1, 10 | -30 | 30 | V | AD8251 datasheet |
+| T_STG | Storage Temperature |	-40 | +85 | °C | |
+
+**Table: Absolute maximum ratings**  
+
+### Recommended Operating Conditions  
+
+Operating temperature range depends also on customer design and cooling solution. Please contact us for options.  
+
+| Symbols | Min | Max |	Unit | Reference Document |
+|---------|-----|-----|------|--------------------|
+| VIN supply voltage (5.0V nominal) | 4.75 | 5.25 | V | |
+| Analog input voltage on amplifier U12 pin 1 (CH1-), 10 (CH1+) | -10 | 10 | V | |
+| T_OP | 0 | +70 | °C |	W9864G6JT-6 datasheet |
+
+**Table: Recommended operating conditions**  
+
+
+### Physical Dimensions
