@@ -536,3 +536,23 @@ Actual power consumption depends on the FPGA design and ambient temperature.
 
 ### Power Distribution Dependencies  
 
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_Power_distribution.png)  
+
+**Figure:** Power Distribution  
+
+
+### Power-On Sequence  
+
+There is no specific or special power-on sequence, just one single power source is needed. After power on the green LED (D1) will be on.  
+
+
+### Power Rails  
+
+| Power Rail Name | Connector J2 Pin | Connector J9 Pin | Direction | Notes |
+|-----------------|------------------|------------------|-----------|-------|
+| VIN |	J2-13	-	Input	5 V - Pin Header
+3.3V	J2-12	-	Output	
+5V	J2-14	-	Output	
+USB_VBUS
+
+-	J9-1	Input	5 V - USB Connector
