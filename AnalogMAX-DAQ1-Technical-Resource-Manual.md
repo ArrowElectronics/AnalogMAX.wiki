@@ -550,9 +550,11 @@ There is no specific or special power-on sequence, just one single power source 
 
 | Power Rail Name | Connector J2 Pin | Connector J9 Pin | Direction | Notes |
 |-----------------|------------------|------------------|-----------|-------|
-| VIN |	J2-13	-	Input	5 V - Pin Header
-3.3V	J2-12	-	Output	
-5V	J2-14	-	Output	
-USB_VBUS
+| VIN |	J2-13 |	- | Input | 5 V - Pin Header |
+| 3.3V | J2-12 | - | Output | |
+| 5V | J2-14 | - | Output | |
+| USB_VBUS | - | J9-1 |	Input |	5 V - USB Connector |  
 
--	J9-1	Input	5 V - USB Connector
+**Table:** Module power rails  
+
+
