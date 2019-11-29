@@ -531,6 +531,9 @@ To power-up the module, power supply with minimum current capability of 1A is re
 
 **Table: Power Consumption**  
 
+    * TBD need to clarify  
+  
+
 Actual power consumption depends on the FPGA design and ambient temperature.  
 
 
