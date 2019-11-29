@@ -497,3 +497,46 @@ The ADC can be distinguished via its part code:
 
 **Table: ADC converter interface and pins**  
 
+### LEDs  
+
+| Designator | Color | Connected to | Active Level | Note |
+|------------|-------|--------------|--------------|------|
+| D2...9 | Red | LED1...8 | Active High | User LEDs |
+| D10 |	Red | CONF_DONE | Active Low | Configuration DONE LED |
+| D1 | Green | 3.3V Power Rail | Active High | After power on it will be on |
+
+**Table: On-board LEDs**  
+
+
+### Push Buttons  
+
+| Designator | Connected to | Functionality | Note |
+|------------|--------------|---------------|------|
+| S1 | RESET | General reset | |
+| S2 | USER_BTN | User push button | Connected to FPGA Bank 8 |
+
+**Table: On-board Push Buttons**  
+
+
+### Clock Sources  
+
+| Clock Source | Schematic Name | Frequency | Note |
+|--------------|----------------|-----------|------|
+| Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3 <br/> Connected to FPGA SoC bank 2, pin H6 |  
+
+**Table: Osillators**  
+
+# Power and Power-On Sequence  
+
+### Power Supply  
+
+To power-up the module, power supply with minimum current capability of 1A is recommended.  
+
+### Power Consumption  
+
+| FPGA | Typical Current |
+|------|-----------------|
+|Intel MAX 10 10M08 FPGA SoC | TBD* |  
+
+**Table: Power Consumption**  
+
