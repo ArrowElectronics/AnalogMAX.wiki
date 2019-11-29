@@ -540,6 +540,9 @@ To power-up the module, power supply with minimum current capability of 1A is re
 
 **Table: Power Consumption**  
 
+    *TBD need to clarify  
+    
+
 ### Power Distribution Dependencies  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016_TRM_Power_distribution.png)  
