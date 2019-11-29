@@ -62,7 +62,7 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
 ### Initial Delivery State  
 
 | Storage device name | Content | Notes |
-|:--------------------|:--------|:------|
+|---------------------|---------|-------|
 | Quad SPI Flash      | Not Programmed	|  |
 | EEPROM | Programmed | FTDI configuration |
 | SDRAM	| Not Programmed |  |  
@@ -442,6 +442,24 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
          <td> User configurable </td>
      </tr>
 </table>
-    
+
+**Table:** FTDI chip interfaces and pins  
+
+### SPI Flash  
+
+On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8 MByte) storage capacity. This non volatile memory is used to store initial FPGA configuration via JTAG interface. The memory is connected to FPGA bank 8 via SPI interface.  
+
+| Signal Schematic Name	| Connected to | Notes |
+|-----------------------|--------------|-------|
+| F_CS | FPGA bank 8, pin B3 | Chip select |
+| F_CLK	| FPGA bank 8, pin A3 |	Clock |
+| F_DI | FPGA bank 8, pin A2 | Data in / out |
+| nSTATUS | FPGA bank 8, pin C4 | Data in / out, configuration dual-purpose pin of FPGA |
+| DEVCLRN | FPGA bank 8, pin B9	| Data in / out, configuration dual-purpose pin of FPGA |
+| F_DO | FPGA bank 8, pin B2 | Data in / out |  
+
+**Table:** Quad SPI Flash memory interface  
+
+
 
   
