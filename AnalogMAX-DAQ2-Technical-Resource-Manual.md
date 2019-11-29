@@ -603,4 +603,11 @@ Operating temperature range depends also on customer design and cooling solution
 **Table: Recommended operating conditions**  
 
 
-### Physical Dimensions
+### Physical Dimensions  
+
+Module size: 86.5 mm × 25 mm.  Please download the assembly diagram for exact numbers.  
+
+PCB thickness: 1.22 mm.  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016_TRM_Physical_Dimensions.png)  
+
