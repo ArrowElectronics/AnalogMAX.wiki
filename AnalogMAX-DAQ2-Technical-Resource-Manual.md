@@ -522,7 +522,7 @@ The ADC can be distinguished via its part code:
 
 | Clock Source | Schematic Name | Frequency | Note |
 |--------------|----------------|-----------|------|
-| Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3 <br/> Connected to FPGA SoC bank 2, pin H6 |  
+| Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3. <br/> Connected to FPGA SoC bank 2, pin H6. |  
 
 **Table: Osillators**  
 
