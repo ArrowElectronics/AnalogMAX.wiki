@@ -513,7 +513,7 @@ The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSP
 
 | Clock Source | Schematic Name | Frequency | Note |
 |--------------|----------------|-----------|------|
-| Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3 <br/> Connected to FPGA SoC bank 2, pin H6 |  
+| Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3. <br/> Connected to FPGA SoC bank 2, pin H6. |  
 
 **Table: Osillators**  
 
