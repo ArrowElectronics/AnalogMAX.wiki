@@ -60,4 +60,28 @@ Refer to <http://trenz.org/tei0016-info> for the current online version of this 
 1. 1x14 pin header, J2 (Not assembled)
 1. 1x6 pin header, J4 (Not assembled)
 1. Jumper, J3
-1. 1x14 pin header, J1 (Not assembled)
+1. 1x14 pin header, J1 (Not assembled)  
+
+### Initial Delivery State  
+
+| Storage device name | Content | Notes |
+|---------------------|---------|-------|
+| Quad SPI Flash      | Not Programmed	|  |
+| EEPROM | Programmed | FTDI configuration |
+| SDRAM	| Not Programmed |  |  
+  
+**Table:** Initial delivery state of programmable devices on the module  
+
+### Configuration Signals  
+
+The FPGA configuration for Intel MAX 10 FPGAs can be stored through JTAG interface either in external configuration device (QSPI flash memory U5) or on the FPGA itself since the Intel MAX 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the non-volatile memory when the board is powered up.  
+
+To configure the FPGA directly, the JTAG interface can be used to configure the FPGA volatile, means the configuration is lost after power off.  
+
+Reset process must be done by pressing push button S1.  
+
+| Signal | Push Button | Pin Header | Note |
+|--------|-------------|------------|------|
+| RESET  | S1          | J2         | Connected to nCONFIG |  
+
+**Table:** Reset process  
