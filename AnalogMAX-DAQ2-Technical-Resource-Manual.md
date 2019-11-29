@@ -85,3 +85,61 @@ Reset process must be done by pressing push button S1.
 | RESET  | S1          | J2         | Connected to nCONFIG |  
 
 **Table:** Reset process  
+
+
+# Signals, Interfaces and Pins  
+
+### I/Os on Pin Headers and Connectors  
+
+<table>
+     <tr>
+         <th> FPGA Bank </th>
+         <th> Connector Designator </th>
+         <th> I/O Signal Count </th>
+         <th> Voltage Level </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Bank 1A </td>
+         <td> J1 </td>
+         <td> 7 </td>
+         <td> 3.3V </td>
+         <td> AIN0...6 </td>
+     </tr>
+     <tr>
+         <td> Bank 1B </td>
+         <td> J4 </td>
+         <td> 5 </td>
+         <td> 3.3V </td>
+         <td> JTAG interface </td>
+     </tr>
+     <tr>
+         <td> Bank 2 </td>
+         <td> J1 </td>
+         <td> 4 </td>
+         <td> 3.3V </td>
+         <td> DIO2...5 </td>
+     </tr>
+     <tr>
+        <td rowspan="2"> Bank 5 </td>
+        <td> J2 </td>
+        <td> 9 </td>
+        <td> 3.3V </td>
+        <td> DIO6...14 </td>
+    </tr>
+    <tr>
+        <td> J1	</td>
+        <td> 2 </td>
+        <td> 3.3V </td>
+        <td> DIO0...1 </td>
+    </tr>
+    <tr>
+       <td> Bank 8 </td>
+       <td> J2 </td>
+       <td> 1 </td>
+       <td> 3.3V </td>
+       <td> RESET </td>
+    </tr>
+</table>
+
+**Table:** General I/Os to Pin Headers and connectors information  
