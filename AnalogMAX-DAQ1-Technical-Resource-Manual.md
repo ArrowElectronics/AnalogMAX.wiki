@@ -558,3 +558,18 @@ There is no specific or special power-on sequence, just one single power source 
 **Table:** Module power rails  
 
 
+### Bank Voltages  
+
+| Bank | Schematic Name	| Voltage | Notes |
+|------|----------------|---------|-------|
+| Bank 1A | VCCIO1A | 3.3V | |
+| Bank 1B | VCCIO1B | 3.3V | |
+| Bank 2  | VCCIO2 | 3.3V | |
+| Bank 3  | VCCIO3 | 3.3V | |
+| Bank 5  | VCCIO5 | 3.3V | |
+| Bank 6  | VCCIO6 | 3.3V | |
+| Bank 8  | VCCIO8 | 3.3V | |  
+
+**Table:** Intel MAX 10 SoC bank voltages  
+
+
