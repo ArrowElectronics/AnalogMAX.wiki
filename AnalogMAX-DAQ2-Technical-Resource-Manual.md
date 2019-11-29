@@ -375,3 +375,109 @@ TEI0016 is equipped with a Winbond 64 MBit (8 MByte) SDRAM chip in standard conf
 
 **Table:** SDRAM interface IOs and pins  
 
+
+### FTDI FT2232H  
+
+The FTDI chip U3 converts signals from USB2 to a variety of standard serial and parallel interfaces. Refer to the FTDI data sheet to get information about the capacity of the FT2232H chip.FTDI FT2232H chip is used in MPPSE mode for JTAG, 6 I/O's of Channel B are routed to FPGA bank 8 of the FPGA SoC and are usable for example as GPIOs, UART or other standard interfaces.  
+
+The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.  
+
+<table>
+     <tr>
+         <th> FTDI Chip U3 Pin </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> ADBUS0 </td>
+         <td> TCK </td>
+         <td> FPGA bank 1B, pin G2 </td>
+         <td rowspan="4"> JTAG interface </td>
+     </tr>
+     <tr>
+         <td> ADBUS1 </td>
+         <td> TDI </td>
+         <td> FPGA bank 1B, pin F5 </td>
+     </tr>
+     <tr>
+         <td> ADBUS2 </td>
+         <td> TDO </td>
+         <td> FPGA bank 1B, pin F6 </td>
+     </tr>
+     <tr>
+         <td> ADBUS3 </td>
+         <td> TMS </td>
+         <td> FPGA bank 1B, pin G1 </td>
+     </tr>
+     <tr>
+         <td> BDBUS0 </td>
+         <td> BDBUS0 </td>
+         <td> FPGA bank 8, pin A4 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS1 </td>
+         <td> BDBUS1 </td>
+         <td> FPGA bank 8, pin B4 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS3 </td>
+         <td> BDBUS3 </td>
+         <td> FPGA bank 8, pin A6 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS4 </td>
+         <td> BDBUS4 </td>
+         <td> FPGA bank 8, pin B6 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> BDBUS5 </td>
+         <td> BDBUS5 </td>
+         <td> FPGA bank 8, pin A7 </td>
+         <td> User configurable </td>
+     </tr>
+</table>
+
+**Table:** FTDI chip interfaces and pins  
+
+
+### SPI Flash  
+
+On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8 MByte) storage capacity. This non volatile memory is used to store initial FPGA configuration via JTAG interface. The memory is connected to FPGA bank 8 via SPI interface.  
+
+| Signal Schematic Name	| Connected to | Notes |
+|-----------------------|--------------|-------|
+| F_CS | FPGA bank 8, pin B3 | Chip select |
+| F_CLK	| FPGA bank 8, pin A3 |	Clock |
+| F_DI | FPGA bank 8, pin A2 | Data in / out |
+| nSTATUS | FPGA bank 8, pin C4 | Data in / out, configuration dual-purpose pin of FPGA |
+| DEVCLRN | FPGA bank 8, pin B9	| Data in / out, configuration dual-purpose pin of FPGA |
+| F_DO | FPGA bank 8, pin B2 | Data in / out |  
+
+**Table:** Quad SPI Flash memory interface  
+
+
+### EEPROM  
+
+The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.  
+
+| Schematic | Connected to | Notes |
+|-----------|--------------|-------|
+| EECS | FTDI U3, Pin EECS | |
+| EECLK | FTDI U3, Pin EECLK |
+| EEDATA | FTDI U3, Pin EEDATA |  
+
+**Table:** I2C EEPROM interface MIOs and pins  
+
+### ADC  
+
+The boards with article nuber - TEI0016-03-08-C8A - are equipped with the Analog DevicesADC - ADAQ7988BCCZ - 16-bit 500kSPS, boards wit article number TEI0016-03-08-C8B are equipped with the Analog Devices ADC - ADAQ7980BCCZ - 16-bit 1.0MSPS.  
+
+The ADC can be distinguished via its part code:  
+
+   * TEI0016-03-08-C8A: ADAQ7988BCCZ - 16-bit 500kSPS - starts with Y6H  
+   * TEI0016-03-08-C8B: ADAQ7980BCCZ - 16-bit 1.0MSPS - starts with Y6F
