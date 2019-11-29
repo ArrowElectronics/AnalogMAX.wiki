@@ -28,4 +28,36 @@ Refer to <http://trenz.org/tei0016-info> for the current online version of this 
 * Others:
     * Instrumentation Amplifier
     * Differential Amplifier
-    * Operational Amplifier
+    * Operational Amplifier  
+
+### Block Diagram  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016_TRM_BD.png)  
+
+
+### Main Components  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016_TRM_main_components.png)  
+
+**TEI0016 main components**
+1. SMA Connector, J5...6
+1. Amplifier, U12
+1. Analog to Digital Converter, U6
+1. Voltage Reference, U8
+1. Voltage Regulator, U10 - U13 - U16
+1. Switching Voltage Regulator, U11 - U4
+1. SDRAM Memory, U2
+1. Intel® MAX 10, U1
+1. SPI Flash Memory, U5
+1. 12.00 MHz MEMS oscillator, U7
+1. FTDI USB2 to JTAG/UART adapter, U3
+1. User LEDs, D2...9
+1. 4Kb EEPROM, U9
+1. Configuration LED (Red) , D10
+1. Power-on LED (Green), D1
+1. Push button, S1...2
+1. Micro USB2 Receptacle, J9
+1. 1x14 pin header, J2 (Not assembled)
+1. 1x6 pin header, J4 (Not assembled)
+1. Jumper, J3
+1. 1x14 pin header, J1 (Not assembled)
