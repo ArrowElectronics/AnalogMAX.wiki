@@ -67,7 +67,7 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
 | EEPROM | Programmed | FTDI configuration |
 | SDRAM	| Not Programmed |  |  
   
-**Table:** Initial delivery state of programmable devices on the module  
+**Table: Initial delivery state of programmable devices on the module**  
 
 
 ### Configuration Signals  
@@ -82,7 +82,7 @@ Reset process must be done by pressing push button S1.
 |--------|-------------|------------|------|
 | RESET  | S1          | J2         | Connected to nCONFIG |  
 
-**Table:** Reset process  
+**Table: Reset process**  
 
 
 
@@ -141,7 +141,7 @@ Reset process must be done by pressing push button S1.
     </tr>
 </table>
 
-**Table:** General I/Os to Pin Headers and connectors information  
+**Table: General I/Os to Pin Headers and connectors information**  
 
 
 ### FPGA I/O Banks  
@@ -257,7 +257,7 @@ Reset process must be done by pressing push button S1.
     </tr>
 </table>
 
-**Table:** FPGA I/O Banks  
+**Table: FPGA I/O Banks**  
 
 
 ### Micro-USB2 Connector  
@@ -270,7 +270,7 @@ The Micro-USB2 connector J9 provides an interface to access the UART and JTAG fu
 | D+   | FTDI FT2232H U3, DP pin |  |
 | D-   | FTDI FT2232H U3, DM pin |  |  
 
-**Table:** Micro USB-2 connector pins  
+**Table: Micro USB-2 connector pins**  
 
 
 ### JTAG Interface  
@@ -285,7 +285,7 @@ JTAG access to the TEI0015 SoM through pin header connector J4.
 | TCK	      | J4-3 |  |
 | JTAG_EN     | J4-2 | Pulled-up to 3.3V |  
 
-**Table:** JTAG pins connection  
+**Table: JTAG pins connection**  
 
 
 # On-board Peripherals  
@@ -301,7 +301,7 @@ JTAG access to the TEI0015 SoM through pin header connector J4.
 | Push Buttons | S1...2	|  |
 | 8x User LEDs | D2...9 | Red LEDs |  
 
-**Table:** On board peripherals  
+**Table: On board peripherals**  
 
 
 ### SDRAM  
@@ -374,7 +374,7 @@ TEI0015 is equipped with a Winbond 64 MBit (8 MByte) SDRAM chip in standard conf
      </tr>
 </table>
 
-**Table:** SDRAM interface IOs and pins  
+**Table: SDRAM interface IOs and pins**  
 
 
 ### FTDI FT2232H  
@@ -443,7 +443,7 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
      </tr>
 </table>
 
-**Table:** FTDI chip interfaces and pins  
+**Table: FTDI chip interfaces and pins**  
 
 ### SPI Flash  
 
@@ -458,7 +458,7 @@ On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8
 | DEVCLRN | FPGA bank 8, pin B9	| Data in / out, configuration dual-purpose pin of FPGA |
 | F_DO | FPGA bank 8, pin B2 | Data in / out |  
 
-**Table:** Quad SPI Flash memory interface  
+**Table: Quad SPI Flash memory interface**  
 
 
 ### EEPROM  
@@ -471,7 +471,7 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
 | EECLK | FTDI U3, Pin EECLK |
 | EEDATA | FTDI U3, Pin EEDATA |  
 
-**Table:** I2C EEPROM interface MIOs and pins  
+**Table: I2C EEPROM interface MIOs and pins**  
 
 
 ### ADC  
@@ -487,7 +487,7 @@ The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSP
 | SCK | FPGA, bank 2, pin N3,  ADC_SCK | |
 | CNV |	FPGA, bank 2, pin N2, ADC_CNV | |
 
-**Table:** A2D converter interface and pins  
+**Table: A2D converter interface and pins**  
 
 ### LEDs  
 
@@ -497,7 +497,7 @@ The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSP
 | D10 |	Red | CONF_DONE | Active Low | Configuration DONE LED |
 | D1 | Green | 3.3V | Active High | After power on it will be on |
 
-**Table:** On-board LEDs  
+**Table: On-board LEDs**  
 
 ### Push Buttons  
 
@@ -506,7 +506,7 @@ The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSP
 | S1 | RESET | General reset | |
 | S2 | USER_BTN | User push button | Connected to FPGA Bank 8 |
 
-**Table:** On-board Push Buttons  
+**Table: On-board Push Buttons**  
 
 
 ### Clock Sources  
@@ -515,7 +515,7 @@ The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSP
 |--------------|----------------|-----------|------|
 | Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3 <br/> Connected to FPGA SoC bank 2, pin H6 |  
 
-**Table:** Osillators  
+**Table: Osillators**  
 
 # Power and Power-On Sequence  
 
@@ -529,7 +529,7 @@ To power-up the module, power supply with minimum current capability of 1A is re
 |------|-----------------|
 |Intel MAX 10 10M08 FPGA SoC | TBD* |  
 
-**Table:** Power Consumption  
+**Table: Power Consumption**  
 
 Actual power consumption depends on the FPGA design and ambient temperature.  
 
@@ -538,7 +538,7 @@ Actual power consumption depends on the FPGA design and ambient temperature.
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_Power_distribution.png)  
 
-**Figure:** Power Distribution  
+**Figure: Power Distribution**  
 
 
 ### Power-On Sequence  
@@ -555,7 +555,7 @@ There is no specific or special power-on sequence, just one single power source 
 | 5V | J2-14 | - | Output | |
 | USB_VBUS | - | J9-1 |	Input |	5 V - USB Connector |  
 
-**Table:** Module power rails  
+**Table: Module power rails**  
 
 
 ### Bank Voltages  
@@ -570,7 +570,7 @@ There is no specific or special power-on sequence, just one single power source 
 | Bank 6  | VCCIO6 | 3.3V | |
 | Bank 8  | VCCIO8 | 3.3V | |  
 
-**Table:** Intel MAX 10 SoC bank voltages  
+**Table: Intel MAX 10 SoC bank voltages**  
 
 
 # Technical Specifications  
@@ -583,7 +583,7 @@ There is no specific or special power-on sequence, just one single power source 
 | CH1-, CH1+ | Analog input voltage on amplifier U12 pin 1, 10 | -30 | 30 | V | AD8251 datasheet |
 | T_STG | Storage Temperature |	-25 | +85 | °C | |
 
-**Table:** Absolute maximum ratings  
+**Table: Absolute maximum ratings**  
 
 ### Recommended Operating Conditions  
 
@@ -595,7 +595,7 @@ Operating temperature range depends also on customer design and cooling solution
 | Analog input voltage on amplifier U12 pin 1 (CH1-), 10 (CH1+) | -10 | 10 | V | AD8251 datasheet |
 | T_OP | 0 | +70 | °C |	W9864G6JT-6 datasheet |
 
-**Table:** Recommended operating conditions  
+**Table: Recommended operating conditions**  
 
 
 ### Physical Dimensions  
