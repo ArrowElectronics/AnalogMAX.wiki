@@ -573,3 +573,35 @@ There is no specific or special power-on sequence, just one single power source 
 **Table:** Intel MAX 10 SoC bank voltages  
 
 
+# Technical Specifications  
+
+### Absolute Maximum Ratings  
+
+| Symbols | Description | Min |	Max | Unit | Reference Document |
+|---------|-------------|-----|-----|------|--------------------|
+| VIN | Supply voltage | 4.75 |	5.25 | V | |
+| CH1-, CH1+ | Analog input voltage on amplifier U12 pin 1, 10 | -30 | 30 | V | AD8251 datasheet |
+| T_STG | Storage Temperature |	-25 | +85 | °C | |
+
+**Table:** Absolute maximum ratings  
+
+### Recommended Operating Conditions  
+
+Operating temperature range depends also on customer design and cooling solution. Please contact us for options.  
+
+| Symbols | Min | Max |	Unit | Reference Document |
+|---------|-----|-----|------|--------------------|
+| VIN supply voltage (5.0V nominal) | 4.75 | 5.25 | V | |
+| Analog input voltage on amplifier U12 pin 1 (CH1-), 10 (CH1+) | -10 | 10 | V | AD8251 datasheet |
+| T_OP | 0 | +70 | °C |	W9864G6JT-6 datasheet |
+
+**Table:** Recommended operating conditions  
+
+
+### Physical Dimensions  
+
+Module size: 25 mm × 86.5 mm.  Please download the assembly diagram for exact numbers.  
+
+PCB thickness: 1.22 mm.  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_Physical_Dimensions.png)  
