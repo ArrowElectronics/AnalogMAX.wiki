@@ -42,20 +42,23 @@ navigate to the folder containing the notebook file.
 Left clicking on a folder opens it. Going back or a level up is accomplished by clicking the back button
 of your browser.
 
-The path to this demo or notebook from within Windows Explorer looks like this:
+The path to this demo or notebook from within Windows Explorer looks like this:  
+  
 C:\Users\your_username\arrow_demos\TEI0015-0x-08-C8A_Jupyter-ADC-demo_V2.1_quartus18.1_20191023\TE0015_&_TEI0016-Jupyter-ADC-demo_V2.1\
-
+  
 From within the Chrome Browser it looks like this. Pay note of the **arrow_demos** portion of the path to insure the files were copied to the correct path:  
+  
 localhost:8888/tree/arrow_demos/TEI0015-0x-08-C8A_Jupyter-ADC-demo_V2.1_quartus18.1_20191023/TE0015_%26_TEI0016-Jupyter-ADC-demo_V2.1/
-
+  
 In the picture below these steps are shown.  
-
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/jupyter_path.png)  
-
+  
+  
 Click on the TE0015_&_TEI0016-Jupyter-ADC-demo_V2.1.ipynb. This will start the application in another tab as shown below:
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/jupyter_demo.png)
-
+  
+  
 ## Alter the COM port to yours  
 Every demo communicates with the module by a serial communication port. This port has been assigned
 a number during the driver installation. In our case it is **COM5**.  
