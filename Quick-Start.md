@@ -43,18 +43,12 @@ Left clicking on a folder opens it. Going back or a level up is accomplished by 
 of your browser.
 
 The path to this demo or notebook is:
-* Jupyter tab - Home folder  
-   →   Download folder - TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...
-* Download folder - TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...  
-   →   Demo folder - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y
-* Demo folder - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y  
-   →   Demo or notebook - TE0015_&_TEI0016-Jupyter-ADC-demo_Vx.y .ipynb  
-
+C:\Users\{username}\arrow_demos\TEI0015-0x-08-C8A_Jupyter-ADC-demo_V2.1_quartus18.1_20191023\TE0015_&_TEI0016-Jupyter-ADC-demo_V2.1\TE0015_&_TEI0016-Jupyter-ADC-demo_V2.1.ipynb
 
 In the picture below these steps are shown.  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Opening_Demo.png)
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/jupyter_path.png)  
+![](../blob/master/images/jupyter_path.png)  
 
 
 ## Alter the COM port to yours  
