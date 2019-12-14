@@ -53,7 +53,8 @@ The path to this demo or notebook is:
 
 In the picture below these steps are shown.  
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Opening_Demo.png)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Opening_Demo.png)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/jupyter_path.png)  
 
 
 ## Alter the COM port to yours  
