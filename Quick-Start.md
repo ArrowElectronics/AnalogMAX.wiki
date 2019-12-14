@@ -110,8 +110,8 @@ the module. After this, the demo and the module can communicate.
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/using_demo.jpg)  
 
 Now supply a signal to the inputs (via SMA jack or connector J8).
-An other option is to use the modules square wave signal output. Connect the digital outputs D5 and D6 to
-the input pins. Activate the signal through the checkbox.
+Another option is to use the module's internal square wave signal output. Connect the digital outputs D5 and D6 to
+the input pins. Click the checkbox in the application to activate the internal square wave signal output.
 Be careful, do not short the outputs D5 or D6 to ground.
 
 One can set up a pre amplification gain of the input signal and the amount of samples to be processed.
