@@ -377,7 +377,7 @@ TEI0015 is equipped with a Winbond 64 MBit (8 MByte) SDRAM chip in standard conf
 
 ### FTDI FT2232H  
 
-The FTDI chip U3 converts signals from USB2 to a variety of standard serial and parallel interfaces. Refer to the FTDI data sheet to get information about the capacity of the FT2232H chip. FTDI FT2232H chip is used in MPPSE mode for JTAG, 6 I/O's of Channel B are routed to FPGA bank 8 of the FPGA SoC and are usable for example as GPIOs, UART or other standard interfaces.  
+The FTDI chip U3 converts signals from USB2 to a variety of standard serial and parallel interfaces. Refer to the FTDI [data sheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232H.pdf) to get information about the capacity of the FT2232H chip. FTDI FT2232H chip is used in MPPSE mode for JTAG, 6 I/O's of Channel B are routed to FPGA bank 8 of the FPGA SoC and are usable for example as GPIOs, UART or other standard interfaces.  
 
 The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.  
 
