@@ -28,5 +28,9 @@ Refer to <http://trenz.org/analogmax-info> for the current online version of thi
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_BD.png)  
 
+### Main Components  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_main_components.png)  
+
 
 
