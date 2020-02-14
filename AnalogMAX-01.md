@@ -5,9 +5,9 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 
 ### Product Photo  
 
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="350">
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png" width="450">
   
-<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2</b></p>
+<p><b>Figure: AnalogMAX-01 </b></p>
 
 ### Block Diagram  
 <br/>
