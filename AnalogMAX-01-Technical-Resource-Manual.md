@@ -679,6 +679,53 @@ The TEI0010 board is equipped with the Analog Devices ADPD188BI optical module f
 
 The TEI0010 is equipped with the Analog Devices ADT7320 temperature sensor with SPI interface. The temperature sensor offers a temperature value resolution of 16-bit and high accuracy in temperature measuring. The temperature sensor has two interrupt lines which are configurable to be triggered at a programmable undertemperature/overtemperature or critical temperature value.  
 
+<table>
+     <tr>
+         <th> Temperature Sensor U8 pin </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Pin 1, SCLK </td>
+         <td> MCLK </td>
+         <td> FPGA bank 3, pin J7 </td>
+         <td rowspan="4"> SPI interface </td>
+     </tr>
+     <tr>
+         <td> Pin 3, DIN </td>
+         <td> MOSI </td>
+         <td> FPGA bank 3, pin K5 </td>
+     </tr>
+     <tr>
+         <td> Pin 2, DOUT </td>
+         <td> MISO </td>
+         <td> FPGA bank 3, pin J6 </td>
+     </tr>
+     <tr>
+         <td> Pin 4, nCS </td>
+         <td> TEMP_CS </td>
+         <td> FPGA bank 3, pin L4 </td>
+     </tr>
+     <tr>
+         <td> Pin 9, INT </td>
+         <td> TEMP_INT </td>
+         <td> FPGA bank 5, pin L13 </td>
+         <td rowspan="2"> Interrupt lines </td>
+     </tr>
+     <tr>
+         <td> Pin 10, CT </td>
+         <td> TEMP_CT </td>
+         <td> FPGA bank 3, pin N12 </td>
+     </tr>
+</table>
+
+**Table: Temperature sensor interfaces and pins**  
+
+### System Clock Oscillator  
+
+The FPGA SoC module has following reference clocking signals provided by on-board oscillators:  
+
 
 
 
