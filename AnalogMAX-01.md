@@ -15,7 +15,7 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 <p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p><br/><br/>
   
 ### Features    
-* ADPD188BI: Integrated optical module for smoke and aerosol detection  
+* *ADPD188BI*: Integrated optical module for smoke and aerosol detection  
 * ADXL362: Micropower, 3-axis, ±2 g/±4 g/±8 g digital output MEMS accelerometer  
 * ADT7320: ±0.25 °C accurate, 16-bit digital SPI temperature sensor   
 * AD5592R: 8 channel, 12-bit, configurable ADC/DAC with on-chip reference, SPI interface  
