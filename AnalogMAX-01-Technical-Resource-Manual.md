@@ -394,7 +394,90 @@ The FPGA module is equipped with a Winbond W9864G6JT 64 MBit (8 MByte) SDRAM chi
      </tr>
 </table>
 
-**Table: 16bit SDRAM memory interface** 
+**Table: 16bit SDRAM memory interface**  
+
+
+### FTDI FT2232H Chip  
+
+The FTDI chip U3 converts signals from USB2 to a variety of standard serial and parallel interfaces. Refer to the FTDI [data sheet](http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232H.pdf) to get information about the capacity of the FT2232H chip.  
+
+The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.  
+
+Channel A of the FTDI chip is configured as JTAG interface (MPSSE) connected to the bank 1B of MAX10 FPGA U1.  
+
+Channel B is routed via 6 I/O's to bank 8 of MAX10 FPGA U1 and are usable as UART, GPIO, SPI or bit-banged I2C.  
+
+<table>
+     <tr>
+         <th> FTDI Chip U3 Pin </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Pin 12, ADBUS0 </td>
+         <td> TCK </td>
+         <td> FPGA bank 1B, pin G2 </td>
+         <td rowspan="4"> JTAG interface </td>
+     </tr>
+     <tr>
+         <td> Pin 13, ADBUS1 </td>
+         <td> TDI </td>
+         <td> FPGA bank 1B, pin F5 </td>
+     </tr>
+     <tr>
+         <td> Pin 14, ADBUS2 </td>
+         <td> TDO </td>
+         <td> FPGA bank 1B, pin F6 </td>
+     </tr>
+     <tr>
+         <td> Pin 15, ADBUS3 </td>
+         <td> TMS </td>
+         <td> FPGA bank 1B, pin G1 </td>
+     </tr>
+     <tr>
+         <td> Pin 32, BDBUS0 </td>
+         <td> BDBUS0 </td>
+         <td> FPGA bank 8, pin A4 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> Pin 33, BDBUS1 </td>
+         <td> BDBUS1 </td>
+         <td> FPGA bank 8, pin B4 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> Pin 34, BDBUS2 </td>
+         <td> BDBUS2 </td>
+         <td> FPGA bank 8, pin B5 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> Pin 35, BDBUS3 </td>
+         <td> BDBUS3 </td>
+         <td> FPGA bank 8, pin A6 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> Pin 37, BDBUS4 </td>
+         <td> BDBUS4 </td>
+         <td> FPGA bank 8, pin B6 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
+         <td> Pin 38, BDBUS5 </td>
+         <td> BDBUS5 </td>
+         <td> FPGA bank 8, pin A7 </td>
+         <td> User configurable </td>
+     </tr>
+</table>
+
+**Table: FTDI chip interfaces and pins**  
+
+ 
+
+ 
 
 
 
