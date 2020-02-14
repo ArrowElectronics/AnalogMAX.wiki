@@ -482,8 +482,8 @@ The TEI0010 board is equipped with the Analog Devices AD5592R 8-channel, 12-bit 
 The ADC/DAC chip has following pin assignment with the FPGA and the board pin-headers, where its I/O pins are available:  
 
 <table>
-     <tr width="130">
-         <th> ADC/DAC U12 pin </th>
+     <tr>
+         <th width="100"> ADC/DAC U12 pin </th>
          <th> Signal Schematic Name </th>
          <th> Connected to </th>
          <th> Notes </th>
