@@ -6,7 +6,7 @@ Refer to <http://trenz.org/analogmax-info> for the current online version of thi
 
 ### Key Features  
 
-*Intel MAX 10 10M08 FPGA SoC
+* Intel MAX 10 10M08 FPGA SoC
 * 8 MByte SDRAM
 * 8 MByte QSPI Flash memory
 * Onboard oscillator with 3 selectable frequencies
