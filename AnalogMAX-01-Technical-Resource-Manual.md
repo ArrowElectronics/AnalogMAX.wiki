@@ -53,5 +53,13 @@ Refer to <http://trenz.org/analogmax-info> for the current online version of thi
 1. 1x14 pin header (2.54mm pitch), J1
 1. 1x6 pin header (2.54mm pitch), J4
 1. 1x14 pin header (2.54mm pitch), J2
-1. 2x6 Pmod connector, J6
+1. 2x6 Pmod connector, J6  
 
+### Initial Delivery State  
+
+| Storage device name | Content | Notes |
+|---------------------|---------|-------|
+| Quad SPI Flash, U5      | Empty	| - |
+| FTDI chip configuration EEPROM, U9 | Programmed | Arrow Blaster identification |
+  
+**Table: Initial delivery state of programmable devices on the module**  
