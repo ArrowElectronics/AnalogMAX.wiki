@@ -35,8 +35,6 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
   
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_main_components.png)  
 
-**TEI0015 main components**  
-
 1. SMA Connector, J5...6  
 1. Amplifier, U12 - U14 - U6  
 1. Series Voltage Reference, U8  
