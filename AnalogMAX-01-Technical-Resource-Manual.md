@@ -757,4 +757,27 @@ There are 10 LEDs fitted on the FPGA module board. The LEDs are user configurabl
 
 The FPGA module is equipped with two push buttons S1 and S2:  
 
+| Button | Signal Schematic Name | FPGA | Notes |
+|--------|-----------------------|------|-------|
+| S1 | 'USER_BTN' | bank 8, pin E6 | user configurable |
+| S2 | 'RESET' | bank 8, pin E7 | FPGA reset |
 
+**Table: Push buttons of the module**  
+
+### Connectors  
+
+All connectors are are for 100mil headers, all connector locations are in 100mil (2.54mm) grid. The module's PCB provides footprints to mount and solder optional pin headers, if those are not factory-fitted on module.  
+
+
+# Power and Power-On Sequence  
+
+### Power Consumption  
+To power-up a module, power supply with minimum current capability of 1A is recommended.  
+
+
+### Power Supply  
+The FPGA module can be power-supplied through Micro USB2 connector J9 with supply voltage 'USB-VBUS' or alternative through pin header J2 with supply voltage 'VIN'.  
+
+The TEI0010 module needs one single power supply of 5.0V nominal.  
+
+There are following dependencies how the initial voltage of the extern power supply is distributed to the on-board DCDC converters:  
