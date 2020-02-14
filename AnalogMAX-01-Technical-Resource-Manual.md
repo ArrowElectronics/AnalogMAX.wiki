@@ -749,3 +749,12 @@ There are 10 LEDs fitted on the FPGA module board. The LEDs are user configurabl
 | D8 | Red | 'LED7' | bank 8, pin A11 |	user |
 | D9 | Red | 'LED8' | bank 8, pin C10 |	user |
 | D10 | Red | 'CONF_DONE' | bank 8, pin C5 | indication configuration is DONE when LED is off |
+
+**Table: LEDs of the module**  
+
+
+### Push Buttons  
+
+The FPGA module is equipped with two push buttons S1 and S2:  
+
+
