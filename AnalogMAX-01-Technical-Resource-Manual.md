@@ -726,6 +726,14 @@ The TEI0010 is equipped with the Analog Devices ADT7320 temperature sensor with 
 
 The FPGA SoC module has following reference clocking signals provided by on-board oscillators:  
 
+| Clock Source | Schematic Name | Frequency | Clock Input Destination | Notes |
+|--------------|----------------|-----------|-------------------------|-------|
+| Microchip MEMS Oscillator DSC6011ME2A, U7 | CLK12M | 12.0000MHz | FTDI FT2232 U3, pin 3; FPGA SoC bank 2, pin H6 | - |
+| Adjustable Oscillator LTC1799CS5, U10 | OSC_CLK | 8.33MHz / 833.33KHz / 83.33KHz | FPGA SoC bank 2, pin G5 | Frequency is set with signal 'OSC_DIV', which is tied to FPGA bank 5, pin H9.<br>
+Following settings are available:<br>
+FPGA pin H9 ('OSC_DIV') open drain: 8.33MHz<br>
+FPGA pin H9 ('OSC_DIV') floating: 833.33KHz<br>
+FPGA pin H9 ('OSC_DIV') pulled to 3.3V: 83.33KHz |
 
 
 
