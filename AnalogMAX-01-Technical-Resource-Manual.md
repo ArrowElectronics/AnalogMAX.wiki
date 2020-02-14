@@ -164,4 +164,149 @@ The Micro-USB2 connector J9 provides an interface to access the UART and JTAG fu
 ### FPGA I/O banks  
 
 Table below contains the signals and interfaces of the FPGA banks connected to pins and peripherals of the board:  
+
+<table>
+     <tr>
+         <th> Bank </th>
+         <th> I/O's Count </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td rowspan="5"> 2 </td>
+         <td> 4 </td>
+         <td> 1x14 Pin header, J1 </td>
+         <td> user GPIO's </td>
+     </tr>
+     <tr>
+         <td> 8 </td>
+         <td> Pmod connector, J6 </td>
+         <td> user GPIO's </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> clock oscillator, U7 </td>
+         <td> 12.0000 MHz reference clock input </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> clock oscillator, U10 </td>
+         <td> reference clock input from optional oscillator U10 </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> accelerometer IC, U11 </td>
+         <td> interrupt 1 line of Analog Devices MEMS accelerometer </td>
+     </tr>
+     <tr>
+         <td rowspan="4"> 5 </td>
+         <td> 9 </td>
+         <td> 1x14 Pin header, J2 </td>
+         <td> 2 I/O's (D11, D12) of bank 5 can be pulled-up to 3.3V (4K7 resistors) with 1 I/O (D12_R) of same bank and 1 I/O (D11_R) of bank 6 </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> accelerometer IC, U11 </td>
+         <td> interrupt 2 line of Analog Devices MEMS accelerometer </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> clock oscillator, U10 </td>
+         <td> control line to select adjustable oscillator output frequency </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> temperature sensor IC, U8 </td>
+         <td> interrupt line of temperature thresholds </td>
+     </tr>
+     <tr>
+         <td> 6 </td>
+         <td> 18 </td>
+         <td> SDRAM, U2 </td>
+         <td> 16bit SDRAM memory interface </td>
+     </tr>
+     <tr>
+         <td rowspan="6"> 3 </td>
+         <td> 22 </td>
+         <td> SDRAM, U2 </td>
+         <td> 16bit SDRAM memory interface </td>
+     </tr>
+     <tr>
+         <td> 3 </td>
+         <td> SPI interface connected to IC U8, U11, U12 </td>
+         <td> SPI interface (MISO, MOSI, MCLK) for temperature sensor U8, 3-axis accelerometer U11 and ADC/DAC U12 </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> temperature sensor IC, U8 </td>
+         <td> chip-select line for SPI interface </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> accelerometer IC, U11 </td>
+         <td> chip-select line for SPI interface </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> ADC/DAC IC , U12 </td>
+         <td> data input frame synchronization line of ACD/DAC IC (active low control input) </td>
+     </tr>
+     <tr>
+         <td> 1 </td>
+         <td> temperature sensor IC, U8 </td>
+         <td> interrupt line of critical temperature </td>
+     </tr>
+     <tr>
+         <td> 1A </td>
+         <td> 8 </td>
+         <td> smoke detector IC, U14 </td>
+         <td> SPI, I²C interface and GPIO's of smoke detector IC U14 </td>
+     </tr>
+     <tr>
+       <td rowspan="2"> 1B </td>
+       <td> 1 </td>
+       <td> pin header J3 </td>
+       <td> 1 x digital I/O </td>
+    </tr>
+    <tr>
+        <td> 5 </td>
+        <td> FTDI FT2232H IC U3 (4 JTAG I/O's) and pin header J4 (5 I/O's) </td>
+        <td> 4 I/O's JTAG interface and 1x 'JTAGEN' signal to switch the JTAG pins to user I/O if drive this pin to GND </td>
+    </tr>
+     <tr>
+        <td rowspan="6"> 8 </td>
+        <td> 8 </td>
+        <td> LEDs D2 ... D9 </td>
+        <td> Red user LEDs </td>
+    </tr>
+    <tr>
+        <td> 6 </td>
+        <td> QSPI Flash memory, U5 </td>
+        <td> 6 pins Quad SPI interface (2 pins have are shared function) </td>
+    </tr>
+    <tr>
+        <td> 6 </td>
+        <td> FTDI FT2232H JTAG/UART adapter, U3 </td>
+        <td> 6 pins configurable as GPIO or UART </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> Red LED, D10 </td>
+        <td> Configuration DONE Led (ON when configuration in progress, OFF when configuration is done) </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> User button S2 </td>
+        <td> user configurable </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> Reset button S1 and pin J2-10 </td>
+        <td> low active reset line for FPGA reconfiguration </td>
+    </tr>
+</table>
+
+**Table: General overview of single ended FPGA bank I/O's**  
+
+
  
