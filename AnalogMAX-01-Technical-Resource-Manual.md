@@ -482,7 +482,7 @@ The TEI0010 board is equipped with the Analog Devices AD5592R 8-channel, 12-bit 
 The ADC/DAC chip has following pin assignment with the FPGA and the board pin-headers, where its I/O pins are available:  
 
 <table>
-     <tr>
+     <tr width="130">
          <th> ADC/DAC U12 pin </th>
          <th> Signal Schematic Name </th>
          <th> Connected to </th>
@@ -492,7 +492,7 @@ The ADC/DAC chip has following pin assignment with the FPGA and the board pin-he
          <td> Pin 2, I/O0 </td>
          <td> AIN0 </td>
          <td> header J1, pin 2 </td>
-         <td rowspan="8"> I/O pins configurable as DAC output,<br> ADC input or digital GPIOs </td>
+         <td rowspan="8"> I/O pins configurable as DAC output, ADC input or digital GPIOs </td>
      </tr>
      <tr>
          <td> Pin 3, I/O1 </td>
@@ -545,7 +545,7 @@ The ADC/DAC chip has following pin assignment with the FPGA and the board pin-he
          <td> Pin 16, nSYNC </td>
          <td> ADDA_SYNC </td>
          <td> FPGA bank 3, pin J5 </td>
-         <td> Frame synchronization signal, data is<br> transferred in on the falling edge of the next 16 clock cycles. </td>
+         <td> Frame synchronization signal, data is transferred in on the falling edge of the next 16 clock cycles. </td>
      </tr>
      <tr>
          <td> Pin 14, SCLK </td>
