@@ -58,7 +58,7 @@ Refer to <http://trenz.org/analogmax-info> for the current online version of thi
 ### Initial Delivery State  
 
 | Storage device name | Content | Notes |
-|---------------------|---------|-------|
+|---------------------|---------|:-------:|
 | Quad SPI Flash, U5      | Empty	| - |
 | FTDI chip configuration EEPROM, U9 | Programmed | Arrow Blaster identification |
   
