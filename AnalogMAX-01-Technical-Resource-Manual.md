@@ -329,6 +329,73 @@ On-board serial configuration memory (U5) is provided by Winbond W74M64FVSSIQ wi
 
 The FPGA module is equipped with a Winbond W9864G6JT 64 MBit (8 MByte) SDRAM chip U2 in standard configuration, variants with 256 Mbit (32 MByte) memory density are also available. The SDRAM chip is connected to the FPGA bank 3 and 6 via 16-bit memory interface with 166MHz clock frequency and CL3 CAS latency.  
 
+<table>
+     <tr>
+         <th> SDRAM I/O Signals </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Address inputs </td>
+         <td> A0 ... A13 </td>
+         <td> bank 3 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Bank address inputs </td>
+         <td> BA0 / BA1 </td>
+         <td> bank 3 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Data input/output </td>
+         <td> DQ0 ... DQ15 </td>
+         <td> bank 6 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Data mask </td>
+         <td> DQM0 ... DQM1 </td>
+         <td> bank 6 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td> Clock </td>
+         <td> CLK </td>
+         <td> bank 3 </td>
+         <td> - </td>
+     </tr>
+     <tr>
+         <td rowspan="5"> Control Signals </td>
+         <td> CS </td>
+         <td> bank 3 </td>
+         <td> Chip select </td>
+     </tr>
+     <tr>
+         <td> CKE </td>
+         <td> bank 3 </td>
+         <td> Clock enable </td>
+     </tr>
+     <tr>
+         <td> RAS </td>
+         <td> bank 3 </td>
+         <td> Row Address Strobe </td>
+     </tr>
+     <tr>
+         <td> CAS </td>
+         <td> bank 3 </td>
+         <td> Column Address Strobe </td>
+     </tr>
+     <tr>
+         <td> WE </td>
+         <td> bank 3 </td>
+         <td> Write Enable </td>
+     </tr>
+</table>
+
+**Table: 16bit SDRAM memory interface** 
+
 
 
  
