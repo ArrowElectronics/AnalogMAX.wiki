@@ -922,5 +922,5 @@ There is no specific or special power-on sequence, just one single power source 
 
 ### Physical Dimensions  
 
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Physical_Dimensions_front.png"/>
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Physical_Dimensions_back.png"/>
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Physical_Dimensions_front.png" width="350"/>
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Physical_Dimensions_back.png" width="350"/>
