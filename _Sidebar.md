@@ -9,7 +9,8 @@
     * [Updating Firmware][Firmware]
     * [Arrow USB Programmer][USB]  
     * [Command Reference][cmd]  
-  * [AnalogMAX 01][AngMax01]
+  * [AnalogMAX 01][AngMax01]  
+    * [AnalogMAX 01 Manual][Max01-TRM]
 
 [home]: https://github.com/ArrowElectronics/AnalogMAX/wiki
 [DAQs]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2
@@ -22,3 +23,4 @@
 [quick]: Quick-Start
 [Firmware]: Updating-Firmware 
 [AngMax01]: AnalogMAX-01  
+[Max01-TRM]: AnalogMAX-01-Technical-Resource-Manual
