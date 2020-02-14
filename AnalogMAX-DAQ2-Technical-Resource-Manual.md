@@ -422,6 +422,12 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
          <td> User configurable </td>
      </tr>
      <tr>
+         <td> BDBUS2 </td>
+         <td> BDBUS2 </td>
+         <td> FPGA bank 8, pin B5 </td>
+         <td> User configurable </td>
+     </tr>
+     <tr>
          <td> BDBUS3 </td>
          <td> BDBUS3 </td>
          <td> FPGA bank 8, pin A6 </td>
