@@ -308,5 +308,20 @@ Table below contains the signals and interfaces of the FPGA banks connected to p
 
 **Table: General overview of single ended FPGA bank I/O's**  
 
+# On-board Peripherals  
+
+### Serial Configuration Memory  
+
+On-board serial configuration memory (U5) is provided by Winbond W74M64FVSSIQ with 64 MBit (8 MByte) storage capacity. This non volatile memory is used to store initial FPGA configuration via JTAG interface. The memory is connected to FPGA bank 1 via SPI interface.
+
+| Serial Memory U5 Pin | Signal Schematic Name | Connected to | Notes |
+|----------------------|-----------------------|--------------|-------|
+| Pin 1, CS | F_CS | FPGA bank 8, pin B3 | chip select |
+| Pin 6, CLK | F_CLK | FPGA bank 8, pin A3 | clock |
+| Pin 5, SI/IO0	F_DI | FPGA bank 8, pin A2 | data in / out |
+| Pin 7, HOLD/IO3 | NSTATUS | FPGA bank 8, pin C4 | data in / out (configuration dual-purpose pin of FPGA) |
+| Pin 3, WP/IO2 | DEVCLRN | FPGA bank 8, pin B9 | data in / out (configuration dual-purpose pin of FPGA) |
+| Pin 2, SO/IO1 | F_DO | FPGA bank 8, pin B2 | data in / out |
+
 
  
