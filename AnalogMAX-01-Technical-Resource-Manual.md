@@ -781,3 +781,5 @@ The FPGA module can be power-supplied through Micro USB2 connector J9 with suppl
 The TEI0010 module needs one single power supply of 5.0V nominal.  
 
 There are following dependencies how the initial voltage of the extern power supply is distributed to the on-board DCDC converters:  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Power_Distribution.png)  
