@@ -533,7 +533,7 @@ The ADC/DAC chip has following pin assignment with the FPGA and the board pin-he
          <td> Pin 6, VREF </td>
          <td> AREF </td>
          <td> header J1, pin 1 </td>
-         <td> Analog I/O's reference voltage.<br>Note: Internal reference voltage of 2.5V is available on this pin when enabled, else extern analog reference voltage (range: 1V ... VDD) has to be applied on this pin. </td>
+         <td> Analog I/O's reference voltage.<br><b>Note:</b> Internal reference voltage of 2.5V is available on this pin when enabled, else extern analog reference voltage (range: 1V ... VDD) has to be applied on this pin. </td>
      </tr>
      <tr>
          <td> Pin 15, nRESET </td>
