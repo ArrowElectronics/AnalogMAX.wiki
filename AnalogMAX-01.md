@@ -3,16 +3,10 @@
 # Introduction
 Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-featured sensor fusion FPGA board featuring Analog Devices’ ADPD188BI integrated optical module for smoke and aerosol detection , a 3-axis micropower  ADXL362 MEMS accelerometer, a ±0.25 °C accurate, 16-bit digital SPI temperature sensor (ADT7320) and the Intel® MAX® 10 FPGA. The ADPD188BI is a complete photometric system for smoke detection using optical dual-wavelength technology. The module integrates a highly efficient photometric front end, two Light Emitting Diodes (LEDs), and two PhotoDiodes (PDs). The ADXL362 is an ultralow power, 3-axis, 12-bit MEMS accelerometer that consumes less than 2 μA at a 100 Hz output data rate and 270 nA when in motion triggered wake-up mode.  
 
-|AnalogMAX     |Capabilities  |
-|:-------------|:-------------|
-|AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR AD4003 ADC for instrumentation applications|
-|AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule®, a 16-bit µModule that integrates several signal chain components into a tiny LGA 4x5mm package, making this ideal for small-form factor applications|  
- <br/>
-
 ### Product Photo  
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="350">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="340">  
+  
 <p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2</b></p>
 
 ### Block Diagram  
