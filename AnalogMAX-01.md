@@ -15,10 +15,13 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 <p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p><br/><br/>
   
 ### Features    
-For summary of product features and benefits, see  
 * ADPD188BI: Integrated optical module for smoke and aerosol detection  
+* ADXL362: Micropower, 3-axis, ±2 g/±4 g/±8 g digital output MEMS accelerometer  
+* ADT7320: ±0.25 °C accurate, 16-bit digital SPI temperature sensor   
+* AD5592R: 8 channel, 12-bit, configurable ADC/DAC with on-chip reference, SPI interface  
+* Intel® MAX® 10 FPGA with 8K LEs in the UBGA-169 package  
+* PMOD and Arduino MKR IoT for optional expansion boards  
 
-* [AnalogMAX-DAQ1 product brief](../blob/master/product_briefs/AnalogMax%20DAQ1_PB.pdf)
-* [AnalogMAX-DAQ2 product brief](../blob/master/product_briefs/AnalogMax%20DAQ2_PB.pdf)
-* [AnalogMAX-DAQ1 technical resource manual](AnalogMAX-DAQ1-Technical-Resource-Manual)
-* [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)
+
+
+
