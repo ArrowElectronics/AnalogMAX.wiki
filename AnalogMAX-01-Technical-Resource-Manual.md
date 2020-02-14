@@ -783,3 +783,144 @@ The TEI0010 module needs one single power supply of 5.0V nominal.
 There are following dependencies how the initial voltage of the extern power supply is distributed to the on-board DCDC converters:  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Power_Distribution.png)  
+
+**Figure: Power Distribution**  
+
+### Power Consumption  
+
+| FPGA | Design | Typical Power, 25C ambient |
+|------|--------|----------------------------|
+| Intel MAX 10 10M08 FPGA SoC | Not configured | TBD* |
+
+**Table: Module power consumption**  
+
+Actual power consumption depends on the FPGA design and ambient temperature.
+
+### Power-On Sequence  
+There is no specific or special power-on sequence, just one single power source is needed.
+
+### Power Rails  
+
+<table>
+     <tr>
+         <th> Connector Designator </th>
+         <th> VCC / VCCIO Schematic Name </th>
+         <th> Voltage </th>
+         <th> Direction </th>
+         <th> Pins </th>
+	 <th> Notes </th>
+     </tr>
+     <tr>
+         <td rowspan="3"> J2 </td>
+	 <td> 5V </td> 
+	 <td> 5.0V </td>
+	 <td> Out </td>
+	 <td> Pin 14 </td>
+ 	 <td> - </td>
+     </tr>
+     <tr>
+         <td> VIN </td> 
+	 <td> 5.0V </td>
+	 <td> In </td>
+	 <td> Pin 13 </td>
+ 	 <td> - </td>
+     </tr>
+     <tr>
+         <td> 3.3V </td> 
+	 <td> 3.3V </td>
+	 <td> Out </td>
+	 <td> Pin 12 </td>
+ 	 <td> - </td>
+     </tr>
+     <tr>
+         <td> J6 </td>
+	 <td> 3.3V </td> 
+	 <td> 3.3V </td>
+	 <td> Out </td>
+	 <td> Pin 6,12 </td>
+ 	 <td> - </td>
+     </tr>
+     <tr>
+         <td> J9 </td>
+	 <td> USB_VBUS </td> 
+	 <td> 5.0V </td>
+	 <td> In </td>
+	 <td> Pin 1 </td>
+ 	 <td> - </td>
+     </tr>
+</table>
+
+**Table: Connector power pin description  
+
+### Bank Voltages  
+
+<table>
+      <tr>
+         <th> Bank </th>
+         <th> Voltage </th>
+	 <th> Voltage Range </th>
+      </tr>
+      <tr>
+         <td> 2 </td>
+	 <td> 3.3V </td>
+	 <td rowspan="7"> all bank voltages fixed </td>
+     </tr>
+     <tr>
+        <td> 3 </td>
+	<td> 3.3V </td>
+     </tr>
+     <tr>
+        <td> 5 </td>
+	<td> 3.3V </td>
+     </tr>
+     <tr>
+        <td> 6 </td>
+ 	<td> 3.3V </td>
+     </tr>
+     <tr>
+        <td> 1A </td>
+	<td> 1.8V </td>
+     </tr>
+     <tr>
+        <td> 1B </td>
+      	<td> 3.3V </td>
+     </tr>
+     <tr>
+        <td> 8 </td>
+	<td> 3.3V </td>
+     </tr>
+</table>
+
+**Table: FPGA SoC VCCO bank voltages**  
+
+
+# Technical Specifications  
+
+### Absolute Maximum Ratings  
+
+| Parameter | Min | Max	| Units | Reference document |
+|-----------|-----|-----|-------|--------------------|
+| VIN supply voltage (5.0V nominal) | 4.75 | 5.25 | V | |
+| I/O Input voltage for FPGA I/O bank | -0.5 | 4.12 | V | Intel MAX 10 datasheet |
+| Voltage on ADC/DAC IC U12 pins | -0.3 | 3.6 | V | AD5592R datasheet |
+| Analog reference voltage on IC U12 | -0.3 | 3.6 | V | AD5592R datasheet |
+| Storage Temperature | -40 | +90 | °C | LED R6C-AL1M2VY/3T datasheet |
+
+**Table: Module absolute maximum ratings**  
+
+### Recommended Operating Conditions  
+
+| Parameter | Min | Max | Units | Reference document |
+|-----------|-----|-----|-------|--------------------|
+| VIN supply voltage (5.0V nominal) | 4.75 | 5.25 | V | |
+| I/O Input voltage for FPGA I/O bank | –0.5 | 3.6 | V | Intel MAX 10 datasheet |
+| Voltage on ADC/DAC IC U12 pins | 0 | 3.3 | V | AD5592R datasheet |
+| Analog reference voltage on IC U12 | 1 | 3.3 | V | AD5592R datasheet |
+| Operating temperature range | 0 | +70 | °C | Winbond datasheet W9864G6GT |
+
+**Table: Recommended Operating Conditions** 
+
+### Physical Dimensions  
+
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Physical_Dimensions_front.png"/>
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_Physical_Dimensions_back.png"/>
