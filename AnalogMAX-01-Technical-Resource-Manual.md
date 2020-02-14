@@ -83,4 +83,11 @@ To get started with TEI0010 board, some basic signals are essential and are desc
 
 The FPGA configuration for Intel MAX 10 FPGAs can be stored through JTAG interface (using a POF file) on the FPGA itself since the Intel MAX 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the MAX10 non-volatile CFM memory when the board is powered up.  
 
-To configure the FPGA directly, the JTAG interface can be used to configure the FPGA SRAM (using a SOF file), then the configuration is lost after power off.
+To configure the FPGA directly, the JTAG interface can be used to configure the FPGA SRAM (using a SOF file), then the configuration is lost after power off.  
+
+
+# Signals, Interfaces and Pins  
+
+### I/Os on Pin Headers and Connectors  
+
+I/O signals of the FPGA SoC's I/O banks connected to the board's pin headers and connectors:  
