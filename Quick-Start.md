@@ -107,7 +107,7 @@ to the computer prior to running the demo.
 When this demo runs, it displays a graphical user interface, setup the comport, the demo automatically selects
 the module. After this, the demo and the module can communicate.
   
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/using_demo.jpg)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/using_demo.png)  
 
 Now supply a signal to the inputs (via SMA jack or connector J8).
 Another option is to use the module's internal square wave signal output. Connect the digital outputs D5 and D6 to
