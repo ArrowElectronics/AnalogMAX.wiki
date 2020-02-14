@@ -731,11 +731,21 @@ The FPGA SoC module has following reference clocking signals provided by on-boar
 | Microchip MEMS Oscillator DSC6011ME2A, U7 | CLK12M | 12.0000MHz | FTDI FT2232 U3, pin 3; FPGA SoC bank 2, pin H6 | - |
 | Adjustable Oscillator LTC1799CS5, U10 | OSC_CLK | 8.33MHz / 833.33KHz / 83.33KHz | FPGA SoC bank 2, pin G5 | Frequency is set with signal 'OSC_DIV', which is tied to FPGA bank 5, pin H9.<br>Following settings are available:<br>FPGA pin H9 ('OSC_DIV') open drain: 8.33MHz<br>FPGA pin H9 ('OSC_DIV') floating: 833.33KHz<br>FPGA pin H9 ('OSC_DIV') pulled to 3.3V: 83.33KHz |
 
+**Table: Clock sources overview**  
 
+### On-board LEDs  
 
+There are 10 LEDs fitted on the FPGA module board. The LEDs are user configurable to indicate for example any system status.  
 
- 
-
-
-
- 
+| LED |	Color |	Signal Schematic Name |	FPGA | Notes |
+|-----|-------|-----------------------|------|-------|
+| D1 | Green | 3.3V | - | Indicating 3.3V board supply voltage |
+| D2 | Red | 'LED1' | bank 8, pin D8 | user |
+| D3 | Red | 'LED2' | bank 8, pin A8 | user |
+| D4 | Red | 'LED3' | bank 8, pin A9 | user |
+| D5 | Red | 'LED4' | bank 8, pin C9 | user |
+| D6 | Red | 'LED5' | bank 8, pin A10 | user |
+| D7 | Red | 'LED6' | bank 8, pin B10 |	user |
+| D8 | Red | 'LED7' | bank 8, pin A11 |	user |
+| D9 | Red | 'LED8' | bank 8, pin C10 |	user |
+| D10 | Red | 'CONF_DONE' | bank 8, pin C5 | indication configuration is DONE when LED is off |
