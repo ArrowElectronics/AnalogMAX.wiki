@@ -475,7 +475,105 @@ Channel B is routed via 6 I/O's to bank 8 of MAX10 FPGA U1 and are usable as UAR
 
 **Table: FTDI chip interfaces and pins**  
 
- 
+### ADC/DAC  
+
+The TEI0010 board is equipped with the Analog Devices AD5592R 8-channel, 12-bit ADC/DAC which provides eight I/O pins that can be independently configured as digital-to-analog converter (DAC) outputs, analog-to-digital converter (ADC) inputs, digital outputs, or digital inputs. The DAC has a sample frequency up to 50MHz, while ADC and digital GPIO's can be operated at 20MHz.  
+
+The ADC/DAC chip has following pin assignment with the FPGA and the board pin-headers, where its I/O pins are available:  
+
+<table>
+     <tr>
+         <th> ADC/DAC U12 pin </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Pin 2, I/O0 </td>
+         <td> AIN0 </td>
+         <td> header J1, pin 2 </td>
+         <td rowspan="8"> I/O pins configurable as DAC output, ADC input or digital GPIOs </td>
+     </tr>
+     <tr>
+         <td> Pin 3, I/O1 </td>
+         <td> AIN1 </td>
+         <td> header J1, pin 3 </td>
+     </tr>
+     <tr>
+         <td> Pin 4, I/O2 </td>
+         <td> AIN2 </td>
+         <td> header J1, pin 4 </td>
+     </tr>
+     <tr>
+         <td> Pin 5, I/O3 </td>
+         <td> AIN3 </td>
+         <td> header J1, pin 5 </td>
+     </tr>
+     <tr>
+         <td> Pin 8, I/O4 </td>
+         <td> AIN4 </td>
+         <td> header J1, pin 6 </td>
+     </tr>
+     <tr>
+         <td> Pin 9, I/O5 </td>
+         <td> AIN5 </td>
+         <td> header J1, pin 7 </td>
+     </tr>
+     <tr>
+         <td> Pin 10, I/O6 </td>
+         <td> AIN6 </td>
+         <td> header J1, pin 8 </td>
+     </tr>
+     <tr>
+         <td> Pin 11, I/O7 </td>
+         <td> AIN7 </td>
+         <td> header J3, pin 1 </td>
+     </tr>
+     <tr>
+         <td> Pin 6, VREF </td>
+         <td> AREF </td>
+         <td> header J1, pin 1 </td>
+         <td> Analog I/O's reference voltage.
+Note: Internal reference voltage of 2.5V is available on this pin when enabled, else extern analog reference voltage (range: 1V ... VDD) has to be applied on this pin. </td>
+     </tr>
+     <tr>
+         <td> Pin 15, nRESET </td>
+         <td> ADDA_RSTN </td>
+         <td> FPGA bank 8, pin D6 </td>
+         <td> IC active low reset pin </td>
+     </tr>
+     <tr>
+         <td> Pin 16, nSYNC </td>
+         <td> ADDA_SYNC </td>
+         <td> FPGA bank 3, pin J5 </td>
+         <td> Frame synchronization signal, data is transferred in on the falling edge of the next 16 clock cycles. </td>
+     </tr>
+     <tr>
+         <td> Pin 14, SCLK </td>
+         <td> MCLK </td>
+         <td> FPGA bank 3, pin J7 </td>
+         <td> serial clock input </td>
+     </tr>
+     <tr>
+         <td> Pin 13, SDI </td>
+         <td> MOSI </td>
+         <td> FPGA bank 3, pin K5 </td>
+         <td> data input </td>
+     </tr>
+     <tr>
+         <td> Pin 7, SDO </td>
+         <td> MISO </td>
+         <td> FPGA bank 3, pin J6 </td>
+         <td> data output </td>
+     </tr>
+</table>
+
+**Table: ADC/DAC interfaces and pins**  
+
+### 3-Axis MEMS Accelerometer  
+
+On the TEI0010 board there is a 3-axis MEMS accelerometer present provided by Analog Devices ADXL362. This accelerometer with 12-bit internal ADC resolution offers many functions to detect motion and has also a temperature sensor integrated. It also has a FIFO buffer for storing output data. The sensor is connected to the FPGA through SPI interface and two interrupt lines.  
+
 
  
 
