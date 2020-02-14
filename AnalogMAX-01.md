@@ -11,7 +11,6 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 <br/>
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20-01_Block%20Diagram_Jan27.png)   
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20-01_Block%20Diagram_Jan27.png" width="400">
 
 <p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p><br/><br/>
   
