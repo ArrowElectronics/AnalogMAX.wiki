@@ -323,5 +323,12 @@ On-board serial configuration memory (U5) is provided by Winbond W74M64FVSSIQ wi
 | Pin 3, WP/IO2 | DEVCLRN | FPGA bank 8, pin B9 | data in / out (configuration dual-purpose pin of FPGA) |
 | Pin 2, SO/IO1 | F_DO | FPGA bank 8, pin B2 | data in / out |
 
+**Table: Quad SPI Flash memory interface**  
+
+### SDRAM  
+
+The FPGA module is equipped with a Winbond W9864G6JT 64 MBit (8 MByte) SDRAM chip U2 in standard configuration, variants with 256 Mbit (32 MByte) memory density are also available. The SDRAM chip is connected to the FPGA bank 3 and 6 via 16-bit memory interface with 166MHz clock frequency and CL3 CAS latency.  
+
+
 
  
