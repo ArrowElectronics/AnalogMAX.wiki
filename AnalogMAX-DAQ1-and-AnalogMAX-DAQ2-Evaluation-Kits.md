@@ -29,9 +29,12 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar. They bot
 * [Communication Interface and Command Reference](Command-Reference)
 * BOM  
   - [DAQ1](../blob/master/Bill%20of%20Materials/BOM_DAQ1-TEI0015.csv)  
-  - [DAQ2](../blob/master/Bill%20of%20Materials/BOM_DAQ2-TEI0016.csv)
+  - [DAQ2](../blob/master/Bill%20of%20Materials/BOM_DAQ2-TEI0016.csv) 
+  - [AnalogMAX-01]()
 * Schematics  
   - [DAQ1](../blob/master/Schematics/DAQ1_schematic.PDF)
-  - [DAQ2](../blob/master/Schematics/DAQ2_schematic.PDF)
+  - [DAQ2](../blob/master/Schematics/DAQ2_schematic.PDF) 
+  - [AnalogMAX-01]()
 * [AnalogMAX-DAQ1 Product Brief](../blob/master/board_design/AnalogMax%20DAQ1_PB.pdf)
-* [AnalogMAX-DAQ2 Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)
+* [AnalogMAX-DAQ2 Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)  
+* [AnalogMAX-01]()
