@@ -24,5 +24,9 @@ Refer to <http://trenz.org/analogmax-info> for the current online version of thi
 * 5.0V single power supply with on-board voltage regulators
 * Size: 61.5 x 25 mm 
 
-  
+### Block Diagram  
+
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_BD.png)  
+
+
 
