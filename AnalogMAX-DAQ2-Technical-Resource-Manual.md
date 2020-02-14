@@ -39,7 +39,6 @@ Refer to <http://trenz.org/tei0016-info> for the current online version of this 
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016_TRM_main_components.png)  
 
-**TEI0016 main components**
 1. SMA Connector, J5...6
 1. Amplifier, U12
 1. Analog to Digital Converter, U6
