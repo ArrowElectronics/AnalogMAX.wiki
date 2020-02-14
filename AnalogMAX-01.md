@@ -19,7 +19,7 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 * ADXL362: Micropower, 3-axis, ±2 g/±4 g/±8 g digital output MEMS accelerometer  
 * ADT7320: ±0.25 °C accurate, 16-bit digital SPI temperature sensor   
 * AD5592R: 8 channel, 12-bit, configurable ADC/DAC with on-chip reference, SPI interface  
-* Intel® MAX® 10 FPGA with 8K LEs in the UBGA-169 package  
+* Intel<sup>®</sup> MAX® 10 FPGA with 8K LEs in the UBGA-169 package  
 * PMOD and Arduino MKR IoT for optional expansion boards  
 
 
