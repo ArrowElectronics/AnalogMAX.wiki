@@ -573,6 +573,110 @@ The ADC/DAC chip has following pin assignment with the FPGA and the board pin-he
 
 On the TEI0010 board there is a 3-axis MEMS accelerometer present provided by Analog Devices ADXL362. This accelerometer with 12-bit internal ADC resolution offers many functions to detect motion and has also a temperature sensor integrated. It also has a FIFO buffer for storing output data. The sensor is connected to the FPGA through SPI interface and two interrupt lines.  
 
+<table>
+     <tr>
+         <th> Accelerometer U11 Pin </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Pin 11, INT1 </td>
+         <td> MEMS_INT1 </td>
+         <td> FPGA bank 2, pin L2 </td>
+         <td rowspan="2"> Interrupt lines </td>
+     </tr>
+     <tr>
+         <td> Pin 9, INT2 </td>
+         <td> MEMS_INT2 </td>
+         <td> FPGA bank 5, pin J9 </td>
+     </tr>
+     <tr>
+         <td> Pin 6, MOSI </td>
+         <td> MOSI </td>
+         <td> FPGA bank 3, pin K5 </td>
+         <td rowspan="4"> SPI interface </td>
+     </tr>
+     <tr>
+         <td> Pin 7, MISO </td>
+         <td> MISO </td>
+         <td> FPGA bank 3, pin J6 </td>
+     </tr>
+     <tr>
+         <td> Pin 8, nCS </td>
+         <td> MEMS_CS </td>
+         <td> FPGA bank 3, pin L5 </td>
+     </tr>
+     <tr>
+         <td> Pin 4, SCLK </td>
+         <td> MCLK </td>
+         <td> FPGA bank 3, pin J7 </td>
+     </tr>
+</table>
+
+**Table: 3-axis accelerometer interfaces and pins**  
+
+
+### Smoke Detector  
+
+The TEI0010 board is equipped with the Analog Devices ADPD188BI optical module for smoke detection. The smoke detector IC has two digital GPIO's, I²C and SPI serial bus as interface for the data output and as control and configuration interface. The smoke detector IC has an integrated 128-byte FIFO buffer for conversed analog values. The values of the internal 14-bit ADC are enhanced for more precision to 20 bits, on 32-bit output register averaged ADC values with a precision of 27 bits are available. For configurable interrupts and timing signals etc., the smoke detector IC offers two GPIO's, which are routed to the FPGA.  
+
+<table>
+     <tr>
+         <th> Smoke Detector U14 pin </th>
+         <th> Signal Schematic Name </th>
+         <th> Connected to </th>
+         <th> Notes </th>
+     </tr>
+     <tr>
+         <td> Pin 12, SCL </td>
+         <td> IOM_SCL </td>
+         <td> FPGA bank 1A, pin F1 </td>
+         <td rowspan="2"> I²C interface </td>
+     </tr>
+     <tr>
+         <td> Pin 13, SDA </td>
+         <td> IOM_SDA </td>
+         <td> FPGA bank 1A, pin E1 </td>
+     </tr>
+     <tr>
+         <td> Pin 18, SCLK </td>
+         <td> ADP_SCK </td>
+         <td> FPGA bank 1A, pin C2 </td>
+         <td rowspan="4"> SPI interface </td>
+     </tr>
+     <tr>
+         <td> Pin 17, MOSI </td>
+         <td> ADP_MOSI </td>
+         <td> FPGA bank 1A, pin C1 </td>
+     </tr>
+     <tr>
+         <td> Pin 16, MISO </td>
+         <td> ADP_MISO </td>
+         <td> FPGA bank 1A, pin E4 </td>
+     </tr>
+     <tr>
+         <td> Pin 19, CSB </td>
+         <td> ADP_CS </td>
+         <td> FPGA bank 1A, pin B1 </td>
+     </tr>
+     <tr>
+         <td> Pin 14, GPIO0 </td>
+         <td> IOM_GPIO0 </td>
+         <td> FPGA bank 1A, pin E3 </td>
+         <td rowspan="2"> GPIO's </td>
+     </tr>
+     <tr>
+         <td> Pin 15, GPIO1 </td>
+         <td> IOM_GPIO1 </td>
+         <td> FPGA bank 1A, pin D1 </td>
+     </tr>
+</table>
+
+**Table: Smoke detector interfaces and pins**  
+
+
+
 
  
 
