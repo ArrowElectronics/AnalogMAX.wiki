@@ -675,6 +675,11 @@ The TEI0010 board is equipped with the Analog Devices ADPD188BI optical module f
 
 **Table: Smoke detector interfaces and pins**  
 
+### Temperature Sensor  
+
+The TEI0010 is equipped with the Analog Devices ADT7320 temperature sensor with SPI interface. The temperature sensor offers a temperature value resolution of 16-bit and high accuracy in temperature measuring. The temperature sensor has two interrupt lines which are configurable to be triggered at a programmable undertemperature/overtemperature or critical temperature value.  
+
+
 
 
 
