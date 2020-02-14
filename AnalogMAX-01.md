@@ -13,7 +13,7 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20-01_Block%20Diagram_Jan27.png)     
 
-<p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p><br/>
+<p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p>
   
 ### Features    
 * ADPD188BI: Integrated optical module for smoke and aerosol detection  
