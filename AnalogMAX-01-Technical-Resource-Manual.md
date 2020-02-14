@@ -4,3 +4,7 @@ The Trenz Electronic TEI0010 AnalogMax is a low cost small-sized FPGA module int
 
 Refer to <http://trenz.org/analogmax-info> for the current online version of this manual and other available documentation.  
 
+### Key Features  
+
+  
+
