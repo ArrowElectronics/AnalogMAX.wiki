@@ -155,3 +155,13 @@ Optionally 1x6 male pin header J4 can be fitted on board for access to the JTAG 
 | JTAGEN      | 2 | leave open for normal operation |  
 
 **Table: Optional JTAG pin header**  
+
+### Micro-USB2 Connector  
+
+The Micro-USB2 connector J9 provides an interface to access the UART and JTAG functions via FTDI FT2232 chip. The use of this feature requires that USB driver is installed on your host PC.  
+
+
+### FPGA I/O banks  
+
+Table below contains the signals and interfaces of the FPGA banks connected to pins and peripherals of the board:  
+ 
