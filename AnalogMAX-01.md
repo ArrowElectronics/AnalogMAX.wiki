@@ -5,8 +5,9 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 
 ### Product Photo  
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png" width="400">
-  
-<p><b>Figure: AnalogMAX-01 </b></p>  
+ <p><b>Figure: AnalogMAX-01 </b></p>  
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png" width="400">
+ <p><b>Figure: AnalogMAX-01 </b></p> 
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png) 
 <p align="center" ><b>Figure: AnalogMAX-01 </b></p>  
