@@ -8,7 +8,8 @@
     * [Installing GUI PC Software][jupyter]
     * [Updating Firmware][Firmware]
     * [Arrow USB Programmer][USB]  
-    * [Command Reference][cmd] 
+    * [Command Reference][cmd]  
+  * [AnalogMAX-01][AngMax01]
 
 [home]: https://github.com/ArrowElectronics/AnalogMAX/wiki
 [DAQs]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2
@@ -19,4 +20,5 @@
 [cmd]: Command-Reference
 [jupyter]: Installing-GUI-PC-Software
 [quick]: Quick-Start
-[Firmware]: Updating-Firmware
+[Firmware]: Updating-Firmware 
+[AngMax01]: AnalogMAX-01  
