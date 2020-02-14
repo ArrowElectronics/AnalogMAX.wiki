@@ -12,13 +12,9 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 ### Block Diagram  
 <br/>
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ1_BD.png)
-<p align="center"><b>Figure: AnalogMAX-DAQ1 Block Diagram</b></p><br/><br/>
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20-01_Block%20Diagram_Jan27.png)
+<p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p><br/><br/>
   
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ2_BD.png)
-<p align="center"><b>Figure: AnalogMAX-DAQ2 Block Diagram</b></p>
-
-
 ### Further Details  
 For summary of product features and benefits, see  
 * [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)
