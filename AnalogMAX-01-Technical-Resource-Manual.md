@@ -483,7 +483,7 @@ The ADC/DAC chip has following pin assignment with the FPGA and the board pin-he
 
 <table>
      <tr>
-         <th width="100"> ADC/DAC U12 pin </th>
+         <th width="130"> ADC/DAC U12 pin </th>
          <th> Signal Schematic Name </th>
          <th> Connected to </th>
          <th> Notes </th>
