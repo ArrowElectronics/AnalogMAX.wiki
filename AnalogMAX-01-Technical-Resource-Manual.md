@@ -32,5 +32,26 @@ Refer to <http://trenz.org/analogmax-info> for the current online version of thi
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_main_components.png)  
 
-
+1. Intel MAX 10 10M08 FPGA SoC, U1
+1. 8 Mbyte SDRAM 166MHz, U2
+1. LT LTC1799 oscillator, U10
+1. Analog Devices ADXL362BCCZ MEMS 3-axis accelerometer, U11
+1. Analog Devices ADT7320UCPZ temperature sensor, U8
+1. Analog Devices ADPD188BI smoke detector, U14
+1. Winbond W74M64FV QSPI Flash memory, U5
+1. Analog Devices AD5592RBCPZ ADC/DAC, U12
+1. 12.0000 MHz MEMS oscillator, U7
+1. FTDI USB2 to JTAG/UART adapter, U3
+1. Push button (reset), S1
+1. Micro USB2 B socket (receptacle), J9
+1. Configuration EEPROM for FTDI chip, U9
+1. Push button (user), S2
+1. 8x red user LEDs, D2 ... D9
+1. Red LED (Conf. DONE), D10
+1. Green LED (indicating 3.3V supply voltage), D1
+1. 3-pin header (2.54mm pitch), J3
+1. 1x14 pin header (2.54mm pitch), J1
+1. 1x6 pin header (2.54mm pitch), J4
+1. 1x14 pin header (2.54mm pitch), J2
+1. 2x6 Pmod connector, J6
 
