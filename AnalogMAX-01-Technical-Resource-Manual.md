@@ -1,12 +1,12 @@
 # Overview  
 
-The Trenz Electronic TEI0010 AnalogMax is a low cost small-sized FPGA module integrating an Intel MAX 10 FPGA SoC, 8 MByte serial memory for configuration and operation and 8 MByte SDRAM. The board is equipped with several sensors for analog values like a 3-axis accelerometer, temperature sensor, smoke detector and a 8-channel 12bit ADC/DAC.  
+The Trenz Electronic TEI0010 AnalogMax is a low cost small-sized FPGA module integrating an Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA SoC, 8 MByte serial memory for configuration and operation and 8 MByte SDRAM. The board is equipped with several sensors for analog values like a 3-axis accelerometer, temperature sensor, smoke detector and a 8-channel 12bit ADC/DAC.  
 
 Refer to <http://trenz.org/analogmax-info> for the current online version of this manual and other available documentation.  
 
 ### Key Features  
 
-* Intel MAX 10 10M08 FPGA SoC
+* Intel<sup>®</sup> MAX<sup>®</sup> 10 10M08 FPGA SoC
 * 8 MByte SDRAM
 * 8 MByte QSPI Flash memory
 * Onboard oscillator with 3 selectable frequencies
@@ -32,7 +32,7 @@ Refer to <http://trenz.org/analogmax-info> for the current online version of thi
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0010_TRM_main_components.png)  
 
-1. Intel MAX 10 10M08 FPGA SoC, U1
+1. Intel<sup>®</sup> MAX<sup>®</sup> 10 10M08 FPGA SoC, U1
 1. 8 Mbyte SDRAM 166MHz, U2
 1. LT LTC1799 oscillator, U10
 1. Analog Devices ADXL362BCCZ MEMS 3-axis accelerometer, U11
@@ -81,7 +81,7 @@ To get started with TEI0010 board, some basic signals are essential and are desc
 
 ### Boot Process  
 
-The FPGA configuration for Intel MAX 10 FPGAs can be stored through JTAG interface (using a POF file) on the FPGA itself since the Intel MAX 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the MAX10 non-volatile CFM memory when the board is powered up.  
+The FPGA configuration for Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGAs can be stored through JTAG interface (using a POF file) on the FPGA itself since the Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the MAX10 non-volatile CFM memory when the board is powered up.  
 
 To configure the FPGA directly, the JTAG interface can be used to configure the FPGA SRAM (using a SOF file), then the configuration is lost after power off.  
 
@@ -790,7 +790,7 @@ There are following dependencies how the initial voltage of the extern power sup
 
 | FPGA | Design | Typical Power, 25C ambient |
 |------|--------|----------------------------|
-| Intel MAX 10 10M08 FPGA SoC | Not configured | TBD* |
+| Intel<sup>®</sup> MAX<sup>®</sup> 10 10M08 FPGA SoC | Not configured | TBD* |
 
 **Table: Module power consumption**  
 
@@ -901,7 +901,7 @@ There is no specific or special power-on sequence, just one single power source 
 | Parameter | Min | Max	| Units | Reference document |
 |-----------|-----|-----|-------|--------------------|
 | VIN supply voltage (5.0V nominal) | 4.75 | 5.25 | V | |
-| I/O Input voltage for FPGA I/O bank | -0.5 | 4.12 | V | Intel MAX 10 datasheet |
+| I/O Input voltage for FPGA I/O bank | -0.5 | 4.12 | V | Intel<sup>®</sup> MAX<sup>®</sup> 10 datasheet |
 | Voltage on ADC/DAC IC U12 pins | -0.3 | 3.6 | V | AD5592R datasheet |
 | Analog reference voltage on IC U12 | -0.3 | 3.6 | V | AD5592R datasheet |
 | Storage Temperature | -40 | +90 | °C | LED R6C-AL1M2VY/3T datasheet |
@@ -913,7 +913,7 @@ There is no specific or special power-on sequence, just one single power source 
 | Parameter | Min | Max | Units | Reference document |
 |-----------|-----|-----|-------|--------------------|
 | VIN supply voltage (5.0V nominal) | 4.75 | 5.25 | V | |
-| I/O Input voltage for FPGA I/O bank | –0.5 | 3.6 | V | Intel MAX 10 datasheet |
+| I/O Input voltage for FPGA I/O bank | –0.5 | 3.6 | V | Intel<sup>®</sup> MAX<sup>®</sup> 10 datasheet |
 | Voltage on ADC/DAC IC U12 pins | 0 | 3.3 | V | AD5592R datasheet |
 | Analog reference voltage on IC U12 | 1 | 3.3 | V | AD5592R datasheet |
 | Operating temperature range | 0 | +70 | °C | Winbond datasheet W9864G6GT |
