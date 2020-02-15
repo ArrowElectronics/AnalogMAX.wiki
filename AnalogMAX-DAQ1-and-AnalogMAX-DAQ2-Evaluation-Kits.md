@@ -11,12 +11,12 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar. They bot
 # Architecture
 * The module contains a high speed, high resolution, low power Analog to Digital Converter (ADC)
   * **AnalogMAX-DAQ1:** Based on Analog Devices' AD4000 Series 16-/18-/20-Bit Easy Drive, Differential SAR ADCs  
-  * **AnalogMAX-DAQ2:** Based on Analog Devices' ADAQ7980/ADAQ7988 16-Bit, 1 MSPS/500 kSPS, μModule® Data Acquisition System  
+  * **AnalogMAX-DAQ2:** Based on Analog Devices' ADAQ7980/ADAQ7988 16-Bit, 1 MSPS/500 kSPS, μModule<sup>®</sup> Data Acquisition System  
 * The analog signal source may be generated a number of ways:
   * Connecting SMA cables from an Analog Devices Symphona sine wave generator board
   * Connecting SMA cables from any user-generated signal
   * Looping back an internal square wave which is generated on the module itself
-* The ADC is controlled by an Intel® MAX® 10 FPGA, which manages a serial command protocol across a USB interface. Serial commands are sent to the module to cause it to generate a sample record and then respond with the sample values.
+* The ADC is controlled by an Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA, which manages a serial command protocol across a USB interface. Serial commands are sent to the module to cause it to generate a sample record and then respond with the sample values.
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Architecture.png)  
 
