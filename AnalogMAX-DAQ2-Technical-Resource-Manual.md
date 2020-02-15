@@ -1,13 +1,13 @@
 # Overview  
 
-The Trenz Electronic TEI0016 is a commercial-grade module based on Intel® MAX 10. Intel MAX 10 devices are the ideal solution for system management, I/O expansion, communication control planes, industrial, automotive, and consumer applications.  
+The Trenz Electronic TEI0016 is a commercial-grade module based on Intel<sup>®</sup> MAX<sup>®</sup> 10. Intel<sup>®</sup> MAX<sup>®</sup> 10 devices are the ideal solution for system management, I/O expansion, communication control planes, industrial, automotive, and consumer applications.  
 
 Refer to <http://trenz.org/tei0016-info> for the current online version of this manual and other available documentation.  
 
 
 ### Key Features  
 
-* Intel® MAX 10 Commercial [10M08SAU169C8G]  
+* Intel<sup>®</sup> MAX<sup>®</sup> 10 Commercial [10M08SAU169C8G]  
     * Package: UBGA-169  
     * Speed Grade: C8 (Slowest)  
     * Temperature: 0°C to 85°C  
@@ -73,7 +73,7 @@ Refer to <http://trenz.org/tei0016-info> for the current online version of this 
 
 ### Configuration Signals  
 
-The FPGA configuration for Intel MAX 10 FPGAs can be stored through JTAG interface either in external configuration device (QSPI flash memory U5) or on the FPGA itself since the Intel MAX 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the non-volatile memory when the board is powered up.  
+The FPGA configuration for Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGAs can be stored through JTAG interface either in external configuration device (QSPI flash memory U5) or on the FPGA itself since the Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA offers non-volatile memory on chip. The FPGA configuration is loaded from the non-volatile memory when the board is powered up.  
 
 To configure the FPGA directly, the JTAG interface can be used to configure the FPGA volatile, means the configuration is lost after power off.  
 
@@ -541,7 +541,7 @@ To power-up the module, power supply with minimum current capability of 1A is re
 
 | FPGA | Typical Current |
 |------|-----------------|
-|Intel MAX 10 10M08 FPGA SoC | TBD* |  
+|Intel<sup>®</sup> MAX<sup>®</sup> 10 10M08 FPGA SoC | TBD* |  
 
 **Table: Power Consumption**  
 
@@ -583,7 +583,7 @@ There is no specific or special power-on sequence, just one single power source 
 | Bank 6  | VCCIO6 | 3.3V | |
 | Bank 8  | VCCIO8 | 3.3V | |  
 
-**Table: Intel MAX 10 SoC bank voltages**  
+**Table: Intel<sup>®</sup> MAX<sup>®</sup> 10 SoC bank voltages**  
 
 # Technical Specifications  
 
