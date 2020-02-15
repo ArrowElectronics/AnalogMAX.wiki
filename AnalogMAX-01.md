@@ -20,7 +20,7 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 * [ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Micropower, 3-axis, ±2 g/±4 g/±8 g digital output MEMS accelerometer  
 * [ADT7320](https://www.arrow.com/en/products/search?q=ADT7320&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): ±0.25 °C accurate, 16-bit digital SPI temperature sensor   
 * [AD5592R](https://www.arrow.com/en/products/search?q=AD5592R&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): 8 channel, 12-bit, configurable ADC/DAC with on-chip reference, SPI interface  
-* Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA with 8K LEs in the UBGA-169 package  
+* [Intel® MAX® 10 FPGA](https://www.arrow.com/products/10m08sau169c8g/intel) with 8K LEs in the UBGA-169 package  
 * PMOD and Arduino MKR IoT for optional expansion boards  
 
 
