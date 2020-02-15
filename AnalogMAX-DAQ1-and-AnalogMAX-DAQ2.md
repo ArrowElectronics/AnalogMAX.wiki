@@ -1,12 +1,12 @@
 # **High Performance Data Acquisition Platforms**
 
 # Introduction
-AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acquisition platforms that meet power, footprint, and reliability requirements of measurement instruments in industrial, medical, and scientific applications. They are ideal tools to develop products that enhance the efficiency of field testing and require accurate and reliable operation over long periods of time. The non-volatile low-cost Intel® MAX® 10 FPGA offers 8K Logic Elements (LEs) and a flexible environment to customize designs for a variety of use cases.
+AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acquisition platforms that meet power, footprint, and reliability requirements of measurement instruments in industrial, medical, and scientific applications. They are ideal tools to develop products that enhance the efficiency of field testing and require accurate and reliable operation over long periods of time. The non-volatile low-cost Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA offers 8K Logic Elements (LEs) and a flexible environment to customize designs for a variety of use cases.
 
 |AnalogMAX     |Capabilities  |
 |:-------------|:-------------|
 |AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR AD4003 ADC for instrumentation applications|
-|AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule®, a 16-bit µModule that integrates several signal chain components into a tiny LGA 4x5mm package, making this ideal for small-form factor applications|  
+|AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule<sup>®</sup>, a 16-bit µModule that integrates several signal chain components into a tiny LGA 4x5mm package, making this ideal for small-form factor applications|  
  <br/>
 
 ### Product Photo  
@@ -37,7 +37,7 @@ For summary of product features and benefits, see
 ### Featured Products
 |Component                        |Description | AnalogMAX-DAQ1 | AnalogMAX-DAQ2 |
 |:--------------------------------|:-----------|:-----:|:-----:|
-| [Intel® MAX® 10 FPGA (part#:10M08SAU169C8G)](https://www.arrow.com/products/10m08sau169c8g/intel) | Non-volatile low-cost FPGAs | &#10003; | &#10003; |
+| [Intel<sup>®</sup> MAX® 10 FPGA (part#:10M08SAU169C8G)](https://www.arrow.com/products/10m08sau169c8g/intel) | Non-volatile low-cost FPGAs | &#10003; | &#10003; |
 | [AD4000](https://www.arrow.com/products/search?q=AD4000&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;)/ [AD4001](https://www.arrow.com/products/search?cat=&q=AD4001&r=true)/ [AD4003](https://www.arrow.com/products/search?q=AD4003&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;)/ [AD4020](https://www.arrow.com/products/search?q=AD4020&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;) | 16-/18-/20-Bit Easy Drive, Differential SAR ADCs | &#10003; | &#215; |
 | [ADAQ7980](https://www.arrow.com/products/search?cat=&q=ADAQ7980&r=true)/ [ADAQ7988](https://www.arrow.com/products/search?cat=&q=ADAQ7988&r=true) | 16-bit, 1MSPS/500kSPS, μModule® Data Acquisition System | &#215; | &#10003; |
 | [AD8251](https://www.arrow.com/products/search?cat=&q=AD8251&r=true) | 10 MHz, G = 1, 2, 4, 8 iCMOS® Programmable Gain Instrumentation Amplifier | &#10003; | &#10003; |
