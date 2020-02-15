@@ -1,11 +1,11 @@
 # Overview  
 
-The Trenz Electronic TEI0015 is a commercial-grade, low cost and small size module integrated with Intel® MAX 10.  Intel MAX 10 devices are the ideal solution for system management, I/O expansion, communication control planes, industrial, automotive, and consumer applications.  
+The Trenz Electronic TEI0015 is a commercial-grade, low cost and small size module integrated with Intel<sup>®</sup> MAX<sup>®</sup> 10. Intel<sup>®</sup> MAX<sup>®</sup> 10 devices are the ideal solution for system management, I/O expansion, communication control planes, industrial, automotive, and consumer applications.  
 
 Refer to <http://trenz.org/tei0015-info> for the current online version of this manual and other available documentation.  
 
 ### Key Features  
-* Intel® MAX 10 Commercial [10M08SAU169C8G]  
+* Intel<sup>®</sup> MAX<sup>®</sup> 10 Commercial [10M08SAU169C8G]  
     * Package: UBGA-169  
     * Speed Grade: C8 (Slowest)
     * Temperature: 0°C to 85°C  
@@ -27,7 +27,7 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
     * Differential Amplifier  
     * Operational Amplifier  
 
-### Block Daigram  
+### Block Diagram  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_BD.png)  
 
