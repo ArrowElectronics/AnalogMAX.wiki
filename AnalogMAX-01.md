@@ -4,8 +4,8 @@
 Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-featured sensor fusion FPGA board featuring Analog Devices’ ADPD188BI integrated optical module for smoke and aerosol detection , a 3-axis micropower  ADXL362 MEMS accelerometer, a ±0.25 °C accurate, 16-bit digital SPI temperature sensor (ADT7320) and the Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA. The ADPD188BI is a complete photometric system for smoke detection using optical dual-wavelength technology. The module integrates a highly efficient photometric front end, two Light Emitting Diodes (LEDs), and two PhotoDiodes (PDs). The ADXL362 is an ultralow power, 3-axis, 12-bit MEMS accelerometer that consumes less than 2 μA at a 100 Hz output data rate and 270 nA when in motion triggered wake-up mode.  
 
 ### Product Photo  
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png" width="400">
- <p><b>Figure: AnalogMAX-01 </b></p>  
+<p align="center"><img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png" width="400"></p>
+<p align="center"><b>Figure: AnalogMAX-01</b></p>  
 <br/>
 
 ### Block Diagram  
@@ -16,10 +16,10 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 <p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p>
   
 ### Features    
-* ADPD188BI: Integrated optical module for smoke and aerosol detection  
-* ADXL362: Micropower, 3-axis, ±2 g/±4 g/±8 g digital output MEMS accelerometer  
-* ADT7320: ±0.25 °C accurate, 16-bit digital SPI temperature sensor   
-* AD5592R: 8 channel, 12-bit, configurable ADC/DAC with on-chip reference, SPI interface  
+* [ADPD188BI](https://www.arrow.com/en/products/search?cat=&q=ADPD188BI&r=true): Integrated optical module for smoke and aerosol detection  
+* [ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Micropower, 3-axis, ±2 g/±4 g/±8 g digital output MEMS accelerometer  
+* [ADT7320](https://www.arrow.com/en/products/search?q=ADT7320&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): ±0.25 °C accurate, 16-bit digital SPI temperature sensor   
+* [AD5592R](https://www.arrow.com/en/products/search?q=AD5592R&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): 8 channel, 12-bit, configurable ADC/DAC with on-chip reference, SPI interface  
 * Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA with 8K LEs in the UBGA-169 package  
 * PMOD and Arduino MKR IoT for optional expansion boards  
 
