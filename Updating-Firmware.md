@@ -12,6 +12,15 @@ For restoring the firmware of the module, one needs:
 Quartus prime and Arrow-USB-Blaster need to be installed prior to updating the firmware.
 In addition, the compressed folder needs to be extracted.  
 
+## Downloading the firmware
+Download the firmware file that corresponds to your Evaluation Kit.
+* [AnalogMAX-DAQ1](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-DAQ1_TEI0015-03-08-C8A-adc_test_ad4003-quartus_18.1-20190910.zip)
+* [AnalogMAX-DAQ2](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-DAQ2_TEI0016-03-08-C8B-adc_test_adaq7980-quartus_18.1-20190926.zip)
+* [AnalogMAX-01 with pre-built Quartus](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-01_TEI0010-test_board-quartus_18.1-20191111104330.zip)
+* [AnalogMAX-01 without pre-built Quartus](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-01_TEI0010-test_board_noprebuilt-quartus_18.1-20191111104210.zip)
+
+Note that for AnalogMAX-01 file with pre-built Quartus includes a prebuilt folder. The programming files (*.pof) for FPGA and different source files for hardware (*.sopcinfo) and software (*.elf) included in subfolders. The reference design is the same in both cases.
+
 In the **windows start menu** search for **Intel FPGA 18.1. ... Lite Edition** and open **programmer**.
 
 In its window press "Hardware Setup..." which leads to an other new window.
