@@ -1,5 +1,5 @@
 # Menu  
-* [AnalogMAX][home]  
+* [AnalogMAX Series][home]  
 * [AnalogMAX DAQ1 and AnalogMAX DAQ2][DAQs]
   * [AnalogMAX-DAQ1 Manual][DAQ1-TRM]
   * [AnalogMAX-DAQ2 Manual][DAQ2-TRM]
