@@ -16,7 +16,7 @@ In addition, the compressed folder needs to be extracted.
 
 ## Downloading the firmware
 
-Each demo has similar firmware which runs on a Nios® II soft core embedded processor in an Intel® MAX® 10 FPGA. This firmware controls the analog components on the board and samples and captures sensor data. It also manages a serial command protocol across a USB interface. Serial commands are sent to the module to cause it to generate a sample record and then respond with the sample values. It transmits the response data to a PC to be displayed in graphical user interface GUI software.
+Each demo has similar firmware which runs on a Nios® II soft core embedded processor in an Intel® MAX® 10 FPGA. This firmware controls the analog components on the board and samples and captures sensor data. It also manages a serial command protocol across a USB interface. Serial commands are sent to the processor to cause it to generate a sample record and then respond with the sample values. It transmits the response data to a PC to be displayed in graphical user interface GUI software.
 
 Download the firmware file that corresponds to your Evaluation Kit.
 * [AnalogMAX-DAQ1](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-DAQ1_TEI0015-03-08-C8A-adc_test_ad4003-quartus_18.1-20190910.zip)
