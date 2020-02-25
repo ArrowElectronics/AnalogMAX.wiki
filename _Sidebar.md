@@ -10,7 +10,7 @@
     * [Arrow USB Programmer][USB]  
     * [Command Reference][cmd]  
   * [AnalogMAX-01][AngMax01] 
-    * [Eval][Eval1] 
+    * [AnalogMAX-01 Evaluation Kit][Eval01] 
     * [AnalogMAX-01 Manual][Max01-TRM]
 
 [home]: https://github.com/ArrowElectronics/AnalogMAX/wiki
@@ -18,6 +18,7 @@
 [DAQ1-TRM]: AnalogMAX-DAQ1-Technical-Resource-Manual
 [DAQ2-TRM]: AnalogMAX-DAQ2-Technical-Resource-Manual 
 [Eval]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits
+[Eval01]: AnalogMAX-01-Evaluation-Kit
 [USB]: Arrow-USB-Programmer
 [cmd]: Command-Reference
 [jupyter]: Installing-GUI-PC-Software
