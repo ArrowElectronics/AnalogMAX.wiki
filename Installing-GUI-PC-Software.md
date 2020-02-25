@@ -1,4 +1,4 @@
-This page explains how to install the components necessary to run the PC GUI software for the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits.
+This page explains how to install the components necessary to run the PC GUI software for the Evaluation Kits.
 
 ## Installation of Jupyter Environment and Anaconda Python Distribution
 The simplest way to install Jupyter is accomplished though the installation of Anaconda. This may install more than is needed but is a simple way to install nearly all requirements in one step. Download and install Anaconda [here](https://docs.anaconda.com/anaconda/install/windows/).
