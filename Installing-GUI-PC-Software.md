@@ -18,15 +18,15 @@ you are asked to confirm the installation, to proceed press Y.
 The console shows a message when pyserial is installed and thereafter the console is no longer needed
 and can be closed.
 
+## Downloading the Jupyter Demos
+Download the file that corresponds to your Evaluation Kit.
+* [AnalogMAX-DAQ1](https://github.com/ArrowElectronics/AnalogMAX/blob/master/GUI_software/AnalogMAX-DAQ1_TEI0015-0x-08-C8A_Jupyter-ADC-demo_V2.1_quartus18.1_20191023.zip)
+* [AnalogMAX-DAQ2](https://github.com/ArrowElectronics/AnalogMAX/blob/master/GUI_software/AnalogMAX-DAQ2_TEI0016-0x-08-C8B_Jupyter-ADC-demo_V2.1_quartus18.1_20191023.zip)
+* [AnalogMAX-01](https://github.com/ArrowElectronics/AnalogMAX/blob/master/GUI_software/AnalogMAX-01_TEI0010_Jupyter_demos_2020-02-25.zip)
+
 ## Making the demos accessible for Jupyter
-Depending on the type of board you have, download one of the following demos. The AnalogMAX-DAQ2 may have two file options C8A and C8B which depend on the type of ADC installed on the board. The ADAQ7980 part is installed by default and corresponds to the file with C8B in the file name. In this case you should download that file:
-* [AnalogMAX-DAQ1](https://shop.trenz-electronic.de/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/2.5x8.65/TEI0015/Reference_Design/Jupyter)
-* [AnalogMAX-DAQ2](https://shop.trenz-electronic.de/de/Download/?path=Trenz_Electronic/Modules_and_Module_Carriers/2.5x8.65/TEI0016/Reference_Design/Jupyter)
+The Jupyter Windows application has access to the Windows _user_ folder. It is convenient to create a folder named **arrow_demos** in which you can place the Jupyter files. The path will look similar to this:
 
+C:\users\your_username\arrow_demos
 
-The download is a folder, containing all the necessary files and documents. The **arrow_demos** is compressed into a zip archive and need to be extracted, to be accessible for
-Jupyter.  
-Jupyter has access to the user folder, so a convenient way is to copy the extracted demo folder
-(TEI001X-0x-08-C8A_Jupyter-ADC-demo_Vx.y_quartusxy.z_...) into your users folder, for example:
-
-C:\Users\Username\arrow_demos
+After downloading the file, unzip it and copy the contents to the **arrow_demos** folder. The software is now ready for use.
