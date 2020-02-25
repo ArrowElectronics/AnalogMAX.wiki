@@ -15,7 +15,14 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 
 <p align="center"><b>Figure: AnalogMAX-01 Block Diagram</b></p>
   
-### Features    
+### Further Details  
+For summary of product features and benefits, see  
+* [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)
+* [AnalogMAX-01 product brief](../blob/master/product_briefs/AnalogMax-01_PB_A4_Feb13New.pdf)
+* [AnalogMAX-01 technical resource manual](AnalogMAX-01-Technical-Resource-Manual)
+
+
+### Featured Products
 * [ADPD188BI](https://www.arrow.com/en/products/search?cat=&q=ADPD188BI&r=true): Integrated optical module for smoke and aerosol detection  
 * [ADXL362](https://www.arrow.com/en/products/search?q=ADXL362&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;): Micropower, 3-axis, ±2 g/±4 g/±8 g digital output MEMS accelerometer  
 * [ADT7320](https://www.arrow.com/en/products/search?q=ADT7320&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;): ±0.25 °C accurate, 16-bit digital SPI temperature sensor   
@@ -24,5 +31,5 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 * PMOD and Arduino MKR IoT for optional expansion boards  
 
 
-
-
+# Evaluation Kit
+Find information about the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits [here](AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits).
