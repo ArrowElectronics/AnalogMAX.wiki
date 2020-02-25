@@ -32,4 +32,4 @@ For summary of product features and benefits, see
 
 
 # Evaluation Kit
-Find information about the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits [here](AnalogMAX-01-Evaluation-Kit).
+Find information about the AnalogMAX-01 Evaluation Kit [here](AnalogMAX-01-Evaluation-Kit).
