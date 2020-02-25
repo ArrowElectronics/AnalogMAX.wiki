@@ -10,7 +10,7 @@
     * [Arrow USB Programmer][USB]  
     * [Command Reference][cmd]  
   * [AnalogMAX-01][AngMax01] 
-    * [AnalogMAX-01 Evaluation Kit[AnalogMAX-01-Evaluation-Kit] 
+    * [AnalogMAX-01 Evaluation Kit][AnalogMAX-01-Evaluation-Kit] 
     * [AnalogMAX-01 Manual][Max01-TRM]
 
 [home]: https://github.com/ArrowElectronics/AnalogMAX/wiki
