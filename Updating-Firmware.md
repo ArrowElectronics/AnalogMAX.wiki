@@ -24,7 +24,7 @@ Download the firmware file that corresponds to your Evaluation Kit.
 * [AnalogMAX-01 with pre-built Quartus](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-01_TEI0010-test_board-quartus_18.1-20191111104330.zip)
 * [AnalogMAX-01 without pre-built Quartus](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-01_TEI0010-test_board_noprebuilt-quartus_18.1-20191111104210.zip)
 
-Note that for AnalogMAX-01 file with pre-built Quartus includes a prebuilt folder. The programming files .pof for FPGA and different source files for hardware .sopcinfo and software .elf included in subfolders. The reference design is the same in both cases.
+Note that for AnalogMAX-01 file with pre-built Quartus includes a prebuilt folder. The programming files .pof for FPGA and different source files for hardware .sopcinfo and software .elf are included in subfolders. The reference design is the same in both cases.
 
 
 ## Programming the firmware
