@@ -9,8 +9,10 @@ This demo shows the gravitational acceleration of the AnalogMAX. It is possible 
 1. Shake the AnalogMAX to generate data
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ADXL362_accelerometer_live_data.png" width="355"/> &emsp;
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Total_ADXL362_accelerometer_data.png" width="345"/> 
-
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Total_ADXL362_accelerometer_data.png" width="345"/>
+  
+<br>
+   
 ## Temperature Demonstration  
 
 This sensor is a bit robust. To produce major changes in the data use materials with a big difference in temperature. The following graphs have been obtained using a hair blow dryer, then blowing on the sensor and then placing a finger on the sensor to rapidly cool it. **Click on “AnalogMax_Temperature_Demo”**.  
@@ -21,7 +23,9 @@ This sensor is a bit robust. To produce major changes in the data use materials 
 1. Place your finger on the sensor or breathe on it  
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ADT7320_temperature_live_data.png" width="355"/> &emsp;
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Total_ADT7320_temperature_data.png" width="345"/> 
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Total_ADT7320_temperature_data.png" width="345"/>
+  
+<br>
 
 ## Smoke Sensor Demonstration  
 
