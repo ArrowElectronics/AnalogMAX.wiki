@@ -37,4 +37,18 @@ This demo uses two different spectra of light; infrared and blue light. Take not
 1. Use your breath (or gas from another safe source such as an unlit lighter) and place various materials above the sensor (the following is from steam and smoke)  
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ADPD188BI_optical_module_live_data.png" width="345"/> &emsp;
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Total_ADPD188BI_optical_module_data.png" width="345"/> 
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Total_ADPD188BI_optical_module_data.png" width="345"/>
+
+<br>
+
+## ADC/DAC/GPIO Demonstration  
+
+This demo configures pin IO7 as a DAC with a midscale output, IO0 as an analog input, IO1 as a digital input and pints IO2 to IO6 as digital outputs with high values. The AIN0 input pin is being sampled in this demonstration. **Click on “AnalogMax_ADC_DAC_GPIO_Demo”**.  
+
+1. Change the COM port to the one you are using
+1. Place the cursor in the code editor
+1. Click the run button at the top of the notebook
+1. Touch the AIN0 pin via a 20kΩ resistor  
+
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ADC_AIN0_live_data.PNG" width="345"/> &emsp;
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Complete_ADC_data.PNG" width="345"/>
