@@ -1,3 +1,5 @@
+## Installing the Arrow USB Programmer
+
 Before updating firmware, it is necessary to install the Arrow USB Programmer and associated drivers as described [here](Arrow-USB-Programmer).
 
 The module is shipped with the Firmware suitable for all Reference designs.
@@ -20,6 +22,9 @@ Download the firmware file that corresponds to your Evaluation Kit.
 * [AnalogMAX-01 without pre-built Quartus](https://github.com/ArrowElectronics/AnalogMAX/blob/master/embedded_firmware/AnalogMAX-01_TEI0010-test_board_noprebuilt-quartus_18.1-20191111104210.zip)
 
 Note that for AnalogMAX-01 file with pre-built Quartus includes a prebuilt folder. The programming files (*.pof) for FPGA and different source files for hardware (*.sopcinfo) and software (*.elf) included in subfolders. The reference design is the same in both cases.
+
+
+## Programming the firmware
 
 In the **windows start menu** search for **Intel FPGA 18.1. ... Lite Edition** and open **programmer**.
 
