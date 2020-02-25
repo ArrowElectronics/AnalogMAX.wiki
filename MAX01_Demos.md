@@ -49,6 +49,8 @@ This demo configures pin IO7 as a DAC with a midscale output, IO0 as an analog i
 1. Place the cursor in the code editor
 1. Click the run button at the top of the notebook
 1. Touch the AIN0 pin via a 20kΩ resistor  
+  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_pin_configuration.PNG)  
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ADC_AIN0_live_data.PNG" width="350"/> &emsp;
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Complete_ADC_data.PNG" width="350"/>
