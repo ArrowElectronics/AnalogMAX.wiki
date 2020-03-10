@@ -1,4 +1,4 @@
-# Quick Start Guide for AnalogMAX-DAQ1, AnalogMAX-DAQ2, and AnalogMAX-01
+# Quick Start Guide for AnalogMAX-01, AnalogMAX-DAQ1, and AnalogMAX-DAQ2
 
 ## Updating Firmware
 The modules are shipped from the factory pre-loaded with Firmware. If this is not the case or a firmware update is required, please follow these instructions: [Updating Firmware](Updating-Firmware).
