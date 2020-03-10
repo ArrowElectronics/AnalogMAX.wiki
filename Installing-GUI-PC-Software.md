@@ -31,3 +31,5 @@ The Jupyter Windows application has access to the Windows _user_ folder. It is c
 C:\users\your_username\arrow_demos
 
 After downloading the file, unzip it and copy the contents to the **arrow_demos** folder. The software is now ready for use.
+
+Click [here](Quick-Start) to return to the Quick Start page.
