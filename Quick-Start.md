@@ -97,5 +97,5 @@ Often demos gather data from the module and display them in graph plots.
 All output of a notebooks cell is displayed below the cell.
 
 # Next Steps
-* [Running AnalogMAX-DAQ1 or DAQ2 demo](DAQ1_Demo)
 * [Running AnalogMAX-01 demos](MAX01_Demos) 
+* [Running AnalogMAX-DAQ1 or DAQ2 demo](DAQ1_Demo)
