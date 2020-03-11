@@ -1,4 +1,4 @@
-The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 modules implement a handler for executing commands. The serial interface speed is based on the USB driver. The serial baud rate setting continues to exist for historical reasons but does not influence the USB transfer rate. The commands consists of a single character in UTF-8 encoding. Each command must be transmitted individually. All data is transmitted in readable ASCII format, and commands are not echoed by the module. 
+The AnalogMAX-01 interface is not publicly documented but this page describes the command reference for the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 products which implement a handler for executing commands. The serial interface speed is based on the USB driver. The serial baud rate setting continues to exist for historical reasons but does not influence the USB transfer rate. The commands consists of a single character in UTF-8 encoding. Each command must be transmitted individually. All data is transmitted in readable ASCII format, and commands are not echoed by the module. 
 
 These commands apply since module revision 02.
 
