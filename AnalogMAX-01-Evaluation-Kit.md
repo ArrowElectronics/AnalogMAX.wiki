@@ -24,4 +24,4 @@ The sensors are controlled by an Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA, wh
 * [Communication Interface and Command Reference](Command-Reference)
 * [AnalogMAX-01 BOM](../blob/master/Bill%20of%20Materials/AnalogMAX_BOM.xlsx)
 * [AnalogMAX-01 Schematics](../blob/master/Schematics/SCH-TEI0010-01.PDF)  
-* [AnalogMAX-01 Product Brief](../blob/master/product_briefs/AnalogMax-01_PB_A4_Feb13New.pdf)  
+* [AnalogMAX-01 Product Brief](../blob/master/product_briefs/AnalogMAX-01_PB.pdf)  
