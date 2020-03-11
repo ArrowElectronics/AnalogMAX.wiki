@@ -18,7 +18,7 @@ Part of the AnalogMAX series of boards, the AnalogMAX-01 platform is a full-feat
 ### Further Details  
 For summary of product features and benefits, see  
 * [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)
-* [AnalogMAX-01 product brief](../blob/master/product_briefs/AnalogMax-01_PB_A4_Feb13New.pdf)
+* [AnalogMAX-01 product brief](../blob/master/product_briefs/AnalogMAX-01_PB.pdf)
 * [AnalogMAX-01 technical resource manual](AnalogMAX-01-Technical-Resource-Manual)
 
 
