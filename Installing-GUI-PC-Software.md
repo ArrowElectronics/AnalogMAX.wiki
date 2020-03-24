@@ -18,8 +18,8 @@ you are asked to confirm the installation, to proceed press Y.
 The console shows a message when pyserial is installed and thereafter the console is no longer needed
 and can be closed.
 The first image shows how to launch the Anaconda Command Prompt. The second image shows how to install pyserial.
-![](../blob/master/images/anaconda_prompt_launch.jpg)
-![](../blob/master/images/anaconda_pyserial_install.jpg)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/anaconda_prompt_launch.jpg)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/anaconda_pyserial_install.jpg)
 
 ## Downloading the Jupyter Demos
 Download the file that corresponds to your Evaluation Kit.
