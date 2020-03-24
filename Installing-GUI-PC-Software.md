@@ -20,7 +20,7 @@ and can be closed.
 The first image shows how to launch the Anaconda Command Prompt. The second image shows how to install pyserial.
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/anaconda_prompt_launch.jpg" alt="prompt" width="300">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/anaconda_pyserial_install.jpg" alt="prompt" width="300">
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/anaconda_pyserial_install.jpg" alt="prompt" width="400">
 
 ## Downloading the Jupyter Demos
 Download the file that corresponds to your Evaluation Kit.
