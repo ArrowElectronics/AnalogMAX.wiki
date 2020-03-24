@@ -62,6 +62,10 @@ Click on the TE0015_&_TEI0016-Jupyter-ADC-demo_V2.1.ipynb. This will start the a
 Every demo communicates with the module by a serial communication port. This port has been assigned
 a number during the driver installation. In our case it is **COM5**.  
 
+If unsure which port the device is on, open the Device Manager in Windows. Disconnect and reconnect the device to see which COM port is being used.
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ports.png" alt="ADI COG" width="300">
+
+
 In dependency to the code of a demo, there are two variants.
 
 **Variant 1:**  
