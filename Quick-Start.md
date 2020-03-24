@@ -18,9 +18,11 @@ The following web browsers are supported when run on a windows PC: Chrome and Ed
 Instructions for downloading and installing the software environment for the demo are here: [Installing GUI PC Software](Installing-GUI-PC-Software). 
 
 ## Running the demo
-The demo software sends commands to the module to configure the gain setting and initiate sampling. The software collects the samples and displays it to the GUI. See further description of the [AnalogMAX-01 demo here](MAX01_Demos). See further description of the [AnalogMAX-DAQ1 and AnalogMAX-DAQ2 demos here](DAQ1_Demo).
+The demo software sends commands to the module to configure the gain setting and initiate sampling. The software collects the samples and displays it to the GUI.
+* See further description of the [AnalogMAX-01 demo here](MAX01_Demos).
+* See further description of the [AnalogMAX-DAQ1 and AnalogMAX-DAQ2 demos here](DAQ1_Demo).
 
-This demo merely provides an example of how a user can evaluate the ADC device with very little effort by using a simple communication interface. It will help illustrate how the user could later further extend the demo software, write a new application using the existing protocol, or even write custom application software and embedded firmware if desired.
+The demos merely provide examples of how a user can evaluate the devices with little effort by using a simple communication interface. It helps illustrate how the user could later further extend the demo software, write a new application using the existing protocol, or even write custom application software and embedded firmware if desired.
 
 ## Starting Jupyter
 To open Jupyter, press the windows key and type Jupyter, this presents "Jupyter Notebook (AnacondaX)" to you,
