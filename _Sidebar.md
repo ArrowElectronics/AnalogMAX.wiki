@@ -1,10 +1,12 @@
 # Menu  
 * [AnalogMAX Series][home]  
 * [AnalogMAX-01][AngMax01] 
-  * [AnalogMAX-01 Evaluation Kit][Eval01] 
+  * [AnalogMAX-01 Evaluation Kit][Eval01]
+  * [AnalogMAX-01 Demo][Max01-Demo]
   * [AnalogMAX-01 Manual][Max01-TRM]
 * [AnalogMAX DAQ1 and AnalogMAX DAQ2][DAQs]
   * [AnalogMAX DAQ1 and DAQ2 Evaluation Kits][Eval]
+  * [AnalogMAX DAQ1 and DAQ2 Demos][DAQ1-Demo]
   * [AnalogMAX-DAQ1 Manual][DAQ1-TRM]
   * [AnalogMAX-DAQ2 Manual][DAQ2-TRM]
 * [Quick Start][quick]  
@@ -26,3 +28,5 @@
 [Firmware]: Updating-Firmware 
 [AngMax01]: AnalogMAX-01  
 [Max01-TRM]: AnalogMAX-01-Technical-Resource-Manual
+[Max01-Demo]: MAX01_Demos
+[DAQ1-Demo]: DAQ1_Demo
