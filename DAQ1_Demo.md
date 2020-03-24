@@ -1,5 +1,5 @@
 ## Using the AnalogMAX-DAQ1 or AnalogMAX-DAQ2 demo  
-This demo is designed with the focus of capturing signals. Therefore the module works like a storage
+This demo is run within the Jupyter Notebook (in your web browser). It is designed with the focus of capturing signals. Therefore the module works like a storage
 oscilloscope. After a trigger event, the module saves 1 million samples of ADC measurement in its SDRAM.
 
 The demo scans for existing comports in its initialisation phase. So the module needs to be connected
