@@ -13,7 +13,7 @@ The GUI PC Demo Software Environment consists of:
 
 Jupyter Notebook is an open-source web application that supports an open source distribution of Python called Anaconda. The application is written in Python and executes within a web browser. The Pyserial library allows the application software to access the serial/USB driver used to communicate with the FTDI chip on the board. (The serial/USB driver is standard in modern Windows installations and does not require an explicit installation.)
 
-The software has been tested on Chrome and Edge running on a Windows PC. Internet Explorer is currently not supported.
+The following web browsers are supported when run on a windows PC: Chrome and Edge. Internet Explorer is currently not supported.
 
 Instructions for downloading and installing the demo are here: [Installing GUI PC Software](Installing-GUI-PC-Software). 
 
