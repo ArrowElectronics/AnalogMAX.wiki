@@ -3,7 +3,7 @@
 ## Updating Firmware
 The modules are shipped from the factory pre-loaded with Firmware. If this is not the case or a firmware update is required, please follow these instructions: [Updating Firmware](Updating-Firmware).
 
-## Installing GUI PC Demo Software
+## Installing GUI PC Demo Software Environment
 The GUI PC Demo Software Environment consists of:
 * Jupyter Notebook environment
 * Anaconda distribution of Python
@@ -15,7 +15,7 @@ Jupyter Notebook is an open-source web application that supports an open source 
 
 The following web browsers are supported when run on a windows PC: Chrome and Edge. Internet Explorer is currently not supported.
 
-Instructions for downloading and installing the demo are here: [Installing GUI PC Software](Installing-GUI-PC-Software). 
+Instructions for downloading and installing the software environment for the demo are here: [Installing GUI PC Software](Installing-GUI-PC-Software). 
 
 ## Running the demo
 The demo software sends commands to the module to configure the gain setting and initiate sampling. The software collects the samples and displays two types of graphical data:
@@ -29,7 +29,7 @@ To open Jupyter, press the windows key and type Jupyter, this presents "Jupyter 
 from which one can start Jupyter.
 
 Jupyter is based on the server client structure, the server is executed in the background, and the client is a webpage
-inside your default browser.
+inside your default browser. Please note that if you want to run Jupyter in a different browser, then you must change the default browser in your Windows configuration settings.
 
 So opening it starts the server, which opens a console displaying status messages of the server.
 The console must be open all the time, you want Jupyter to run. You can minimize it.  
