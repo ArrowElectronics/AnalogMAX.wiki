@@ -5,7 +5,7 @@
   * [AnalogMAX-01 Demo][Max01-Demo]
   * [AnalogMAX-01 Manual][Max01-TRM]
 * [AnalogMAX DAQ1 and AnalogMAX DAQ2 and AnalogMAX DAQ3][DAQs]
-  * [AnalogMAX DAQ1 and DAQ2 Evaluation Kits][Eval]
+  * [AnalogMAX DAQ1/DAQ2/DAQ3 Evaluation Kits][Eval]
   * [AnalogMAX DAQ1 and DAQ2 Demos][DAQ1-Demo]
   * [AnalogMAX-DAQ1 Manual][DAQ1-TRM]
   * [AnalogMAX-DAQ2 Manual][DAQ2-TRM]
