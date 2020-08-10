@@ -1,5 +1,5 @@
 # Introduction
-The AnalogMAX-DAQ1/AnalogMAX-DAQ2/AnalogMAX-DAQ3 Evaluation Kits are very similar. They are sample and capture analog data from a signal source, and then transmit that data to a PC to be displayed in a graphical user interface GUI software. The kit is composed of these elements:
+The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample and capture analog data from a signal source, and then transmit that data to a PC to be displayed in a graphical user interface GUI software. The kit is composed of these elements:
 * One AnalogMAX-DAQ1 or AnalogMAX-DAQ2 module
 * One analog signal source
 * One USB cable
