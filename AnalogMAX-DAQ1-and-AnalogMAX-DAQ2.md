@@ -11,22 +11,25 @@ AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acqui
 
 ### Product Photo  
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="350">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="340">  
-<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2</b></p>
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="340">    
+
+<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2</b></p>  
 ### Block Diagram  
 <br/>
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ1_BD.png)
 <p align="center"><b>Figure: AnalogMAX-DAQ1 Block Diagram</b></p><br/><br/>
   
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ2_BD.png)
-<p align="center"><b>Figure: AnalogMAX-DAQ2 Block Diagram</b></p>
-### Further Details  
+<p align="center"><b>Figure: AnalogMAX-DAQ2 Block Diagram</b></p>   
+
+### Further Details    
 For summary of product features and benefits, see  
 * [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)
 * [AnalogMAX-DAQ1 product brief](../blob/master/product_briefs/AnalogMax%20DAQ1_PB.pdf)
 * [AnalogMAX-DAQ2 product brief](../blob/master/product_briefs/AnalogMax%20DAQ2_PB.pdf)
 * [AnalogMAX-DAQ1 technical resource manual](AnalogMAX-DAQ1-Technical-Resource-Manual)
-* [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)
+* [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)  
+
 ### Featured Products
 |Component                        |Description | AnalogMAX-DAQ1 | AnalogMAX-DAQ2 |
 |:--------------------------------|:-----------|:-----:|:-----:|
