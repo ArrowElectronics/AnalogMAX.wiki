@@ -13,7 +13,7 @@ AnalogMAX-DAQ1/AnalogMAX-DAQ2/AnalogMax-DAQ3 are high-performance, high-accuracy
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="265">  
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3.jpg" width="260">     
 
-<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2 and AnalogMAX-DAQ3</b></p>   
+<p align="center"><b>Figure: AnalogMAX-DAQ1/AnalogMAX-DAQ2/AnalogMAX-DAQ3</b></p>   
 
 ### Block Diagram  
 <br/>  
@@ -31,9 +31,6 @@ AnalogMAX-DAQ1/AnalogMAX-DAQ2/AnalogMax-DAQ3 are high-performance, high-accuracy
 ### Further Details    
 For summary of product features and benefits, see  
 * [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)
-* [AnalogMAX-DAQ1 product brief](../blob/master/product_briefs/AnalogMax%20DAQ1_PB.pdf)  
-* [AnalogMAX-DAQ2 product brief](../blob/master/product_briefs/AnalogMax%20DAQ2_PB.pdf)  
-* [AnalogMAX-DAQ3 product brief](../blob/master/product_briefs/AnalogMAX%20DAQ3_PB.pdf) 
 * [AnalogMAX-DAQ1 technical resource manual](AnalogMAX-DAQ1-Technical-Resource-Manual)
 * [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)  
 * [AnalogMAX-DAQ3 technical resource manual](AnalogMAX-DAQ3-Technical-Resource-Manual)  
