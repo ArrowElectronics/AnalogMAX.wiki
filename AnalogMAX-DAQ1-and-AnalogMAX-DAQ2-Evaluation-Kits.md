@@ -27,7 +27,8 @@ The AnalogMAX-DAQ1/AnalogMAX-DAQ2/AnalogMAX-DAQ3 Evaluation Kits are very simila
 * [Updating Firmware](Updating-Firmware)
 
 # Reference documentation
-* [Communication Interface and Command Reference](Command-Reference)
+* [Communication Interface and Command Reference](Command-Reference) 
+* [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)  
 * BOM  
   - [DAQ1](../blob/master/Bill%20of%20Materials/BOM_DAQ1-TEI0015.csv)  
   - [DAQ2](../blob/master/Bill%20of%20Materials/BOM_DAQ2-TEI0016.csv) 
