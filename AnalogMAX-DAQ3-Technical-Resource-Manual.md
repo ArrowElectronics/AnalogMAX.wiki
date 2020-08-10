@@ -307,13 +307,13 @@ JTAG access to the TEI0023 FPGA through pin header connector J4.
 
 | Test Point | Signal | Connected to | Notes |  
 |-------------|-------|---------------|------| 
-| TP1	      | +1.8 V |  V_Lin, U13   ↔   A2D, U12 |
+| TP1	      | +1.8 V  |  V_Lin, U13   ↔   A2D, U12 |
 | TP2	      | VREF_OUT | V_Lin, U8   ↔   A2D, U6 |
 | TP6	      | +14V_A	|  V_Lin, U10   ↔   Amplifier, U12 |  
 | TP7	      | -14V_A	|  V_Lin, U10   ↔   Amplifier, U12 | 
 | TP8	      | +14.5V	|  V_Switch, U11 / D11   ↔   L6 / V_Lin u10 | 
 |TP9	      | -14.5V	|  V_Switch, U11 / L12   ↔   L7 / V_Lin u10 |  
-|TP10	      | +5V5_A	u16   ↔   V_Lin, U8 / A2D, U12 |   
+|TP10	      | +5V5_A	|  u16   ↔   V_Lin, U8 / A2D, U12 |   
 
 **Table: Test Points Information**  
 
@@ -327,7 +327,7 @@ JTAG access to the TEI0023 FPGA through pin header connector J4.
 | SPI Flash | U5 |  |
 | EEPROM | U9 |  |
 | Oscillator | U7 | 12 MHz clock source |
-| ADC |	U12, U14 | Analog to Digital Converter |
+| ADC |	U12 | Analog to Digital Converter |
 | Push Buttons | S1...2	|  |
 | 8x User LEDs | D2...9 | Red LEDs |  
 
@@ -336,7 +336,7 @@ JTAG access to the TEI0023 FPGA through pin header connector J4.
 
 ### SDRAM  
 
-TEI0015 is equipped with a Winbond 64 MBit (8 MByte) SDRAM chip in standard configuration, variants with 256 Mbit (32 MByte) memory density are also available. The SDRAM chip is connected to the FPGA bank 3 and 6 via 16-bit memory interface with 166MHz clock frequency and CL3 CAS latency.  
+TEI0023 is equipped with a Winbond 64 MBit (8 MByte) SDRAM chip in standard configuration, variants with 256 Mbit (32 MByte) memory density are also available. The SDRAM chip is connected to the FPGA bank 3 and 6 via 16-bit memory interface with 166MHz clock frequency and CL3 CAS latency.  
 
 
 <table>
@@ -477,13 +477,55 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
          <td> FPGA bank 8, pin A7 </td>
          <td> User configurable </td>
      </tr>
+  <tr>
+         <td> BDBUS6 </td>
+         <td> BDBUS6 </td>
+         <td> FPGA bank 6, pin C11 </td>
+         <td> User configurable </td>
+     </tr>
+  <tr>
+         <td> BDBUS7 </td>
+         <td> BDBUS7 </td>
+         <td> FPGA bank 3, pin J7 </td>
+         <td> User configurable </td>
+     </tr>
+  <tr>
+         <td> BCBUS0 </td>
+         <td> BDBUS0 </td>
+         <td> FPGA bank 5, pin J9 </td>
+         <td> User configurable </td>
+     </tr>
+   <tr>
+         <td> BCBUS1 </td>
+         <td> BCBUS1 </td>
+         <td> FPGA bank 3, pin K5 </td>
+         <td> User configurable </td>
+     </tr>
+   <tr>
+         <td> BCBUS2 </td>
+         <td> BCBUS2 </td>
+         <td> FPGA bank 3, pin L4 </td>
+         <td> User configurable </td>
+     </tr>
+  <tr>
+         <td> BCBUS3 </td>
+         <td> BCBUS3 </td>
+         <td> FPGA bank 3, pin L5 </td>
+         <td> User configurable </td>
+     </tr>
+  <tr>
+         <td> BCBUS4 </td>
+         <td> 	BCBUS4 </td>
+         <td> FPGA bank 3, pin N12 </td>
+         <td> User configurable </td>
+     </tr>
 </table>
 
 **Table: FTDI chip interfaces and pins**  
 
 ### SPI Flash  
 
-On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8 MByte) storage capacity. This non volatile memory is used to store initial FPGA configuration via JTAG interface. The memory is connected to FPGA bank 8 via SPI interface.  
+On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8 MByte) storage capacity. This non volatile memory is used to store initial FPGA configuration via JTAG interface. The memory is connected to FPGA bank 8 via SPI interface.    
 
 | Signal Schematic Name	| Connected to | Notes |
 |-----------------------|--------------|-------|
@@ -512,15 +554,15 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
 
 ### ADC  
 
-The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSPS ADC.  
+The TEI0023 board is equipped with the Analog Devices ADAQ4003BBCZ 18-bit 2MSPS ADC.    
 
 | Pins | Connected to |	Notes |
 |------|--------------|-------|
-| IN+ | Diff Amplifier U14, VOUT- | |
-| IN- | Diff Amplifier U14, VOUT+ | |
-| SDI |	FPGA, bank 2, pin M2, ADC_SDI | |
-| SDO |	FPGA, bank 2, pin M1,  ADC_SDO | |
-| SCK | FPGA, bank 2, pin N3,  ADC_SCK | |
+| IN+ | nstrumentation Amplifier U14, VOUT- | |
+| IN- | Instrumentation Amplifier U14, VOUT+ | |
+| SDI |	FPGA, Bank 2, pin M2, ADC_SDI | |
+| SDO |	FPGA, Bank 2, pin M1,  ADC_SDO | |
+| SCK | FPGA, Bank 2, pin N3,  ADC_SCK | |
 | CNV |	FPGA, bank 2, pin N2, ADC_CNV | |
 
 **Table: A2D converter interface and pins**  
@@ -549,7 +591,7 @@ The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSP
 
 | Clock Source | Schematic Name | Frequency | Note |
 |--------------|----------------|-----------|------|
-| Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3. <br/> Connected to FPGA SoC bank 2, pin H6. |  
+| Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3. <br/> Connected to FPGA bank 2, pin H6. |  
 
 **Table: Osillators**  
 
@@ -567,6 +609,9 @@ To power-up the module, power supply with minimum current capability of 1A is re
 
 **Table: Power Consumption**  
 
+ * TBD - To Be Determined
+
+Actual power consumption depends on the FPGA design and ambient temperature.
   
 
 Actual power consumption depends on the FPGA design and ambient temperature.  
@@ -618,8 +663,8 @@ There is no specific or special power-on sequence, just one single power source 
 | Symbols | Description | Min |	Max | Unit | Reference Document |
 |---------|-------------|-----|-----|------|--------------------|
 | VIN | Supply voltage | 4.75 |	5.25 | V | |
-| CH1-, CH1+ | Analog input voltage on amplifier U12 pin 1, 10 | -30 | 30 | V | AD8251 datasheet |
-| T_STG | Storage Temperature |	-25 | +85 | °C | |
+| CH1-, CH1+ | Analog input voltage on amplifier U12 pin 1, 10 | -20 | 20 | V | LTC6373 datasheet |
+| T_STG | Storage Temperature |	-65 | +125 | °C | |
 
 **Table: Absolute maximum ratings**  
 
@@ -630,8 +675,8 @@ Operating temperature range depends also on customer design and cooling solution
 | Symbols | Min | Max |	Unit | Reference Document |
 |---------|-----|-----|------|--------------------|
 | VIN supply voltage (5.0V nominal) | 4.75 | 5.25 | V | |
-| Analog input voltage on amplifier U12 pin 1 (CH1-), 10 (CH1+) | -10 | 10 | V | AD8251 datasheet |
-| T_OP | 0 | +70 | °C |	W9864G6JT-6 datasheet |
+| Analog input voltage on amplifier U12 pin 1 (CH1-), 10 (CH1+) | -10 | 10 | V | LTC6373 datasheet |
+| T_OP | 0 | +85 | °C |	10M08SAU169C8G datasheet |
 
 **Table: Recommended operating conditions**  
 
@@ -640,6 +685,6 @@ Operating temperature range depends also on customer design and cooling solution
 
 Module size: 25 mm × 86.5 mm.  Please download the assembly diagram for exact numbers.  
 
-PCB thickness: 1.22 mm.  
+PCB thickness: 1.598 mm.  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_Physical_Dimensions.png)  
