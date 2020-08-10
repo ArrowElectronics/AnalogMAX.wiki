@@ -5,7 +5,7 @@ AnalogMAX-DAQ1/AnalogMAX-DAQ2/AnalogMax-DAQ3 are high-performance, high-accuracy
 |:-------------|:-------------|
 |AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR AD4003 ADC for instrumentation applications|
 |AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule<sup>®</sup>, a 16-bit µModule that integrates several signal chain components into a tiny LGA 4x5mm package, making this ideal for small-form factor applications|  
-|AnalogMAX-DAQ3|Data acquisition solution featuring the ADAQ4020 ADC μModule®, ideal for precision measurement applications|   
+|AnalogMAX-DAQ3|Data acquisition solution featuring the ADAQ4020 ADC μModule<sup>®</sup>, ideal for precision measurement applications|   
  <br/>
 
 ### Product Photo  
