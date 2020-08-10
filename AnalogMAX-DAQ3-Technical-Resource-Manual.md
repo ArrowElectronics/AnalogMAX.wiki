@@ -687,4 +687,4 @@ Module size: 25 mm × 86.5 mm.  Please download the assembly diagram for exact n
 
 PCB thickness: 1.598 mm.  
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_Physical_Dimensions.png)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0023_Dimensions.png)  
