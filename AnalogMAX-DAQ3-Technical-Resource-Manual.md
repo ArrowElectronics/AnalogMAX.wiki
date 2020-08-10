@@ -558,7 +558,7 @@ The TEI0023 board is equipped with the Analog Devices ADAQ4003BBCZ 18-bit 2MSPS 
 
 | Pins | Connected to |	Notes |
 |------|--------------|-------|
-| IN+ | nstrumentation Amplifier U14, VOUT- | |
+| IN+ | Instrumentation Amplifier U14, VOUT- | |
 | IN- | Instrumentation Amplifier U14, VOUT+ | |
 | SDI |	FPGA, Bank 2, pin M2, ADC_SDI | |
 | SDO |	FPGA, Bank 2, pin M1,  ADC_SDO | |
