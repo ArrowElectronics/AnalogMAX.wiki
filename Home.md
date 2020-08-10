@@ -8,11 +8,13 @@ These boards feature high-performance sensing and analog signal chain technologi
 |AnalogMAX-01  |Sensor fusion board including optical smoke and aerosol detection capabilities using the ADPD188BI|
 |AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR ADC for instrumentation applications|
 |AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule<sup>®</sup> for ideal for small-form factor applications|  
-|AnalogMax-DAQ3|The data acquisition system is based on the 1.8 MSPS, 20-bit ADAQ4020 μModule® Data Acquisition Solution that reduces the development cycle of a precision measurement system by transferring the signal chain design challenge of component selection, optimization, and layout from designer to device| 
+|AnalogMax-DAQ3|Data acquisition solution featuring the ADAQ4020 ADC μModule®, ideal for precision measurement applications|   
   
 <br/>  
 
-|![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png)|![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ1.png)|![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ2.png)|
+|![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png)|![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ1.png)|![] 
+(https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ2.png)|![]
+(https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3.jpg)|
 |:----:|:----:|:----:|
 |[AnalogMAX-01](https://www.arrow.com/en/products/analogmax-01/trenz-electronic-gmbh)|[AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh)|[AnalogMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh)|  
 
