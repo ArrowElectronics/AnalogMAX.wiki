@@ -9,6 +9,7 @@
   * [AnalogMAX DAQ1 and DAQ2 Demos][DAQ1-Demo]
   * [AnalogMAX-DAQ1 Manual][DAQ1-TRM]
   * [AnalogMAX-DAQ2 Manual][DAQ2-TRM]
+  * [AnalogMAX-DAQ3 Manual][DAQ3-TRM] 
 * [Quick Start][quick]  
 * [Installing GUI PC Software][jupyter]
 * [Updating Firmware][Firmware]
@@ -19,6 +20,7 @@
 [DAQs]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-and-AnalogMAX-DAQ3
 [DAQ1-TRM]: AnalogMAX-DAQ1-Technical-Resource-Manual
 [DAQ2-TRM]: AnalogMAX-DAQ2-Technical-Resource-Manual 
+[DAQ3-TRM]: AnalogMAX-DAQ3-Technical-Resource-Manual 
 [Eval]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits
 [Eval01]: AnalogMAX-01-Evaluation-Kit
 [USB]: Arrow-USB-Programmer
