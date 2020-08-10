@@ -36,6 +36,8 @@ For summary of product features and benefits, see
 * [AnalogMAX-DAQ3 product brief](../blob/master/product_briefs/AnalogMAX%20DAQ3_PB.pdf) 
 * [AnalogMAX-DAQ1 technical resource manual](AnalogMAX-DAQ1-Technical-Resource-Manual)
 * [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)  
+* [AnalogMAX-DAQ3 technical resource manual](AnalogMAX-DAQ3-Technical-Resource-Manual)  
+
 
 ### Featured Products
 |Component                        |Description | AnalogMAX-DAQ1 | AnalogMAX-DAQ2 |
