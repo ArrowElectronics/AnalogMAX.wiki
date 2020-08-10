@@ -42,13 +42,13 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
 1. Voltage Regulator, U10 - U13 - U16  
 1. Switching Voltage Regulator, U11 - U4  
 1. SDRAM Memory, U2  
-1. Intel® MAX 10, U1  
+1. Intel<sup>®</sup> MAX<sup>®</sup> 10, U1  
 1. SPI Flash Memory, U5  
 1. 12.00 MHz MEMS oscillator, U7  
 1. FTDI USB2 to JTAG/UART adapter, U3  
 1. User LEDs, D2...9  
 1. FTDI configuration EEPROM, U9  
-1. Configuration/Status LED (Red) , D10  
+1. Configuration/Status LED (Red), D10  
 1. Power-on LED (Green), D1  
 1. Push button, S1...2  
 1. Micro USB Connector, J9  
@@ -519,7 +519,7 @@ The TEI0015 board is equipped with the Analog Devices AD4003BCPZ-RL7 18-bit 2MSP
 |--------------|----------------|-----------|------|
 | Microchip MEMS Oscillator, U7	| CLK12M | 12.00 MHz | Connected to FTDI FT2232 U3, pin 3. <br/> Connected to FPGA SoC bank 2, pin H6. |  
 
-**Table: Osillators**  
+**Table: Oscillators**  
 
 # Power and Power-On Sequence  
 
