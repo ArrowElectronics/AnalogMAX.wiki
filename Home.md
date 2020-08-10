@@ -8,6 +8,7 @@ These boards feature high-performance sensing and analog signal chain technologi
 |AnalogMAX-01  |Sensor fusion board including optical smoke and aerosol detection capabilities using the ADPD188BI|
 |AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR ADC for instrumentation applications|
 |AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule<sup>®</sup> for ideal for small-form factor applications|  
+|AnalogMax-DAQ3|The data acquisition system is based on the 1.8 MSPS, 20-bit ADAQ4020 μModule® Data Acquisition Solution that reduces the development cycle of a precision measurement system by transferring the signal chain design challenge of component selection, optimization, and layout from designer to device| 
   
 <br/>  
 
