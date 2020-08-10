@@ -4,7 +4,7 @@
   * [AnalogMAX-01 Evaluation Kit][Eval01]
   * [AnalogMAX-01 Demo][Max01-Demo]
   * [AnalogMAX-01 Manual][Max01-TRM]
-* [AnalogMAX DAQ1 and AnalogMAX DAQ2][DAQs]
+* [AnalogMAX DAQ1 and AnalogMAX DAQ2 and AnalogMAX DAQ3][DAQs]
   * [AnalogMAX DAQ1 and DAQ2 Evaluation Kits][Eval]
   * [AnalogMAX DAQ1 and DAQ2 Demos][DAQ1-Demo]
   * [AnalogMAX-DAQ1 Manual][DAQ1-TRM]
@@ -16,7 +16,7 @@
 * [Command Reference][cmd]  
 
 [home]: https://github.com/ArrowElectronics/AnalogMAX/wiki
-[DAQs]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2
+[DAQs]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-and-AnalogMAX-DAQ3
 [DAQ1-TRM]: AnalogMAX-DAQ1-Technical-Resource-Manual
 [DAQ2-TRM]: AnalogMAX-DAQ2-Technical-Resource-Manual 
 [Eval]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits
