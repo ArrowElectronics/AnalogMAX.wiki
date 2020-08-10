@@ -21,8 +21,8 @@ These boards feature high-performance sensing and analog signal chain technologi
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX_01.png" width="220"> 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ1.png" width="220"> 
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ1.png" width="220"> 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ2.png" width="220"> 
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3.jpg" width="220"> 
 
 <br/>
 
