@@ -27,7 +27,7 @@ Refer to <http://trenz.org/tei0023-info> for the current online version of this 
 
 ### Block Diagram  
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_BD.png)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0023_Block-diagram.png)    
 
 ### Main Components  
   
