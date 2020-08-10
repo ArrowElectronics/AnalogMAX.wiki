@@ -1,8 +1,8 @@
 # Overview  
 
-The Trenz Electronic TEI0015 is a commercial-grade, low cost and small size module integrated with Intel<sup>®</sup> MAX<sup>®</sup> 10. Intel<sup>®</sup> MAX<sup>®</sup> 10 devices are the ideal solution for system management, I/O expansion, communication control planes, industrial, automotive, and consumer applications.  
+The Trenz Electronic TEI0023 is a commercial-grade, low cost and small size module integrated with Intel<sup>®</sup> MAX<sup>®</sup> 10. Intel<sup>®</sup> MAX<sup>®</sup> 10 devices are the ideal solution for system management, I/O expansion, communication control planes, industrial, automotive, and consumer applications.  
 
-Refer to <http://trenz.org/tei0015-info> for the current online version of this manual and other available documentation.  
+Refer to <http://trenz.org/tei0023-info> for the current online version of this manual and other available documentation.  
 
 ### Key Features  
 * Intel<sup>®</sup> MAX<sup>®</sup> 10 Commercial [10M08SAU169C8G]  
@@ -12,7 +12,7 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
     * Package compatible device 10M02...10M16 as assembly variant on request possible  
 * SDRAM Memory up to 64Mb, 166MHz  
 * Dual High Speed USB to Multipurpose UART/FIFO IC  
-* 64 Mb Quad SPI Flash  
+* 64 Mb Quad SPI Flash - Not on all variants    
 * 4Kb EEPROM Memory  
 * 8x User LED  
 * Micro USB2 Receptacle 90  
@@ -23,9 +23,7 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
     * 5V  
 * Dimension: 86.5mm x 25mm  
 * Others:  
-    * Instrumentation Amplifier  
-    * Differential Amplifier  
-    * Operational Amplifier  
+    * Fully-Differential Programmable-Gain Instrumentation Amplifier   
 
 ### Block Diagram  
 
@@ -36,15 +34,15 @@ Refer to <http://trenz.org/tei0015-info> for the current online version of this 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_main_components.png)  
 
 1. SMA Connector, J5...6  
-1. Amplifier, U12 - U14 - U6  
+1. Amplifier, U12    
 1. Series Voltage Reference, U8  
-1. Analog to Digital Converter, U15    
-1. Voltage Regulator, U10 - U13 - U16  
-1. Switching Voltage Regulator, U11 - U4  
+1. Analog to Digital Converter, U6      
+1. Voltage Regulator, U4 - U10 - U13 - U16  
+1. Switching Voltage Regulator, U11   
 1. SDRAM Memory, U2  
 1. Intel® MAX 10, U1  
 1. SPI Flash Memory, U5  
-1. 12.00 MHz MEMS oscillator, U7  
+1. Oscillator, U7 - U19   
 1. FTDI USB2 to JTAG/UART adapter, U3  
 1. User LEDs, D2...9  
 1. FTDI configuration EEPROM, U9  
@@ -80,7 +78,7 @@ Reset process must be done by pressing push button S1.
 |--------|-------------|------------|------|
 | RESET  | S1          | J2         | Connected to nCONFIG |  
 
-**Table: Reset process**  
+**Table: Boot process**  
 
 
 
@@ -169,31 +167,46 @@ Reset process must be done by pressing push button S1.
          <td> JTAG_EN, TDI, TDO, TMS, TCK </td>
      </tr>
      <tr>
-        <td rowspan="4"> Bank 2 </td>
-        <td> 4 </td>
-        <td> 1x14 Pin header, J1 </td>
-        <td> D2...5 </td>
-    </tr>
-    <tr>
-        <td> 5 </td>
-        <td> A2D, U15 </td>
-        <td> ADC_EN, ADC_SDI, ADC_SDO, ADC_SCK, ADC_CNV </td>
-    </tr>
-    <tr>
+        <td rowspan="6"> Bank 2 </td>
         <td> 1 </td>
         <td> 12MHz Oscillator, U7 </td>
         <td> CLK12M </td>
     </tr>
     <tr>
-        <td> 2 </td>
-        <td> Amplifier, U12 </td>
-        <td> nIAMP_A0, nIAMP_A1 </td>
+        <td> 4 </td>
+        <td> 1x14 Pin header, J1 </td>
+        <td> D2...5 </td>
     </tr>
     <tr>
-       <td> Bank 3 </td>
+        <td> 4 </td>
+        <td> A2D, U6 </td>
+        <td> ADC_SDI, ADC_SDO, ADC_SCK, ADC_CNV </td>
+    </tr>
+    <tr>
+        <td> 3 </td>
+        <td> Amplifier, U12 </td>
+        <td> AMP_A0, AMP_A1, AMP_A2 </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> A2D, U6 </td>
+        <td> ADC_PWR_EN1 </td>
+    </tr>
+    <tr>
+        <td> 1 </td>
+        <td> 100MHz Oscillator, U19 </td>
+        <td> CLK_EN </td>
+    </tr>
+    <tr>
+       <td rowspan="2"> Bank 3 </td>
        <td> 22 </td>
        <td> SDRAM, U2 </td>
        <td> RAM_ADDR_CMD </td>
+    </tr>
+     <tr>
+        <td> 1 </td>
+        <td> A2D, U6 </td>
+        <td> PDB_AMP </td>
     </tr>
     <tr>
        <td rowspan="3"> Bank 5 </td>
