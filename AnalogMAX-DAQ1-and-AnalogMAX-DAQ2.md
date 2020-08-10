@@ -13,7 +13,8 @@ AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acqui
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="265">  
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3.jpg" width="260">     
 
-<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2</b></p>  
+<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2 and AnalogMAX-DAQ3</b></p>   
+
 ### Block Diagram  
 <br/>
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ1_BD.png)
