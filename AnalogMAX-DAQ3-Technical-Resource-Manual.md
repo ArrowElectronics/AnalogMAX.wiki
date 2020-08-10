@@ -225,7 +225,7 @@ Reset process must be done by pressing push button S1.
         <td> DIO12 </td>
     </tr>
     <tr>
-       <td rowspan="3"> Bank 6 </td>
+       <td rowspan="4"> Bank 6 </td>
        <td> 16 </td>
        <td> SDRAM, U2 </td>
        <td> DQ0...15 </td>
@@ -240,11 +240,16 @@ Reset process must be done by pressing push button S1.
         <td> D11_R </td>
         <td> DIO11 </td>
     </tr>
+   <tr>
+        <td> 1 </td>
+        <td> A2D, U6 </td>
+        <td> PDB_REF </td>
+    </tr>
     <tr>
        <td rowspan="5"> Bank 8 </td>
        <td> 8 </td>
        <td> User Red LEDs, D2...9 </td>
-       <td> LED0...7 </td>
+       <td> LED1...8 </td>
     </tr>
     <tr>
         <td> 6 </td>
@@ -286,7 +291,7 @@ The Micro-USB2 connector J9 provides an interface to access the UART and JTAG fu
 
 ### JTAG Interface  
 
-JTAG access to the TEI0015 SoM through pin header connector J4.  
+JTAG access to the TEI0023 FPGA through pin header connector J4.  
 
 | JTAG Signal | Pin Header Connector | Note |
 |-------------|----------------------|------|
@@ -297,6 +302,20 @@ JTAG access to the TEI0015 SoM through pin header connector J4.
 | JTAG_EN     | J4-2 | Pulled-up to 3.3V |  
 
 **Table: JTAG pins connection**  
+
+### Test Points    
+
+| Test Point | Signal | Connected to | Notes |  
+|-------------|-------|---------------|------| 
+| TP1	      | +1.8 V |  V_Lin, U13   ↔   A2D, U12 |
+| TP2	      | VREF_OUT | V_Lin, U8   ↔   A2D, U6 |
+| TP6	      | +14V_A	|  V_Lin, U10   ↔   Amplifier, U12 |  
+| TP7	      | -14V_A	|  V_Lin, U10   ↔   Amplifier, U12 | 
+| TP8	      | +14.5V	|  V_Switch, U11 / D11   ↔   L6 / V_Lin u10 | 
+|TP9	      | -14.5V	|  V_Switch, U11 / L12   ↔   L7 / V_Lin u10 |  
+|TP10	      | +5V5_A	u16   ↔   V_Lin, U8 / A2D, U12 |   
+
+**Table: Test Points Information**  
 
 
 # On-board Peripherals  
