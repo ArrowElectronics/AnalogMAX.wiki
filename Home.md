@@ -27,9 +27,8 @@ These boards feature high-performance sensing and analog signal chain technologi
 |:----:|:----:|:----:|    
 |[AnalogMAX-01](https://www.arrow.com/en/products/analogmax-01/trenz-electronic-gmbh)|[AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh)|[AnalogMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh)|    
 
-| Storage device name | Content | Notes |
-|---------------------|---------|-------|
-| Quad SPI Flash      | Not Programmed	|  |
+| Storage device name | Content | Notes | Not |
+|---------------------|---------|-------|------| 
 
 |[AnalogMAX-01](https://www.arrow.com/en/products/analogmax-01/trenz-electronic-gmbh)  |  [AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh)  |  [AnalogMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh)  |  [AnalogMAX-DAQ3](https://www.arrow.com/en/products/analogmax-daq3/trenz-electronic-gmbh)| 
 
