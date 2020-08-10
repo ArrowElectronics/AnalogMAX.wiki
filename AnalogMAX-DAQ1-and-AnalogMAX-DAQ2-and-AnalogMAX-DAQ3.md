@@ -1,39 +1,40 @@
 # **High Performance Data Acquisition Platforms**
-
 # Introduction
 AnalogMAX-DAQ1 and AnalogMAX-DAQ2 are high-performance, high-accuracy data acquisition platforms that meet power, footprint, and reliability requirements of measurement instruments in industrial, medical, and scientific applications. They are ideal tools to develop products that enhance the efficiency of field testing and require accurate and reliable operation over long periods of time. The non-volatile low-cost Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA offers 8K Logic Elements (LEs) and a flexible environment to customize designs for a variety of use cases.
-
 |AnalogMAX     |Capabilities  |
 |:-------------|:-------------|
 |AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR AD4003 ADC for instrumentation applications|
-|AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule<sup>®</sup>, a 16-bit µModule that integrates several signal chain components into a tiny LGA 4x5mm package, making this ideal for small-form factor applications|
+|AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule<sup>®</sup>, a 16-bit µModule that integrates several signal chain components into a tiny LGA 4x5mm package, making this ideal for small-form factor applications|  
 |AnalogMAX-DAQ3|Data acquisition solution featuring the ADAQ4020 ADC μModule®, ideal for precision measurement applications|   
  <br/>
 
 ### Product Photo  
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="286"> 
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="265">  
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3.jpg" width="260">     
 
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015-03%20angle.png" width="350">
-<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0016-03%20angle.png" width="340">  
-<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2</b></p>
+<p align="center"><b>Figure: AnalogMAX-DAQ1 and AnalogMAX-DAQ2 and AnalogMAX-DAQ3</b></p>   
 
 ### Block Diagram  
-<br/>
+<br/>  
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ1_BD.png)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ1_BD.png)  
 <p align="center"><b>Figure: AnalogMAX-DAQ1 Block Diagram</b></p><br/><br/>
   
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ2_BD.png)
-<p align="center"><b>Figure: AnalogMAX-DAQ2 Block Diagram</b></p>
+<p align="center"><b>Figure: AnalogMAX-DAQ2 Block Diagram</b></p>  
 
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ3_BD.jpg)
+<p align="center"><b>Figure: AnalogMAX-DAQ3 Block Diagram</b></p>  
+ 
 
-### Further Details  
+### Further Details    
 For summary of product features and benefits, see  
 * [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)
 * [AnalogMAX-DAQ1 product brief](../blob/master/product_briefs/AnalogMax%20DAQ1_PB.pdf)
 * [AnalogMAX-DAQ2 product brief](../blob/master/product_briefs/AnalogMax%20DAQ2_PB.pdf)
 * [AnalogMAX-DAQ1 technical resource manual](AnalogMAX-DAQ1-Technical-Resource-Manual)
-* [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)
-
+* [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)  
 
 ### Featured Products
 |Component                        |Description | AnalogMAX-DAQ1 | AnalogMAX-DAQ2 |
@@ -48,8 +49,5 @@ For summary of product features and benefits, see
 | [ADR4540](https://www.arrow.com/products/search?cat=&q=ADR4540&r=true) | Ultra-Low-Noise, High-Accuracy 4.096 V Voltage Reference | &#10003; | &#215; |
 | [LT3471](https://www.arrow.com/products/search?cat=&q=LT3471&r=true) | Dual 1.3 A, 1.2 MHz Boost/ Inverter in 3 mm × 3 mm DFN | &#10003; | &#10003; |
 | [ADP160](https://www.arrow.com/products/search?q=ADP160&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;) | Ultra-Low Quiescent Current 150 mA, CMOS Linear Regulator | &#10003; | &#215; |
-
-
-
 # Evaluation Kit
 Find information about the AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits [here](AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits).
