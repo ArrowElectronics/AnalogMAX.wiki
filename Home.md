@@ -25,10 +25,11 @@ These boards feature high-performance sensing and analog signal chain technologi
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ2.png" width="220"> 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3.jpg" width="220">   
 
-| [AnalogMAX-01](https://www.arrow.com/en/products/analogmax-01/trenz-electronic-gmbh) | [AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh) | [AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh) | [AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh) |
-|---------------------|--------------------|---------------------|---------------------| 
+| [AnalogMAX-01](https://www.arrow.com/en/products/analogmax-01/trenz-electronic-gmbh) | [AnalogMAX-DAQ1](https://www.arrow.com/en/products/analogmax-daq1/trenz-electronic-gmbh) | [AnalogMAX-DAQ2](https://www.arrow.com/en/products/analogmax-daq2/trenz-electronic-gmbh) | [AnalogMAX-DAQ3](https://www.arrow.com/en/products/analogmax-daq3/trenz-electronic-gmbh) |
+|-------------------------|-------------------------|---------------------------|--------------------------| 
 
 <br/>
+
 
 The Arrow AnalogMax family of products is described in the following Wiki pages:  
 * [AnalogMAX-01](AnalogMAX-01)
