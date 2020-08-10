@@ -619,7 +619,7 @@ Actual power consumption depends on the FPGA design and ambient temperature.
 
 ### Power Distribution Dependencies  
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0015_TRM_Power_distribution.png)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0023_PWR_PD.png)  
 
 **Figure: Power Distribution**  
 
