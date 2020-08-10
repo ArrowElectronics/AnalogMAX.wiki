@@ -39,4 +39,5 @@ The AnalogMAX-DAQ1/AnalogMAX-DAQ2/AnalogMAX-DAQ3 Evaluation Kits are very simila
 * Schematics  
   - [DAQ1](../blob/master/Schematics/DAQ1_schematic.PDF)
   - [DAQ2](../blob/master/Schematics/DAQ2_schematic.PDF) 
+  - [DAQ3](../blob/master/Schematics/SCH-TEI0023-01-08-C8A.PDF) 
   - [AnalogMAX-01](../blob/master/Schematics/SCH-TEI0010-01.PDF)  
