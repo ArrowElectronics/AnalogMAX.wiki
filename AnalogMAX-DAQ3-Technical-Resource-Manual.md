@@ -526,7 +526,7 @@ The configuration of FTDI FT2232H chip is pre-programmed on the EEPROM U9.
 
 ### SPI Flash  
 
-On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8 MByte) storage capacity. This non volatile memory is used to store initial FPGA configuration via JTAG interface. The memory is connected to FPGA bank 8 via SPI interface.    
+On-board serial configuration memory (U5) is provided by Winbond with 64 MBit (8 MByte) storage capacity. This non-volatile memory is used to store initial FPGA configuration via JTAG interface. The memory is connected to FPGA bank 8 via SPI interface.    
 
 | Signal Schematic Name	| Connected to | Notes |
 |-----------------------|--------------|-------|
@@ -684,7 +684,7 @@ Operating temperature range depends also on customer design and cooling solution
 
 ### Physical Dimensions  
 
-Module size: 25 mm × 86.5 mm.  Please download the assembly diagram for exact numbers.  
+Module size: 25 mm × 86.5 mm. Please download the assembly diagram for exact numbers.  
 
 PCB thickness: 1.598 mm.  
 
