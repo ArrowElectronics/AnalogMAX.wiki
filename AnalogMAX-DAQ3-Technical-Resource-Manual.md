@@ -31,8 +31,8 @@ Refer to <http://trenz.org/tei0023-info> for the current online version of this 
 
 
 ### Main Components  
-  
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0023-Main_Components.png)  
+<img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0023-Main_Components.png" width="686">    
+
 
 1. SMA Connector, J5...6  
 1. Amplifier, U12    
