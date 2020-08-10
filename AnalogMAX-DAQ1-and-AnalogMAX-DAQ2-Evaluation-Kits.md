@@ -36,6 +36,3 @@ The AnalogMAX-DAQ1 and AnalogMAX-DAQ2 Evaluation Kits are very similar. They bot
   - [DAQ1](../blob/master/Schematics/DAQ1_schematic.PDF)
   - [DAQ2](../blob/master/Schematics/DAQ2_schematic.PDF) 
   - [AnalogMAX-01](../blob/master/Schematics/SCH-TEI0010-01.PDF)  
-* [AnalogMAX-DAQ1 Product Brief](../blob/master/board_design/AnalogMax%20DAQ1_PB.pdf)
-* [AnalogMAX-DAQ2 Product Brief](../blob/master/board_design/AnalogMax%20DAQ2_PB.pdf)  
-* [AnalogMAX-01 Product Brief](../blob/master/product_briefs/AnalogMAX-01_PB.pdf)  
