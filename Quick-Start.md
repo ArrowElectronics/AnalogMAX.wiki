@@ -100,6 +100,9 @@ The notebook can be closed either by closing the tab or via File → "Close and 
 Often demos gather data from the module and display them in graph plots.
 All output of a notebooks cell is displayed below the cell.
 
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX1.png)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX2.png) 
+
 # Next Steps
 * [Running AnalogMAX-01 demos](MAX01_Demos) in the Jupyter Notebook
 * [Running AnalogMAX-DAQ1 or DAQ2 demo](DAQ1_Demo) in the Jupyter Notebook
