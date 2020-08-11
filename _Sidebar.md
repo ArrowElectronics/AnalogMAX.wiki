@@ -17,7 +17,7 @@
 * [Command Reference][cmd]  
 
 [home]: https://github.com/ArrowElectronics/AnalogMAX/wiki
-[DAQs]: AAnalogMAX-DAQ1-or-DAQ2-or-DAQ3
+[DAQs]: AnalogMAX-DAQ1-or-DAQ2-or-DAQ3
 [DAQ1-TRM]: AnalogMAX-DAQ1-Technical-Resource-Manual
 [DAQ2-TRM]: AnalogMAX-DAQ2-Technical-Resource-Manual 
 [DAQ3-TRM]: AnalogMAX-DAQ3-Technical-Resource-Manual 
