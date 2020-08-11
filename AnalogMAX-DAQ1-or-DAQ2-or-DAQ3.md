@@ -42,7 +42,7 @@ For summary of product features and benefits, see
 | [Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA (part#:10M08SAU169C8G)](https://www.arrow.com/products/10m08sau169c8g/intel) | Non-volatile low-cost FPGAs | &#10003; | &#10003; | &#10003; | 
 | [AD4000](https://www.arrow.com/products/search?q=AD4000&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;)/ [AD4001](https://www.arrow.com/products/search?cat=&q=AD4001&r=true)/ [AD4003](https://www.arrow.com/products/search?q=AD4003&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;)/ [AD4020](https://www.arrow.com/products/search?q=AD4020&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;) | 16-/18-/20-Bit Easy Drive, Differential SAR ADCs | &#10003; | &#215; | &#215; |
 | [ADAQ7980](https://www.arrow.com/products/search?cat=&q=ADAQ7980&r=true)/ [ADAQ7988](https://www.arrow.com/products/search?cat=&q=ADAQ7988&r=true) | 16-bit, 1MSPS/500kSPS, μModule<sup>®</sup> Data Acquisition System | &#215; | &#10003; | &#215; |
-| [ADAQ4020](https://www.arrow.com/products/search?cat=&q=AD8251&r=true) | 20-Bit, 1.8 MSPS μModule<sup>®</sup> Data Acquisition Solution | &#215; | &#215; | &#10003; |  
+| [ADAQ4020](https://www.arrow.com/en/products/search?cat=&q=ADAQ4020&r=true) | 20-Bit, 1.8 MSPS μModule<sup>®</sup> Data Acquisition Solution | &#215; | &#215; | &#10003; |  
 | [AD8251](https://www.arrow.com/products/search?cat=&q=AD8251&r=true) | 10 MHz, G = 1, 2, 4, 8 iCMOS<sup>®</sup> Programmable Gain Instrumentation Amplifier | &#10003; | &#10003; | &#215; |
 | [AD8475](https://www.arrow.com/products/search?cat=&q=AD8475&r=true) | Precision, Selectable Gain, Fully Differential Funnel Amplifier | &#10003; | &#215; | &#215; |
 | [ADR4550](https://www.arrow.com/products/search?cat=&q=ADR4550&r=true) | Ultra-Low-Noise, High-Accuracy 5.0 V Voltage Reference | &#215; | &#10003; | &#10003; |
@@ -50,5 +50,10 @@ For summary of product features and benefits, see
 | [ADR4540](https://www.arrow.com/products/search?cat=&q=ADR4540&r=true) | Ultra-Low-Noise, High-Accuracy 4.096 V Voltage Reference | &#10003; | &#215; | &#215; | 
 | [LT3471](https://www.arrow.com/products/search?cat=&q=LT3471&r=true) | Dual 1.3 A, 1.2 MHz Boost/ Inverter in 3 mm × 3 mm DFN | &#10003; | &#10003; | &#10003; |
 | [ADP160](https://www.arrow.com/products/search?q=ADP160&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;) | Ultra-Low Quiescent Current 150 mA, CMOS Linear Regulator | &#10003; | &#215; | &#10003; |
+| [LTC4415](https://www.arrow.com/en/products/search?cat=&q=LTC4415&r=true) | Dual 4A Ideal Diodes with Adjustable Current Limit | &#215; | &#215; | &#10003; |
+| [ADP7102](https://www.arrow.com/en/products/search?cat=&q=ADP7102&r=true) | 20 V,300mA,Low Noise, CMOS LDO | &#215; | &#215; | &#10003; |
+| [LT3032](https://www.arrow.com/en/products/search?cat=&q=LT3032&r=true) | Dual 150mA Pos/Neg LDO | &#215; | &#215; | &#10003; |
+| [ADP7118](https://www.arrow.com/en/products/search?cat=&q=ADP7118&r=true) | 20 V,200 mA,CMOS LDO | &#215; | &#215; | &#10003; |
+| [LTC6373](https://www.arrow.com/en/products/search?cat=&q=LTC6373&r=true) | 36 V Programmable-Gain Instrumentation Amplifier | &#215; | &#215; | &#10003; |
 # Evaluation Kit
 Find information about the AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits [here](AnalogMAX-DAQ1-DAQ2-DAQ3-Evaluation-Kits).
