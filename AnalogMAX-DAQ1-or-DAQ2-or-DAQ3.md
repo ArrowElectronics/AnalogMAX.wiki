@@ -50,4 +50,4 @@ For summary of product features and benefits, see
 | [LT3471](https://www.arrow.com/products/search?cat=&q=LT3471&r=true) | Dual 1.3 A, 1.2 MHz Boost/ Inverter in 3 mm × 3 mm DFN | &#10003; | &#10003; | &#10003; |
 | [ADP160](https://www.arrow.com/products/search?q=ADP160&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;) | Ultra-Low Quiescent Current 150 mA, CMOS Linear Regulator | &#10003; | &#215; | &#10003; |
 # Evaluation Kit
-Find information about the AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits [here](AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits).
+Find information about the AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits [here](AnalogMAX-DAQ1-DAQ2-DAQ3-Evaluation-Kits).
