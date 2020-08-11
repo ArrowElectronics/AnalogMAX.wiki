@@ -26,4 +26,4 @@ These boards feature high-performance sensing and analog signal chain technologi
 
 The Arrow AnalogMax family of products is described in the following Wiki pages:  
 * [AnalogMAX-01](AnalogMAX-01)
-* [AnalogMAX-DAQ1/DAQ2/DAQ3](AnalogMAX-DAQ1--or-DAQ2-or-DAQ3)
+* [AnalogMAX-DAQ1/DAQ2/DAQ3](AnalogMAX-DAQ1-or-DAQ2-or-DAQ3)
