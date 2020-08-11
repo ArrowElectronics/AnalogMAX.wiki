@@ -21,7 +21,7 @@
 [DAQ1-TRM]: AnalogMAX-DAQ1-Technical-Resource-Manual
 [DAQ2-TRM]: AnalogMAX-DAQ2-Technical-Resource-Manual 
 [DAQ3-TRM]: AnalogMAX-DAQ3-Technical-Resource-Manual 
-[Eval]: AnalogMAX-DAQ1-and-AnalogMAX-DAQ2-Evaluation-Kits
+[Eval]: AnalogMAX-DAQ1-DAQ2-DAQ3-Evaluation-Kits  
 [Eval01]: AnalogMAX-01-Evaluation-Kit
 [USB]: Arrow-USB-Programmer
 [cmd]: Command-Reference
