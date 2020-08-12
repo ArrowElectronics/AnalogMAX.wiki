@@ -40,7 +40,7 @@ For summary of product features and benefits, see
 |Component                        |Description | AnalogMAX-DAQ1 | AnalogMAX-DAQ2 | AnalogMAX-DAQ3 | 
 |:--------------------------------|:-----------|:-----:|:-----:|:-----:|  
 | [Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA (part#:10M08SAU169C8G)](https://www.arrow.com/products/10m08sau169c8g/intel) | Non-volatile low-cost FPGAs | &#10003; | &#10003; | &#10003; | 
-| [LT3032](https://www.arrow.com/en/products/search?cat=&q=LT3032&r=true) | Dual 150mA Pos/Neg LDO | &#10003; | &#10003; | &#10003; |  
+| [LT3032](https://www.arrow.com/en/products/search?cat=&q=LT3032&r=true) | Dual 150 mA positive/negative low noise low dropout linear regulator | &#10003; | &#10003; | &#10003; |  
 | [AD4000](https://www.arrow.com/products/search?q=AD4000&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;)/ [AD4001](https://www.arrow.com/products/search?cat=&q=AD4001&r=true)/ [AD4003](https://www.arrow.com/products/search?q=AD4003&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;)/ [AD4020](https://www.arrow.com/products/search?q=AD4020&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;) | 16-/18-/20-Bit Easy Drive, Differential SAR ADCs | &#10003; | &#215; | &#215; |
 | [ADAQ7980](https://www.arrow.com/products/search?cat=&q=ADAQ7980&r=true)/ [ADAQ7988](https://www.arrow.com/products/search?cat=&q=ADAQ7988&r=true) | 16-bit, 1MSPS/500kSPS, μModule<sup>®</sup> Data Acquisition System | &#215; | &#10003; | &#215; |
 | [ADAQ4020](https://www.arrow.com/en/products/search?cat=&q=ADAQ4020&r=true) | 20-Bit, 1.8 MSPS μModule<sup>®</sup> Data Acquisition Solution | &#215; | &#215; | &#10003; |  
