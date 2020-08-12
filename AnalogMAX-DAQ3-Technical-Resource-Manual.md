@@ -323,7 +323,7 @@ JTAG access to the TEI0023 FPGA through pin header connector J4.
 
 | Chip/Interface | Designator | Notes |
 |----------------|------------|-------|
-| SDRAM	| U2 |  |
+| [SDRAM](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM)	| U2 |  |
 | FTDI FT2232H | U3 | JTAG/UART Adapter |
 | SPI Flash | U5 |  |
 | EEPROM | U9 |  |
