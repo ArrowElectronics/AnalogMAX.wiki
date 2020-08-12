@@ -612,12 +612,8 @@ To power-up the module, power supply with minimum current capability of 1A is re
 
  * TBD - To Be Determined
 
-Actual power consumption depends on the FPGA design and ambient temperature.
+Actual power consumption depends on the FPGA design and ambient temperature.   
   
-
-Actual power consumption depends on the FPGA design and ambient temperature.  
-
-
 ### Power Distribution Dependencies  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/TEI0023_PWR_PD.png)  
