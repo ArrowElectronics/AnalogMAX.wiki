@@ -48,13 +48,13 @@ For summary of product features and benefits, see
 | [ADR4550](https://www.arrow.com/products/search?cat=&q=ADR4550&r=true) | Ultra-Low-Noise, High-Accuracy 5.0 V Voltage Reference | &#215; | &#10003; | &#10003; |
 | [LT8607](https://www.arrow.com/products/search?cat=&q=LT8607&r=true) | 42 V, 750 mA Synchronous Step-Down Regulator with 2.5 μA Quiescent Current | &#10003; | &#10003; | &#215; | 
 | [ADR4540](https://www.arrow.com/products/search?cat=&q=ADR4540&r=true) | Ultra-Low-Noise, High-Accuracy 4.096 V Voltage Reference | &#10003; | &#215; | &#215; | 
+| [ADP7182](https://www.arrow.com/en/products/search?cat=&q=ADP7182&r=true) | 20 V, 200 mA, CMOS LDO | &#215; | &#10003; | &#215; |  
 | [LT3471](https://www.arrow.com/products/search?cat=&q=LT3471&r=true) | Dual 1.3 A, 1.2 MHz Boost/ Inverter in 3 mm × 3 mm DFN | &#10003; | &#10003; | &#10003; |  
 | [LT3032](https://www.arrow.com/en/products/search?cat=&q=LT3032&r=true) | Dual 150 mA positive/negative low noise low dropout linear regulator | &#10003; | &#10003; | &#10003; |  
 | [ADP160](https://www.arrow.com/products/search?q=ADP160&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;) | Ultra-Low Quiescent Current 150 mA, CMOS Linear Regulator | &#10003; | &#215; | &#10003; |
 | [LTC4415](https://www.arrow.com/en/products/search?cat=&q=LTC4415&r=true) | Dual 4A Ideal Diodes with Adjustable Current Limit | &#215; | &#215; | &#10003; |
 | [ADP7102](https://www.arrow.com/en/products/search?cat=&q=ADP7102&r=true) | 20 V, 300 mA, Low Noise, CMOS LDO | &#215; | &#215; | &#10003; |
 | [ADP7118](https://www.arrow.com/en/products/search?cat=&q=ADP7118&r=true) | 20 V, 200 mA, CMOS LDO | &#215; | &#10003; | &#10003; |  
-| [ADP7182](https://www.arrow.com/en/products/search?cat=&q=ADP7182&r=true) | 20 V, 200 mA, CMOS LDO | &#215; | &#10003; | &#215; |  
 | [LTC6373](https://www.arrow.com/en/products/search?cat=&q=LTC6373&r=true) | 36V fully-differential programmable-gain instrumentation amplifier with 20pA input bias current | &#215; | &#215; | &#10003; |
 # Evaluation Kit
 Find information about the AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits [here](AnalogMAX-DAQ1-DAQ2-DAQ3-Evaluation-Kits).
