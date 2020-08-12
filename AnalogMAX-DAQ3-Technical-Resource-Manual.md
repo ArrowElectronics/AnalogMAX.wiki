@@ -324,13 +324,13 @@ JTAG access to the TEI0023 FPGA through pin header connector J4.
 | Chip/Interface | Designator | Notes |
 |----------------|------------|-------|
 | [SDRAM](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-SDRAM)	| U2 |  |
-| FTDI FT2232H | U3 | JTAG/UART Adapter |
-| SPI Flash | U5 |  |
-| EEPROM | U9 |  |
-| Oscillator | U7 | 12 MHz clock source |
-| ADC |	U12 | Analog to Digital Converter |
-| Push Buttons | S1...2	|  |
-| 8x User LEDs | D2...9 | Red LEDs |  
+| [FTDI FT2232H](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-FTDIFT2232H) | U3 | JTAG/UART Adapter |
+| [SPI Flash](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-FTDIFT2232H) | U5 |  |
+| [EEPROM](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-EEPROM) | U9 |  |
+| [Oscillator](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-clocksources) | U7 | 12 MHz clock source |
+| [ADC](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-ADC) |	U12 | Analog to Digital Converter |
+| [Push Buttons](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-PushButtons) | S1...2	|  |
+| [8x User LEDs](https://wiki.trenz-electronic.de/display/PD/TEI0023+TRM#TEI0023TRM-LEDs) | D2...9 | Red LEDs |  
 
 **Table: On board peripherals**  
 
