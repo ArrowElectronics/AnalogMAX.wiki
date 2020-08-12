@@ -53,7 +53,7 @@ For summary of product features and benefits, see
 | [ADP160](https://www.arrow.com/products/search?q=ADP160&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;) | Ultra-Low Quiescent Current 150 mA, CMOS Linear Regulator | &#10003; | &#215; | &#10003; |
 | [LTC4415](https://www.arrow.com/en/products/search?cat=&q=LTC4415&r=true) | Dual 4A Ideal Diodes with Adjustable Current Limit | &#215; | &#215; | &#10003; |
 | [ADP7102](https://www.arrow.com/en/products/search?cat=&q=ADP7102&r=true) | 20 V, 300 mA, Low Noise, CMOS LDO | &#215; | &#215; | &#10003; |
-| [ADP7118](https://www.arrow.com/en/products/search?cat=&q=ADP7118&r=true) | 20 V, 200 mA, CMOS LDO | &#215; | &#215; | &#10003; |  
+| [ADP7118](https://www.arrow.com/en/products/search?cat=&q=ADP7118&r=true) | 20 V, 200 mA, CMOS LDO | &#215; | &#10003; | &#10003; |  
 | [ADP7182](https://www.arrow.com/en/products/search?cat=&q=ADP7182&r=true) | 20 V, 200 mA, CMOS LDO | &#215; | &#10003; | &#215; |  
 | [LTC6373](https://www.arrow.com/en/products/search?cat=&q=LTC6373&r=true) | 36V fully-differential programmable-gain instrumentation amplifier with 20pA input bias current | &#215; | &#215; | &#10003; |
 # Evaluation Kit
