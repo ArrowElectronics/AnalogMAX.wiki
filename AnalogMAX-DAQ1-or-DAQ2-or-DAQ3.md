@@ -51,9 +51,9 @@ For summary of product features and benefits, see
 | [LT3471](https://www.arrow.com/products/search?cat=&q=LT3471&r=true) | Dual 1.3 A, 1.2 MHz Boost/ Inverter in 3 mm × 3 mm DFN | &#10003; | &#10003; | &#10003; |
 | [ADP160](https://www.arrow.com/products/search?q=ADP160&cat=&r=true&promoGroupLevel=man&filters=Manufacturer_name:Analog%20Devices;) | Ultra-Low Quiescent Current 150 mA, CMOS Linear Regulator | &#10003; | &#215; | &#10003; |
 | [LTC4415](https://www.arrow.com/en/products/search?cat=&q=LTC4415&r=true) | Dual 4A Ideal Diodes with Adjustable Current Limit | &#215; | &#215; | &#10003; |
-| [ADP7102](https://www.arrow.com/en/products/search?cat=&q=ADP7102&r=true) | 20 V,300mA,Low Noise, CMOS LDO | &#215; | &#215; | &#10003; |
+| [ADP7102](https://www.arrow.com/en/products/search?cat=&q=ADP7102&r=true) | 20 V, 300 mA,Low Noise, CMOS LDO | &#215; | &#215; | &#10003; |
 | [LT3032](https://www.arrow.com/en/products/search?cat=&q=LT3032&r=true) | Dual 150mA Pos/Neg LDO | &#215; | &#215; | &#10003; |
-| [ADP7118](https://www.arrow.com/en/products/search?cat=&q=ADP7118&r=true) | 20 V,200 mA,CMOS LDO | &#215; | &#215; | &#10003; |
+| [ADP7118](https://www.arrow.com/en/products/search?cat=&q=ADP7118&r=true) | 20 V, 200 mA,CMOS LDO | &#215; | &#215; | &#10003; |
 | [LTC6373](https://www.arrow.com/en/products/search?cat=&q=LTC6373&r=true) | 36 V Programmable-Gain Instrumentation Amplifier | &#215; | &#215; | &#10003; |
 # Evaluation Kit
 Find information about the AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits [here](AnalogMAX-DAQ1-DAQ2-DAQ3-Evaluation-Kits).
