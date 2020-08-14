@@ -2,7 +2,9 @@
 The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample and capture analog data from a signal source, and then transmit that data to a PC to be displayed in a graphical user interface GUI software. The kit is composed of these elements:
 * One AnalogMAX-DAQ1, AnalogMAX-DAQ2, or AnalogMAX-DAQ3 module (includes analog signal source)
 * One USB cable
-* GUI PC Software
+* GUI PC Software. Two options:
+  * Jupyter Notebook
+  * DAQCapture GUI Windows app
 
 # Prerequisites
 * Windows PC with at least one available USB port (second required if using Symphona signal source)
