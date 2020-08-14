@@ -65,4 +65,4 @@ For summary of product features and benefits, see
 | [ADP7118](https://www.arrow.com/en/products/search?cat=&q=ADP7118&r=true) | 20 V, 200 mA, CMOS LDO | &#215; | &#10003; | &#10003; |  
 | [LTC6373](https://www.arrow.com/en/products/search?cat=&q=LTC6373&r=true) | 36V fully-differential programmable-gain instrumentation amplifier with 20pA input bias current | &#215; | &#215; | &#10003; |
 # Evaluation Kit
-Find information about the AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits [here](AnalogMAX-DAQ1-DAQ2-DAQ3-Evaluation-Kits).
+Find information about the AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits [here](AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-Evaluation-Kits).
