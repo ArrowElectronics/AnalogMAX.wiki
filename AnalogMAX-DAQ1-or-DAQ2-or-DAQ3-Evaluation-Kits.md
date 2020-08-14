@@ -5,7 +5,8 @@ The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample a
 * GUI PC Software
 
 # Prerequisites
-* PC with at least one available USB port (second required if using Symphona signal source), running Windows. Web browser is also required if using Jupyter Demo option.
+* Windows PC with at least one available USB port (second required if using Symphona signal source)
+* Chrome or Edge web browser is required if using Jupyter Notebook. (No browser required if using DAQCapture GUI.)
 
 # Architecture
 * The module contains a high speed, high resolution, low power Analog to Digital Converter (ADC)
