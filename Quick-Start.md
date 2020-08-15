@@ -37,7 +37,7 @@ The two software environment options are summarized in this table
 |Product Type |Jupyter Notebook  |DAQCapture |
 |:-------------|:-------------|:-------------|
 |AnalogMAX-01  |Demo displays Accelerometer, Temperature, Smoke Sensor, ADC/DAC/GPIO by default and is further customizable|Not supported|
-|AnalogMAX-DAQ1/2/3|Demo displays time and frequency domain by default and is further customizable|Demo fixed to display time, frequency, INL, and DNL|
+|AnalogMAX-DAQ1/2/3|Demo displays time and frequency domain by default and is further customizable|Demo fixed to display time and frequency domain, INL, and DNL|
 
 
 ## Next Step:
