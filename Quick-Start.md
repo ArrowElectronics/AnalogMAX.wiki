@@ -35,5 +35,7 @@ DAQCapture is a standalone application distributed as a single windows executabl
 
 ## Next Step:
 Choose one of the following depending on your product and preferences:
+  
 [Install Jupyter Notebook](Install_Jupyter)
+  
 [Install DAQCapture](Install_DAQCapture)
