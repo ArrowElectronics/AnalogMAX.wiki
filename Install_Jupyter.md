@@ -91,4 +91,4 @@ All output of a notebooks cell is displayed below the cell.
 
 # Next Steps
 * [Running AnalogMAX-01 demos](MAX01_Demos) in the Jupyter Notebook
-* [Running AnalogMAX-DAQ12/3 demo](DAQ1_Demo)
+* [Running AnalogMAX-DAQ1/2/3 demo](DAQ1_Demo)
