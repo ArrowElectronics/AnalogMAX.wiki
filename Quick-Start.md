@@ -22,7 +22,6 @@ The Jupyter Notebook demo software is flexible and extensible and acts as a star
 * Demo application software written in Python
 * A supported web browser
   
-Next Step: [Install Jupyter Notebook](Install_Jupyter)
 
 
 ### DAQCapture Windows application
@@ -32,5 +31,9 @@ DAQCapture is a standalone application distributed as a single windows executabl
 * INL
 * DNL
 * Sample capture capability
-  
-Next Step: [Install DAQCapture](Install_DAQCapture)
+
+
+## Next Step:
+Choose one of the following depending on your product and preferences:
+[Install Jupyter Notebook](Install_Jupyter)
+[Install DAQCapture](Install_DAQCapture)
