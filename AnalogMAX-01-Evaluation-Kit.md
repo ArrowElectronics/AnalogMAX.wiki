@@ -15,10 +15,8 @@ The sensors are controlled by an Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA, wh
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Architecture.png)  
 
-# Next Steps
+# Next Step
 * [Quick Start](Quick-Start)
-* [Installing GUI PC Software (Jupyter Notebook)](Installing-GUI-PC-Software)
-* [Updating Firmware](Updating-Firmware)
 
 # Reference documentation
 * [Communication Interface and Command Reference](Command-Reference)
