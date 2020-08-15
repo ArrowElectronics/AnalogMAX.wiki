@@ -1,4 +1,4 @@
-## Using the AnalogMAX-DAQ1, AnalogMAX-DAQ2, or AnalogMAX-DAQ3 demo  
+## Running the AnalogMAX-DAQ1, AnalogMAX-DAQ2, or AnalogMAX-DAQ3 demo  
 This demo is run within the Jupyter Notebook (in your web browser). It is run within the Jupyter Notebook (in your web browser). It is designed with the focus of capturing signals. Therefore the module works like a storage
 oscilloscope. After a trigger event, the module saves 1 million samples of ADC measurement in its SDRAM.
 
@@ -18,4 +18,7 @@ Be careful, do not short the outputs D5 or D6 to ground.
 One can set up a pre amplification gain of the input signal and the amount of samples to be processed.
 By pressing the button Capture FFT data, the input signal will be plotted and shown.
   
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/signal_spectrum.jpg) 
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/signal_spectrum.jpg)
+
+[Using Jupyter Notebook with the AnalogMAX-DAQ1/2/3](DAQ1-2-3-UsingJupyter)
+[Using DAQCapture with the AnalogMAX-DAQ1/2/3](DAQ1-2-3-UsingDAQCapture)
