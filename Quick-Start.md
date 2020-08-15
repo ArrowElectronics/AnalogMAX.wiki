@@ -21,6 +21,7 @@ The Jupyter Notebook demo software is flexible and extensible and acts as a star
 * Pyserial (Python serial port support library)
 * Demo application software written in Python
 * A supported web browser
+  
 Next Step: [Install Jupyter Notebook](Install_Jupyter)
 
 
@@ -31,4 +32,5 @@ DAQCapture is a standalone application distributed as a single windows executabl
 * INL
 * DNL
 * Sample capture capability
+  
 Next Step: [Install DAQCapture](Install_DAQCapture)
