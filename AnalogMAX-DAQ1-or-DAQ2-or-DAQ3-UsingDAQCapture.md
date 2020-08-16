@@ -6,7 +6,7 @@ Follow these steps to use the DAQCapture demo application
 * Application uses native USB driver instead of Virtual COM driver, therefore COM port selection is not necessary.
 * Click Connect
 * Click Module menu to set gain and sample record size.
-* Click Generator menu to enable or disable internal signal loopback source.
+* Click Generator menu to enable or disable internal signal loopback source. (When using internal source note hardware connections described in previous page.)
 * Click Wave/FFT button to collect a record of samples in the time and frequency domain. After collection is complete, graphs will update.
 * Click "Save wave to C:\temp\capture.txt" button to write these samples to a file. (Note folder structure must already exist.)
 * Click Start/Stop DNL button to collect a record of DNL and INL data. After collection is complete, graphs will update.
