@@ -29,7 +29,7 @@ Refer to the following table when choosing the demo software environment for one
 
 |Feature |Jupyter Notebook  |DAQCapture |
 |:-------------|:-------------|:-------------|
-|Display  |Time and frequency domain (available by default)|Time and frequency domain, INL, DNL|
+|Display  |Time and frequency domain (available by default)|Time and frequency domain, DNL, INL|
 |Data sample capture to file|no|yes|
 |Gain configurable|yes|yes|
 |Sample size configurable|yes|yes|
