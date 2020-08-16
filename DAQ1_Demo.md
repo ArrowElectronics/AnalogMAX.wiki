@@ -14,4 +14,4 @@ One can set up a pre amplification gain of the input signal and the amount of sa
 
 ## Next Steps:
 * [Using the AnalogMAX-DAQ1/2/3 with Jupyter Notebook](DAQ1-2-3-UsingJupyter)
-* [Using the AnalogMAX-DAQ1/2/3 with DAQCapture ](DAQ1-2-3-UsingDAQCapture)
+* [Using the AnalogMAX-DAQ1/2/3 with DAQCapture ](AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-UsingDAQCapture)
