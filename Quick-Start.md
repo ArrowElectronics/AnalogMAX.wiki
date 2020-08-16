@@ -32,6 +32,26 @@ DAQCapture is a standalone application distributed as a single windows executabl
 * DNL
 * Sample capture capability
 
+## AnalogMAX-01
+
+|Feature |Jupyter Notebook  |DAQCapture |
+|:-------------|:-------------|:-------------|
+|Display  |Accelerometer, Temperature, Smoke Sensor, ADC/DAC/GPIO by default and is further customizable|Not supported|
+|AnalogMAX-DAQ1/2/3|Demo displays time and frequency domain by default and is further customizable|Demo fixed to display time and frequency domain, INL, and DNL|
+
+## AnalogMAX-DAQ1/2/3
+
+|Feature |Jupyter Notebook  |DAQCapture |
+|:-------------|:-------------|:-------------|
+|Display  |Time and frequency domain|Time and frequency domain, INL, DNL|
+|Data capture|no|yes|
+|Gain configurable|yes|yes|
+|Sample size configurable|yes|yes|
+|Internal signal source configurable|yes|yes|
+|Customizable|yes|no|
+
+
+
 The two software environment options are summarized in this table
 
 |Product Type |Jupyter Notebook  |DAQCapture |
