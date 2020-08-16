@@ -15,49 +15,27 @@ The two software environments both support the following functionality on the An
 The two software environments differ in the following ways:
 
 ### Jupyter Notebook
-The Jupyter Notebook demo software is flexible and extensible and acts as a starting point for users who desire a starting point that they plan to extend. For the AnalogMAX-DAQ1/2/3 products a time domain signal and FFT signal are displayed. The Jupyter Notebook software environment consists of:
+The Jupyter Notebook demo software supports both types of products: AnalogMAX-01 and AnalogMAX-DAQ1/2/3. It is flexible and extensible and acts as a starting point for users who desire a starting point that they plan to extend. The Jupyter Notebook software environment consists of:
 * Jupyter Notebook environment
 * Anaconda distribution of Python
 * Pyserial (Python serial port support library)
 * Demo application software written in Python
 * A supported web browser
   
-
-
 ### DAQCapture Windows application
-DAQCapture is a standalone application distributed as a single windows executable and is simple to run. The application supports AnalogMAX-DAQ1/2/3 and displays the following:
-* Time domain signal
-* FFT
-* INL
-* DNL
-* Sample capture capability
+DAQCapture is a standalone application distributed as a single windows executable and is simple to run. The application supports AnalogMAX-DAQ1/2/3 but not AnalogMAX-01.
 
-## AnalogMAX-01
-
-|Feature |Jupyter Notebook  |DAQCapture |
-|:-------------|:-------------|:-------------|
-|Display  |Accelerometer, Temperature, Smoke Sensor, ADC/DAC/GPIO by default and is further customizable|Not supported|
-|AnalogMAX-DAQ1/2/3|Demo displays time and frequency domain by default and is further customizable|Demo fixed to display time and frequency domain, INL, and DNL|
-
-## AnalogMAX-DAQ1/2/3
+Refer to the following table when choosing the demo software environment for one of the AnalogMAX-DAQ1/2/3 products:
 
 |Feature |Jupyter Notebook  |DAQCapture |
 |:-------------|:-------------|:-------------|
 |Display  |Time and frequency domain|Time and frequency domain, INL, DNL|
-|Data capture|no|yes|
+|Data sample capture to file|no|yes|
 |Gain configurable|yes|yes|
 |Sample size configurable|yes|yes|
 |Internal signal source configurable|yes|yes|
+|Environment|Install supporting software. Run demo in browser.|Run standalone EXE|
 |Customizable|yes|no|
-
-
-
-The two software environment options are summarized in this table
-
-|Product Type |Jupyter Notebook  |DAQCapture |
-|:-------------|:-------------|:-------------|
-|AnalogMAX-01  |Demo displays Accelerometer, Temperature, Smoke Sensor, ADC/DAC/GPIO by default and is further customizable|Not supported|
-|AnalogMAX-DAQ1/2/3|Demo displays time and frequency domain by default and is further customizable|Demo fixed to display time and frequency domain, INL, and DNL|
 
 
 ## Next Step:
