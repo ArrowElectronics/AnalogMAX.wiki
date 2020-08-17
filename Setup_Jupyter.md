@@ -1,8 +1,6 @@
 Jupyter Notebook is an open-source web application that supports an open source distribution of Python called Anaconda. The application is written in Python and executes within a web browser. The Pyserial library allows the application software to access the serial/USB driver used to communicate with the FTDI chip on the board. (The serial/USB driver is standard in modern Windows installations and does not require an explicit installation.)
 
-The following web browsers are supported when run on a windows PC: Chrome and Edge. Internet Explorer is not supported. The demos may work in other operating systems and browsers, but have not been tested.
-
-Instructions for downloading and installing the software environment for the demo are here: [Installing GUI PC Software](Installing-GUI-PC-Software). 
+The following web browsers are supported when run on a windows PC: Chrome and Edge. Internet Explorer is not supported. The demos may work in other operating systems and browsers, but have not been tested. 
 
 ## About the demos
 The demo software sends commands to the module to configure the gain setting and initiate sampling. The software collects the samples and displays it to the GUI. The demos merely provide examples of how a user can evaluate the devices with little effort by using a simple communication interface. They help illustrate how the user could later further extend the demo software, write a new application using the existing protocol, or even write custom application software and embedded firmware if desired.
