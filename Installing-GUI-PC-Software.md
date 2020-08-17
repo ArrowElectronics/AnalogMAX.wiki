@@ -36,4 +36,5 @@ C:\users\your_username\arrow_demos
 
 After downloading the file, unzip it and copy the contents to the **arrow_demos** folder. The software is now ready for use.
 
-Click [here](Quick-Start) to return to the Quick Start page.
+## Next Step:
+Click [here](Setup_Jupyter) to setup and configure Jupyter in order to run demos.
