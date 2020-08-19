@@ -38,7 +38,10 @@ AnalogMAX-DAQ1/DAQ2/DAQ3 are high-performance, high-accuracy data acquisition pl
 
 ### Further Details    
 For summary of product features and benefits, see  
-* [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)
+* [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)  
+* [AnalogMAX-DAQ1 product brief](../blob/master/product_briefs/AnalogMax%20DAQ1_PB.pdf)  
+* [AnalogMAX-DAQ2 product brief](../blob/master/product_briefs/AnalogMax%20DAQ2_PB.pdf)  
+* [AnalogMAX-DAQ3 product brief](../blob/master/product_briefs/AnalogMAX%20DAQ3_PB.pdf)  
 * [AnalogMAX-DAQ1 technical resource manual](AnalogMAX-DAQ1-Technical-Resource-Manual)
 * [AnalogMAX-DAQ2 technical resource manual](AnalogMAX-DAQ2-Technical-Resource-Manual)  
 * [AnalogMAX-DAQ3 technical resource manual](AnalogMAX-DAQ3-Technical-Resource-Manual)  
