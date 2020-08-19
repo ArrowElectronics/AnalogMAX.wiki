@@ -75,4 +75,6 @@ The programmer shared library for Linux has been developed and tested under Ubun
 
 <u>Known issues:</u>
 
-* During the enumeration process, the FTDI USB controller performs a reset. Depending on the hardware used, this might remove the power from the FPGA and therefore might erase the contents of the FPGA.
+* During the enumeration process, the FTDI USB controller performs a reset. Depending on the hardware used, this might remove the power from the FPGA and therefore might erase the contents of the FPGA.  
+
+Click [here](Updating-Firmware) to return to the **Updating Firmware** page.
