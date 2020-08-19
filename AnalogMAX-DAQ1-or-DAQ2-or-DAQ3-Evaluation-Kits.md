@@ -29,17 +29,19 @@ The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample a
 # Reference documentation
 * [Communication Interface and Command Reference](Command-Reference) 
 * [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)  
+* Product Briefs
+  - [DAQ1](../blob/master/product_briefs/AnalogMax%20DAQ1_PB.pdf)  
+  - [DAQ2](../blob/master/product_briefs/AnalogMax%20DAQ2_PB.pdf)  
+  - [DAQ3](../blob/master/product_briefs/AnalogMAX%20DAQ3_PB.pdf)
 * BOM  
   - [DAQ1](../blob/master/Bill%20of%20Materials/BOM_DAQ1-TEI0015.csv)  
   - [DAQ2](../blob/master/Bill%20of%20Materials/BOM_DAQ2-TEI0016.csv) 
   - DAQ3
     - [C8A](../blob/master/Bill%20of%20Materials/BOM-TEI0023-01-08-C8A.csv)  
     - [C8B](../blob/master/Bill%20of%20Materials/BOM-TEI0023-01-08-C8B.csv) 
-  - [AnalogMAX-01](../blob/master/Bill%20of%20Materials/AnalogMAX_BOM.xlsx)
 * Schematics  
   - [DAQ1](../blob/master/Schematics/DAQ1_schematic.PDF)   
   - [DAQ2](../blob/master/Schematics/DAQ2_schematic.PDF)   
   - DAQ3  
     - [C8A](../blob/master/Schematics/SCH-TEI0023-01-08-C8A.PDF)   
     - [C8B](../blob/master/Schematics/SCH-TEI0023-01-08-C8B.PDF)    
-  - [AnalogMAX-01](../blob/master/Schematics/SCH-TEI0010-01.PDF)  
