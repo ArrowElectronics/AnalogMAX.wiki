@@ -104,5 +104,107 @@ For TEI0023: &nbsp;&nbsp; Send the command "1", "2", "3", "4", "5", "6" or "7" f
 
 <h4>Module TEI0015 - AD4003BCPZ-RL7</h4><p>Resolution: 18-bit in 5 nibbles<br/>Maximum sampling rate: 2 MSPS</p>
 <p>Order of Values:</p>
-<div class="table-wrap"><table class="wrapped confluenceTable"><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><th class="confluenceTh"><br/></th><th class="confluenceTh">Hex</th><th colspan="1" class="confluenceTh">Dec</th><th class="confluenceTh"><br/></th><th colspan="1" class="confluenceTh">Hex</th><th colspan="1" class="confluenceTh">Dec</th></tr><tr><td class="confluenceTd">Mid scale</td><td class="confluenceTd">0x00000</td><td colspan="1" class="confluenceTd">0</td><td class="confluenceTd"><br/></td><td colspan="1" class="confluenceTd"><br/></td><td colspan="1" class="confluenceTd"><br/></td></tr><tr><td colspan="1" class="confluenceTd">Positive 1 LSB</td><td colspan="1" class="confluenceTd">0<span>x00001</span></td><td colspan="1" class="confluenceTd">1</td><td colspan="1" class="confluenceTd">to full scale -1 LSB</td><td colspan="1" class="confluenceTd">0x1ffff</td><td colspan="1" class="confluenceTd">131071</td></tr><tr><td class="confluenceTd">Negative full scale</td><td class="confluenceTd"><span>0x20000</span></td><td colspan="1" class="confluenceTd">131072</td><td class="confluenceTd">to -1 LSB</td><td colspan="1" class="confluenceTd"><span>0x3FFFF</span></td><td colspan="1" class="confluenceTd">262143</td></tr></tbody></table></div><p>The layout of the ADC circuit is further described in the Analog Devices circuit note <a href="https://www.analog.com/media/en/reference-design-documentation/reference-designs/CN0385.pdf" class="external-link">CN-0385</a>.</p><h4 id="TEI0016-DemoADCdataacquisitionandFouriertransformation-ModuleTEI0016-ADAQ7988/ADAQ7980">Module TEI0016 - ADAQ7988 / ADAQ7980</h4><p>Resolution: 16-bit in 4 nibbles<br/>Maximum sampling rate: 0.5 MSps / 1 MSps</p><p>Order of Values:</p><div class="table-wrap"><table class="wrapped confluenceTable"><colgroup><col/><col/><col/><col/><col/><col/></colgroup><tbody><tr><th class="confluenceTh"><br/></th><th class="confluenceTh">Hex</th><th colspan="1" class="confluenceTh">Dec</th><th class="confluenceTh"><br/></th><th colspan="1" class="confluenceTh">Hex</th><th colspan="1" class="confluenceTh">Dec</th></tr><tr><td class="confluenceTd">Negative full scale is</td><td class="confluenceTd">0x0000</td><td colspan="1" class="confluenceTd">0</td><td class="confluenceTd">to -1 LSB</td><td colspan="1" class="confluenceTd">0x7fff</td><td colspan="1" class="confluenceTd">32767</td></tr><tr><td colspan="1" class="confluenceTd">Mid scale is</td><td colspan="1" class="confluenceTd"><span>0x8000 </span></td><td colspan="1" class="confluenceTd">32768</td><td colspan="1" class="confluenceTd"><br/></td><td colspan="1" class="confluenceTd"><br/></td><td colspan="1" class="confluenceTd"><br/></td></tr><tr><td class="confluenceTd">Positive 1 LSB</td><td class="confluenceTd"><span>0x8001</span></td><td colspan="1" class="confluenceTd">32769</td><td class="confluenceTd">to full scale</td><td colspan="1" class="confluenceTd"><span>0xffff</span></td><td colspan="1" class="confluenceTd">65536</td></tr></tbody></table></div><p>The layout of the ADC circuit is further described in the Analog Devices circuit note <a href="https://www.analog.com/media/en/reference-design-documentation/reference-designs/CN0393.pdf" class="external-link">CN-0393</a>.</p></div></p>
+<div class="table-wrap">
+<table class="wrapped confluenceTable">
+<colgroup><col/>
+<col/><col/>
+<col/><col/>
+<col/></colgroup>
+<tbody>
+<tr>
+<th class="confluenceTh"><br/></th>
+<th class="confluenceTh">Hex</th>
+<th colspan="1" class="confluenceTh">Dec</th>
+<th class="confluenceTh"><br/></th>
+<th colspan="1" class="confluenceTh">Hex</th>
+<th colspan="1" class="confluenceTh">Dec</th>
+</tr>
+<tr>
+<td class="confluenceTd">Mid scale</td>
+<td class="confluenceTd">0x00000</td>
+<td colspan="1" class="confluenceTd">0</td>
+<td class="confluenceTd"><br/></td>
+<td colspan="1" class="confluenceTd"><br/></td>
+<td colspan="1" class="confluenceTd"><br/></td>
+</tr>
+<tr>
+<td colspan="1" class="confluenceTd">Positive 1 LSB</td>
+<td colspan="1" class="confluenceTd">0<span>x00001</span></td>
+<td colspan="1" class="confluenceTd">1</td>
+<td colspan="1" class="confluenceTd">to full scale -1 LSB</td>
+<td colspan="1" class="confluenceTd">0x1ffff</td>
+<td colspan="1" class="confluenceTd">131071</td>
+</tr>
+<tr>
+<td class="confluenceTd">Negative full scale</td>
+<td class="confluenceTd"><span>0x20000</span></td>
+<td colspan="1" class="confluenceTd">131072</td>
+<td class="confluenceTd">to -1 LSB</td>
+<td colspan="1" class="confluenceTd"><span>0x3FFFF</span></td>
+<td colspan="1" class="confluenceTd">262143</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>The layout of the ADC circuit is further described in the Analog Devices circuit note <a href="https://www.analog.com/media/en/reference-design-documentation/reference-designs/CN0385.pdf" class="external-link">CN-0385</a>.</p>
+
+<h4>Module TEI0016 - ADAQ7988 / ADAQ7980</h4>
+<p>Resolution: 16-bit in 4 nibbles<br/>Maximum sampling rate: 0.5 MSps / 1 MSps</p><p>Order of Values:</p>
+<div class="table-wrap">
+<table class="wrapped confluenceTable">
+<colgroup><col/><col/><col/><col/><col/><col/></colgroup>
+<tbody>
+<tr>
+<th class="confluenceTh"><br/></th>
+<th class="confluenceTh">Hex</th>
+<th colspan="1" class="confluenceTh">Dec</th>
+<th class="confluenceTh"><br/></th>
+<th colspan="1" class="confluenceTh">Hex</th>
+<th colspan="1" class="confluenceTh">Dec</th>
+</tr>
+<tr>
+<td class="confluenceTd">Negative full scale is</td>
+<td class="confluenceTd">0x0000</td>
+<td colspan="1" class="confluenceTd">0</td>
+<td class="confluenceTd">to -1 LSB</td>
+<td colspan="1" class="confluenceTd">0x7fff</td>
+<td colspan="1" class="confluenceTd">32767</td>
+</tr>
+<tr>
+<td colspan="1" class="confluenceTd">Mid scale is</td>
+<td colspan="1" class="confluenceTd"><span>0x8000 </span></td>
+<td colspan="1" class="confluenceTd">32768</td>
+<td colspan="1" class="confluenceTd"><br/></td>
+<td colspan="1" class="confluenceTd"><br/></td>
+<td colspan="1" class="confluenceTd"><br/></td>
+</tr>
+<tr>
+<td class="confluenceTd">Positive 1 LSB</td>
+<td class="confluenceTd"><span>0x8001</span></td>
+<td colspan="1" class="confluenceTd">32769</td>
+<td class="confluenceTd">to full scale</td>
+<td colspan="1" class="confluenceTd"><span>0xffff</span></td>
+<td colspan="1" class="confluenceTd">65536</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>The layout of the ADC circuit is further described in the Analog Devices circuit note <a href="https://www.analog.com/media/en/reference-design-documentation/reference-designs/CN0393.pdf" class="external-link">CN-0393</a>.</p></div></p>
+
+
+#### Module TEI0023 - ADAQ4003BBCZ  
+
+Resolution: 18-bit in 5 nibbles  
+Maximum sampling rate: 2 MSPS  
+
+Order of Values:  
+
+|    |  Hex  |  Dec  |   |  Hex   |   Dec  |
+|----|-------|-------|---|--------|--------|
+| Mid scale | 0x00000 |	0 |  |  |  |
+| Positive 1 LSB  | 0x00001 | 1	| to full scale -1 LSB | 0x1ffff | 131071 |
+| Negative full scale |	0x20000	| 131072 | to -1 LSB |	0x3FFFF | 262143 |
+
 
