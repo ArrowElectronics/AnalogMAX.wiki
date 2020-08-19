@@ -30,8 +30,8 @@ The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample a
 * [Communication Interface and Command Reference](Command-Reference) 
 * [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)  
 * Product Briefs
-  - [DAQ1](../blob/master/product_briefs/AnalogMax%20DAQ1_PB.pdf)  
-  - [DAQ2](../blob/master/product_briefs/AnalogMax%20DAQ2_PB.pdf)  
+  - [DAQ1](../blob/master/product_briefs/AnalogMAX%20DAQ1_PB.pdf)  
+  - [DAQ2](../blob/master/product_briefs/AnalogMAX%20DAQ2_PB.pdf)  
   - [DAQ3](../blob/master/product_briefs/AnalogMAX%20DAQ3_PB.pdf)
 * BOM  
   - [DAQ1](../blob/master/Bill%20of%20Materials/BOM_DAQ1-TEI0015.csv)  
