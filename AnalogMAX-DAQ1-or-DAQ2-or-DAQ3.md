@@ -31,7 +31,7 @@ AnalogMAX-DAQ1/DAQ2/DAQ3 are high-performance, high-accuracy data acquisition pl
 
 --- 
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ3_BD.jpg)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ3_BD.png)
 <p align="center"><b>Figure: AnalogMAX-DAQ3 Block Diagram</b></p>  
 
 --- 
