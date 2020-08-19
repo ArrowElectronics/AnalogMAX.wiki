@@ -10,8 +10,8 @@ Another option is to use the module's internal square wave signal output. Connec
 the input pins. Click the checkbox in the application to activate the internal square wave signal output.
 Be careful, do not short the outputs D5 or D6 to ground.
 
-One can set up a pre amplification gain of the input signal and the amount of samples to be processed.
+One can set up a pre-amplification gain of the input signal and the amount of samples to be processed.
 
 ## Next Steps:
-* [Using the AnalogMAX-DAQ1/2/3 with Jupyter Notebook](AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-UsingJupyter)
-* [Using the AnalogMAX-DAQ1/2/3 with DAQCapture ](AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-UsingDAQCapture)
+* [Using the AnalogMAX-DAQ1/2/3 with Jupyter Notebook](AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-Using-Jupyter)
+* [Using the AnalogMAX-DAQ1/2/3 with DAQCapture ](AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-Using-DAQCapture)
