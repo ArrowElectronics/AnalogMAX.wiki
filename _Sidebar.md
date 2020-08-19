@@ -39,4 +39,4 @@
 [Max01-Demo]: MAX01_Demos
 [DAQ1-Demo]: DAQ1_Demo
 [DAQ1-Jupyter]: AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-Using-Jupyter
-[DAQ1-DAQCapture]: AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-UsingDAQCapture
+[DAQ1-DAQCapture]: AnalogMAX-DAQ1-or-DAQ2-or-DAQ3-Using-DAQCapture
