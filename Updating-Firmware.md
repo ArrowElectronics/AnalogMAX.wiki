@@ -53,4 +53,4 @@ The window layout changes slightly.
 Mark the "Program/Configure" box for the selected file. The programming of the FPGA is executed, when you press the button "Start".
 When the programming finishes, the Quartus Prime Programmer can be closed.
 
-Click [here](Quick-Start) to return to the Quick Start page.
+Click [here](Quick-Start) to return to the **Quick Start** page.
