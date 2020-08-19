@@ -24,9 +24,10 @@ The first image shows how to launch the Anaconda Command Prompt. The second imag
 
 ## Downloading the Jupyter Demos
 Download the file that corresponds to your Evaluation Kit.
-* [AnalogMAX-01](https://github.com/ArrowElectronics/AnalogMAX/blob/master/GUI_software/AnalogMAX-01_TEI0010_Jupyter_demos_2020-02-25.zip)
-* [AnalogMAX-DAQ1](https://github.com/ArrowElectronics/AnalogMAX/blob/master/GUI_software/AnalogMAX-DAQ1_TEI0015-0x-08-C8A_Jupyter-ADC-demo_V2.1_quartus18.1_20191023.zip)
-* [AnalogMAX-DAQ2](https://github.com/ArrowElectronics/AnalogMAX/blob/master/GUI_software/AnalogMAX-DAQ2_TEI0016-0x-08-C8B_Jupyter-ADC-demo_V2.1_quartus18.1_20191023.zip)
+* [AnalogMAX-01](../blob/master/GUI_software/AnalogMAX-01_TEI0010_Jupyter_demos_2020-02-25.zip)
+* [AnalogMAX-DAQ1](../blob/master/GUI_software/AnalogMAX-DAQ1_TEI0015-0x-08-C8A_Jupyter-ADC-demo_V2.1_quartus18.1_20191023.zip)
+* [AnalogMAX-DAQ2](../blob/master/GUI_software/AnalogMAX-DAQ2_TEI0016-0x-08-C8B_Jupyter-ADC-demo_V2.1_quartus18.1_20191023.zip)  
+* [AnalogMAX-DAQ3](../blob/master/GUI_software/AnalogMAX-DAQ3_TEI0023-0x-08-C8B_Jupyter-ADC-demo_V3.0_quartus18.1_20200305.zip)
 
 
 ## Making the demos accessible for Jupyter
