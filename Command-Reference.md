@@ -58,8 +58,8 @@ These commands are recognized by every module:
 
 "**?**" &nbsp;&nbsp; The module returns its ID:  
   &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0015 with ADC AD4003 / 2 MSps returns "1"  
-  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016 with ADC ADAQ7988 / 0.5 MSps returns "2"  
-  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016 with ADC ADAQ7980 / 1 MSps returns "3"  
+  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016-0x-08-C8A with ADC ADAQ7988 / 0.5 MSps returns "2"  
+  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0016-0x-08-C8B with ADC ADAQ7980 / 1 MSps returns "3"  
   &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; TEI0023A with ADC AD4003 / 2 MSps returns "4" 
 
 
