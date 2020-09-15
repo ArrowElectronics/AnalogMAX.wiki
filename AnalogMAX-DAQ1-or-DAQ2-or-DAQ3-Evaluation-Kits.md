@@ -38,8 +38,8 @@ The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample a
   - [DAQ2](../blob/master/Bill%20of%20Materials/BOM_DAQ2-TEI0016.csv) 
   - [DAQ3](../blob/master/Bill%20of%20Materials/BOM_DAQ3-TEI0023.csv)
 * Schematics  
-  - [DAQ1](../blob/master/Schematics/DAQ1_schematic.PDF)   
-  - [DAQ2](../blob/master/Schematics/DAQ2_schematic.PDF)   
+  - [DAQ1](../blob/master/Schematics/DAQ1_schematics.PDF)   
+  - [DAQ2](../blob/master/Schematics/DAQ2_schematics.PDF)   
   - [DAQ3](../blob/master/Schematics/DAQ3_schematics.PDF)  
     
 
