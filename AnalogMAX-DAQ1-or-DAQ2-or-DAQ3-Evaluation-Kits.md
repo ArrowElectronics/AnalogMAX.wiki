@@ -12,9 +12,9 @@ The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample a
 
 # Architecture
 * The module contains a high speed, high resolution, low power Analog to Digital Converter (ADC)
-  * **AnalogMAX-DAQ1:** Based on Analog Devices' AD4000 Series 16-/18-/20-Bit Easy Drive, Differential SAR ADCs  
+  * **AnalogMAX-DAQ1:** Based on Analog Devices' ADAQ4003 18-bit, 2MSPS, Easy Drive, Differential SAR ADC  
   * **AnalogMAX-DAQ2:** Based on Analog Devices' ADAQ7980/ADAQ7988 16-Bit, 1 MSPS/500 kSPS, μModule<sup>®</sup> Data Acquisition System  
-  * **AnalogMAX-DAQ3:** Based on Analog Devices ADAQ4020 20-Bit, 1.8 MSPS, μModule<sup>®</sup> Data Acquisition Solution    
+  * **AnalogMAX-DAQ3:** Based on Analog Devices ADAQ4003 18-bit, 2MSPS, μModule<sup>®</sup> Data Acquisition Solution    
 * The analog signal source may be generated a number of ways:
   * Connecting SMA cables from an Analog Devices Symphona signal generator board
   * Connecting SMA cables from any user-generated signal
