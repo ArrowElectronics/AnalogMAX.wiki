@@ -3,7 +3,7 @@
 AnalogMAX-DAQ1/DAQ2/DAQ3 are high-performance, high-accuracy data acquisition platforms that meet power, footprint, and reliability requirements of measurement instruments in industrial, medical, and scientific applications. They are ideal tools to develop products that enhance the efficiency of field testing and require accurate and reliable operation over long periods of time. The non-volatile low-cost Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA offers 8K Logic Elements (LEs) and a flexible environment to customize designs for a variety of use cases.
 |AnalogMAX     |Capabilities  |
 |:-------------|:-------------|
-|AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR AD4003 ADC for instrumentation applications|
+|AnalogMAX-DAQ1|Data acquisition system-based 18-bit, 2 MSPS, Easy Drive, Differential SAR AD4003 ADC for a wide range of precision measurement applications|
 |AnalogMAX-DAQ2|Data acquisition system-featuring the ADAQ7980 ADC μModule<sup>®</sup>, a 16-bit µModule that integrates several signal chain components into a tiny LGA 4x5mm package, making this ideal for small-form factor applications|  
 |AnalogMAX-DAQ3|Data acquisition solution featuring the ADAQ4020 ADC μModule<sup>®</sup>, ideal for precision measurement applications|   
  <br/>
