@@ -28,7 +28,7 @@ The AnalogMAX-DAQ1/DAQ2/DAQ3 Evaluation Kits are very similar. They are sample a
 
 # Reference documentation
 * [Communication Interface and Command Reference](Command-Reference) 
-* [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20portfolio%20PB.pdf)  
+* [AnalogMAX Portfolio product brief](../blob/master/product_briefs/AnalogMAX%20Portfolio%20PB.pdf)  
 * Product Briefs
   - [DAQ1](../blob/master/product_briefs/AnalogMAX%20DAQ1_PB.pdf)  
   - [DAQ2](../blob/master/product_briefs/AnalogMAX%20DAQ2_PB.pdf)  
