@@ -52,7 +52,7 @@ For summary of product features and benefits, see
 |:--------------------------------|:-----------|:-----:|:-----:|:-----:|  
 | [Intel<sup>®</sup> MAX<sup>®</sup> 10 FPGA (part#:10M08SAU169C8G)](https://www.arrow.com/products/10m08sau169c8g/intel) | Non-volatile low-cost FPGAs | &#10003; | &#10003; | &#10003; | 
 | [AD4003](https://www.arrow.com/products/search?q=AD4003&cat=&r=true&promoGroupLevel=main&filters=Manufacturer_name:Analog%20Devices;) | 18-Bit, 2 MSPS, Easy Drive, Differential SAR ADC | &#10003; | &#215; | &#10003; |
-| [ADAQ7980](https://www.arrow.com/products/search?cat=&q=ADAQ7980&r=true)/ [ADAQ7988](https://www.arrow.com/products/search?cat=&q=ADAQ7988&r=true) | 16-bit, 1MSPS/500kSPS, μModule<sup>®</sup> Data Acquisition System | &#215; | &#10003; | &#215; |
+| [ADAQ7980](https://www.arrow.com/products/search?cat=&q=ADAQ7980&r=true) | 16-bit, 1MSPS μModule<sup>®</sup> Data Acquisition System | &#215; | &#10003; | &#215; |
 | [AD8251](https://www.arrow.com/products/search?cat=&q=AD8251&r=true) | 10 MHz, G = 1, 2, 4, 8 iCMOS<sup>®</sup> Programmable Gain Instrumentation Amplifier | &#10003; | &#10003; | &#215; |
 | [AD8475](https://www.arrow.com/products/search?cat=&q=AD8475&r=true) | Precision, Selectable Gain, Fully Differential Funnel Amplifier | &#10003; | &#215; | &#215; |
 | [ADR4550](https://www.arrow.com/products/search?cat=&q=ADR4550&r=true) | Ultra-Low-Noise, High-Accuracy 5.0 V Voltage Reference | &#215; | &#10003; | &#10003; |
