@@ -15,4 +15,4 @@ Follow these steps to use the DAQCapture demo application
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3_10KHz.png)  
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX2.png)
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ADAQ7980_INL_DNL.png)
