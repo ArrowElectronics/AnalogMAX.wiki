@@ -13,6 +13,6 @@ Follow these steps to use the DAQCapture demo application
 * Click "Save histogram to C:\temp\histogram.txt" button to write DNL and INL histogram to a file. (Note folder structure must already exist.)
 * Click "Switch graphs..." button to toggle between the Time/Frequency graph or the DNL/INL graph. (New samples are not acquired. Graphs show existing samples.)
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQ3_10KHz.png)  
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/DAQCapture%20Demo_1.png)  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/ADAQ7980_INL_DNL.png)
