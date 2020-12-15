@@ -35,7 +35,7 @@ AnalogMAX-DAQ1/DAQ2/DAQ3 are high-performance, high-accuracy data acquisition pl
 
 <br/><br/>
 
-### DAQ Family Demonistration  
+### DAQ Family Demonstration  
 
 <p><a href="https://www.youtube.com/watch?v=SW_6_seFzb0&feature=youtu.be"><img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX-DAQ%20Family.jpg" width="450"> </a> </p>
 
