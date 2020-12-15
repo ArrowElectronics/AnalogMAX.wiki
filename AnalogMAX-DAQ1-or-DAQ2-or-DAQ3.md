@@ -17,15 +17,16 @@ AnalogMAX-DAQ1/DAQ2/DAQ3 are high-performance, high-accuracy data acquisition pl
 
 <img src="https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX-DAQ%20Family.jpg">  
 
-<p align="center"><b>Figure: AnalogMax-DAQ Family Enables Rapid Prototyping</b></p>   
+<p align="center"><b><a href="https://www.youtube.com/watch?v=SW_6_seFzb0&feature=youtu.be"> AnalogMax-DAQ Family Enables Rapid Prototyping</a></b></p>    
+[AnalogMax-DAQ Family Enables Rapid Prototyping](https://www.youtube.com/watch?v=SW_6_seFzb0&feature=youtu.be)
 
 ### Block Diagram  
 <br/>  
 
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ1_Block%20Diagram.png)  
-<p align="center"><b><a href="https://www.youtube.com/watch?v=SW_6_seFzb0&feature=youtu.be">AnalogMAX-DAQ1 Block Diagram</a></b></p>
+<p align="center"><b>Figure: AnalogMAX-DAQ1 Block Diagram</b></p>
 
----
+
 <br/><br/>
   
 ![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/AnalogMAX%20DAQ2_Block%20Diagram.png)
